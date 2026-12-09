@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <title>飞鸟 · 单词贴贴</title>
+  <defs>
+    <clipPath id="frame"><rect x="2" y="2" width="1196" height="896" rx="32"/></clipPath>
+    <g id="sym-eagle">
+      <ellipse cx="104" cy="96" rx="46" ry="32" fill="#a9744f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="136" cy="52" r="21" fill="#fbf6ea" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M152 46 L180 54 L154 62 Z" fill="#e2b02f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M180 54 Q182 64 170 64" fill="none"  stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke="#8a6b4f"/>
+      <circle cx="146" cy="46" r="2.8" fill="#3f4a52"/>
+      <path d="M64 82 Q78 62 112 70 Q96 94 70 100 Z" fill="#8a6b4f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M62 118 L56 144 M76 122 L74 144" fill="none"  stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke="#e2b02f"/>
+      <path d="M58 96 Q30 110 34 130 Q54 120 62 104 Z" fill="#8a6b4f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-swan">
+      <ellipse cx="84" cy="112" rx="54" ry="26" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M118 104 Q150 84 140 54 Q134 34 152 28" fill="none"  stroke-width="22" stroke-linejoin="round" stroke-linecap="round" stroke="#3f4a52"/>
+      <path d="M118 104 Q150 84 140 54 Q134 34 152 28" fill="none"  stroke-width="15" stroke-linejoin="round" stroke-linecap="round" stroke="#ffffff"/>
+      <ellipse cx="158" cy="26" rx="15" ry="12" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M170 22 L188 30 L170 36 Z" fill="#f19a42" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="152" cy="22" r="2.4" fill="#3f4a52"/>
+      <path d="M46 96 Q66 80 96 92 Q80 108 56 110 Z" fill="#fbf6ea" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-peacock">
+      <ellipse cx="29.1" cy="137.5" rx="20" ry="30" transform="rotate(-80 29.1 137.5)" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="29.1" cy="137.5" r="7" fill="#5f9fd6"/><circle cx="29.1" cy="137.5" r="3" fill="#f7c948"/><ellipse cx="44.8" cy="103.7" rx="20" ry="30" transform="rotate(-50 44.8 103.7)" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="44.8" cy="103.7" r="7" fill="#5f9fd6"/><circle cx="44.8" cy="103.7" r="3" fill="#f7c948"/><ellipse cx="75.4" cy="82.3" rx="20" ry="30" transform="rotate(-20 75.4 82.3)" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="75.4" cy="82.3" r="7" fill="#5f9fd6"/><circle cx="75.4" cy="82.3" r="3" fill="#f7c948"/><ellipse cx="112.5" cy="79.1" rx="20" ry="30" transform="rotate(10 112.5 79.1)" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="112.5" cy="79.1" r="7" fill="#5f9fd6"/><circle cx="112.5" cy="79.1" r="3" fill="#f7c948"/><ellipse cx="146.3" cy="94.8" rx="20" ry="30" transform="rotate(40 146.3 94.8)" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="146.3" cy="94.8" r="7" fill="#5f9fd6"/><circle cx="146.3" cy="94.8" r="3" fill="#f7c948"/><ellipse cx="167.7" cy="125.4" rx="20" ry="30" transform="rotate(70 167.7 125.4)" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="167.7" cy="125.4" r="7" fill="#5f9fd6"/><circle cx="167.7" cy="125.4" r="3" fill="#f7c948"/><ellipse cx="170.9" cy="162.5" rx="20" ry="30" transform="rotate(100 170.9 162.5)" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="170.9" cy="162.5" r="7" fill="#5f9fd6"/><circle cx="170.9" cy="162.5" r="3" fill="#f7c948"/>
+      <ellipse cx="100" cy="146" rx="24" ry="30" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M100 118 L100 100" fill="none"  stroke-width="12" stroke-linejoin="round" stroke-linecap="round" stroke="#5f9fd6"/>
+      <circle cx="100" cy="92" r="14" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M112 90 L126 94 L112 98 Z" fill="#e2b02f" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="106" cy="88" r="2.2" fill="#3f4a52"/>
+      <path d="M96 78 L94 66 M100 76 L100 62 M104 78 L106 66" fill="none"  stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke="#5f9fd6"/>
+      <circle cx="94" cy="64" r="2.4" fill="#4fb3a5"/><circle cx="100" cy="60" r="2.4" fill="#4fb3a5"/><circle cx="106" cy="64" r="2.4" fill="#4fb3a5"/>
+      <path d="M88 174 L86 184 M112 174 L114 184" fill="none"  stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" stroke="#e2b02f"/></g>
+    <g id="sym-flamingo">
+      <path d="M64 124 L60 186 M84 126 L88 186" fill="none"  stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke="#f19a94"/>
+      <ellipse cx="72" cy="110" rx="42" ry="24" fill="#f19a94" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M104 104 Q124 80 112 52 Q106 34 124 32" fill="none"  stroke-width="18" stroke-linejoin="round" stroke-linecap="round" stroke="#3f4a52"/>
+      <path d="M104 104 Q124 80 112 52 Q106 34 124 32" fill="none"  stroke-width="12" stroke-linejoin="round" stroke-linecap="round" stroke="#f19a94"/>
+      <ellipse cx="130" cy="30" rx="13" ry="11" fill="#f19a94" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M140 26 Q154 28 150 36 Q142 38 138 32 Z" fill="#3f4a52" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="126" cy="26" r="2.2" fill="#3f4a52"/>
+      <path d="M44 100 Q60 88 84 96 Q70 108 52 108 Z" fill="#f19a94" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M120 60 Q132 66 122 76" fill="none" stroke="#e8574f" stroke-width="4" opacity="0.6"/></g>
+    <g id="sym-owl">
+      <path d="M44 26 L38 6 L62 20 Z" fill="#a9744f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M112 26 L118 6 L94 20 Z" fill="#a9744f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="78" cy="94" rx="46" ry="52" fill="#a9744f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="78" cy="108" rx="28" ry="34" fill="#fbf6ea" opacity="0.9"/>
+      <circle cx="58" cy="66" r="20" fill="#fbf6ea" stroke="#3f4a52" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="98" cy="66" r="20" fill="#fbf6ea" stroke="#3f4a52" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="58" cy="66" r="6" fill="#3f4a52"/>
+      <circle cx="98" cy="66" r="6" fill="#3f4a52"/>
+      <path d="M78 76 L68 90 L88 90 Z" fill="#e2b02f" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="38" cy="98" rx="10" ry="20" fill="#8a6b4f" opacity="0.7"/>
+      <ellipse cx="118" cy="98" rx="10" ry="20" fill="#8a6b4f" opacity="0.7"/>
+      <path d="M66 144 L60 152 M74 146 L74 154 M82 146 L82 154 M90 144 L96 152" fill="none"  stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" stroke="#e2b02f"/></g>
+    <g id="sym-parrot">
+      <ellipse cx="82" cy="92" rx="30" ry="42" fill="#7cc47f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="88" cy="44" r="24" fill="#e8574f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M104 34 Q128 38 122 58 Q114 68 104 56 Q112 52 106 44 Z" fill="#f7c948" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="82" cy="40" r="3" fill="#3f4a52"/>
+      <ellipse cx="98" cy="96" rx="15" ry="26" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M76 126 L70 170 M84 128 L84 172 M92 128 L98 170" fill="none" stroke="#3f4a52" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" stroke-linecap="round"/>
+      <path d="M76 128 L70 168" fill="none" stroke="#e8574f" stroke-width="6" stroke-linecap="round"/>
+      <path d="M84 130 L84 170" fill="none" stroke="#f7c948" stroke-width="6" stroke-linecap="round"/>
+      <path d="M92 130 L97 168" fill="none" stroke="#5f9fd6" stroke-width="6" stroke-linecap="round"/>
+      <path d="M74 132 L70 144 M92 132 L96 144" fill="none"  stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" stroke="#e2b02f"/></g>
+    <g id="sym-seagull">
+      <ellipse cx="84" cy="90" rx="48" ry="26" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="94" cy="78" rx="32" ry="16" fill="#b9c4cc" stroke="#3f4a52" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="138" cy="58" r="20" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M154 52 L176 60 L154 68 Z" fill="#f7c948" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="144" cy="54" r="2.4" fill="#3f4a52"/>
+      <path d="M32 96 Q10 100 8 114 Q28 110 42 102 Z" fill="#b9c4cc" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M72 114 L70 130 M92 114 L94 130" fill="none"  stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" stroke="#f19a42"/></g>
+    <g id="sym-pigeon">
+      <path d="M30 80 Q10 88 8 102 Q26 96 38 88 Z" fill="#8a9aa0" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="84" cy="86" rx="46" ry="26" fill="#9aa7b2" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="130" cy="52" r="19" fill="#9aa7b2" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M120 66 Q130 78 142 70" fill="none" stroke="#4fb3a5" stroke-width="6" opacity="0.6"/>
+      <path d="M146 48 L164 54 L146 60 Z" fill="#fbf6ea" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="136" cy="48" r="2.4" fill="#3f4a52"/>
+      <ellipse cx="74" cy="84" rx="22" ry="12" fill="#8a9aa0" opacity="0.6"/>
+      <path d="M80 112 L78 128 M94 112 L96 128" fill="none"  stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" stroke="#f19a94"/></g>
+    <g id="sym-crow">
+      <path d="M40 82 Q16 92 12 112 Q36 106 48 94 Z" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="84" cy="86" rx="46" ry="28" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="132" cy="52" r="21" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M148 46 L176 54 L148 62 Z" fill="#8a9aa0" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="140" cy="46" r="2.6" fill="#ffffff"/>
+      <path d="M66 74 Q80 64 96 72 Q84 86 68 86 Z" fill="#8a9aa0" opacity="0.5"/>
+      <path d="M78 112 L74 130 M92 112 L94 130" fill="none"  stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke="#e2b02f"/></g>
+    <g id="sym-sparrow">
+      <path d="M28 74 Q10 82 8 94 Q24 90 34 82 Z" fill="#8a6b4f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="66" cy="70" rx="38" ry="26" fill="#a9744f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="98" cy="46" r="18" fill="#a9744f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M112 42 L132 48 L112 54 Z" fill="#e2b02f" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="104" cy="42" r="2.4" fill="#3f4a52"/>
+      <ellipse cx="60" cy="68" rx="20" ry="12" fill="#8a6b4f" opacity="0.7"/>
+      <circle cx="98" cy="54" r="11" fill="#fbf6ea" opacity="0.8"/>
+      <path d="M64 92 L62 106 M78 92 L80 106" fill="none" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-woodpecker">
+      <ellipse cx="66" cy="104" rx="30" ry="46" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="78" cy="116" rx="16" ry="30" fill="#fbf6ea"/>
+      <circle cx="72" cy="54" r="22" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M50 50 Q52 26 74 26 Q94 28 96 54 Q86 40 70 40 Q58 42 50 50 Z" fill="#e8574f" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M90 52 L124 58 L90 64 Z" fill="#8a9aa0" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="80" cy="50" r="2.6" fill="#ffffff"/>
+      <ellipse cx="44" cy="104" rx="8" ry="22" fill="#8a9aa0" opacity="0.6"/>
+      <path d="M56 148 L50 172 L68 166 Z" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M60 168 L56 176 M76 166 L80 174" fill="none"  stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke="#e2b02f"/></g>
+    <g id="sym-penguin">
+      <ellipse cx="74" cy="102" rx="46" ry="66" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="74" cy="112" rx="30" ry="50" fill="#ffffff"/>
+      <circle cx="60" cy="58" r="11" fill="#ffffff"/>
+      <circle cx="88" cy="58" r="11" fill="#ffffff"/>
+      <circle cx="60" cy="58" r="3" fill="#3f4a52"/>
+      <circle cx="88" cy="58" r="3" fill="#3f4a52"/>
+      <path d="M66 70 L74 84 L82 70 Z" fill="#f19a42" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="28" cy="102" rx="10" ry="28" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="120" cy="102" rx="10" ry="28" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="54" cy="166" rx="14" ry="7" fill="#f19a42" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="94" cy="166" rx="14" ry="7" fill="#f19a42" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    
+      <rect width="1200" height="900" fill="url(#bgSky)"/>
+      <circle cx="1040" cy="120" r="54" fill="#f7c948" opacity="0.9"/><circle cx="1040" cy="120" r="76" fill="#f7c948" opacity="0.2"/>
+      <path d="M0 610 Q180 500 360 570 Q520 630 700 560 Q900 480 1200 570 L1200 900 L0 900 Z" fill="#cfe0a0" opacity="0.55"/>
+      <path d="M0 780 Q300 750 600 780 T1200 780 L1200 900 L0 900 Z" fill="#cfe0a0"/>
+        <g fill="#ffffff" opacity="0.85">
+          <ellipse cx="240" cy="150" rx="80" ry="26"/><ellipse cx="300" cy="134" rx="58" ry="22"/>
+          <ellipse cx="860" cy="220" rx="72" ry="24"/><ellipse cx="916" cy="206" rx="52" ry="20"/>
+          <ellipse cx="620" cy="480" rx="64" ry="20" opacity="0.6"/>
+        </g>
+        <g stroke="#3f4a52" stroke-width="3" fill="none" opacity="0.35">
+          <path d="M420 320 Q432 306 444 320 Q456 306 468 320"/>
+          <path d="M1000 420 Q1010 408 1020 420 Q1030 408 1040 420"/>
+        </g>
+        <g stroke="#4f8f5f" stroke-width="5" stroke-linecap="round" opacity="0.5">
+          <path d="M40 890 Q46 856 42 824 M56 890 Q64 848 68 812"/><path d="M160 890 Q166 856 162 824 M176 890 Q184 848 188 812"/><path d="M280 890 Q286 856 282 824 M296 890 Q304 848 308 812"/><path d="M400 890 Q406 856 402 824 M416 890 Q424 848 428 812"/><path d="M520 890 Q526 856 522 824 M536 890 Q544 848 548 812"/><path d="M640 890 Q646 856 642 824 M656 890 Q664 848 668 812"/><path d="M760 890 Q766 856 762 824 M776 890 Q784 848 788 812"/><path d="M880 890 Q886 856 882 824 M896 890 Q904 848 908 812"/><path d="M1000 890 Q1006 856 1002 824 M1016 890 Q1024 848 1028 812"/><path d="M1120 890 Q1126 856 1122 824 M1136 890 Q1144 848 1148 812"/>
+        </g>
+    
+      <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#c2e2f6"/><stop offset="1" stop-color="#eef7fb"/>
+      </linearGradient>
+    
+    <g id="w-eagle"><use href="#sym-eagle" transform="translate(110 320) rotate(0) scale(0.62) translate(-98 -79)"/></g>
+    <g id="w-swan"><use href="#sym-swan" transform="translate(310 320) rotate(0) scale(0.62) translate(-98 -78)"/></g>
+    <g id="w-peacock"><use href="#sym-peacock" transform="translate(510 320) rotate(0) scale(0.62) translate(-101 -93)"/></g>
+    <g id="w-flamingo"><use href="#sym-flamingo" transform="translate(710 320) rotate(0) scale(0.62) translate(-82 -94)"/></g>
+    <g id="w-owl"><use href="#sym-owl" transform="translate(910 320) rotate(0) scale(0.62) translate(-78 -79)"/></g>
+    <g id="w-parrot"><use href="#sym-parrot" transform="translate(1110 320) rotate(0) scale(0.62) translate(-81 -89)"/></g>
+    <g id="w-seagull"><use href="#sym-seagull" transform="translate(120 690) rotate(0) scale(0.72) translate(-93 -66)"/></g>
+    <g id="w-pigeon"><use href="#sym-pigeon" transform="translate(320 690) rotate(0) scale(0.72) translate(-84 -69)"/></g>
+    <g id="w-crow"><use href="#sym-crow" transform="translate(520 690) rotate(0) scale(0.72) translate(-89 -69)"/></g>
+    <g id="w-sparrow"><use href="#sym-sparrow" transform="translate(720 690) rotate(0) scale(0.72) translate(-71 -59)"/></g>
+    <g id="w-woodpecker"><use href="#sym-woodpecker" transform="translate(920 690) rotate(0) scale(0.72) translate(-66 -89)"/></g>
+    <g id="w-penguin"><use href="#sym-penguin" transform="translate(1120 690) rotate(0) scale(0.72) translate(-74 -89)"/></g>
+  </g>
+</svg>

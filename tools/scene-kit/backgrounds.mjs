@@ -461,4 +461,90 @@ export const BACKGROUNDS = {
       <path d="M1060 437 L1090 437 L1090 486 L1060 486 Z" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>
       <ellipse cx="600" cy="780" rx="440" ry="88" fill="${C.mint}" opacity="0.7"/>`,
   }),
+
+  wild: () => {
+    const base = outdoorBase({ skyTop: '#d6ecbf', skyBottom: '#f0f8e6', horizon: 620, ground: '#9ccc7f' });
+    return {
+      defs: base.defs,
+      body: base.body + `
+        ${treeArt(150, 640, 1.25, '#6aa86a')}
+        ${treeArt(1050, 650, 1.15, '#74b472')}
+        ${treeArt(500, 604, 0.85, '#7fb97d')}
+        ${treeArt(880, 608, 0.75, '#7fb97d')}
+        <g fill="${C.white}" opacity="0.7"><ellipse cx="300" cy="120" rx="72" ry="24"/><ellipse cx="360" cy="106" rx="52" ry="20"/></g>
+        <g fill="${C.white}" opacity="0.55"><ellipse cx="880" cy="180" rx="64" ry="22"/><ellipse cx="934" cy="168" rx="46" ry="17"/></g>
+        <g stroke="${C.greenDark}" stroke-width="4" stroke-linecap="round" opacity="0.5">
+          ${Array.from({ length: 12 }, (_, i) => {
+            const x = i * 100 + 20;
+            return `<path d="M${x} 890 Q${x + 6} 852 ${x + 2} 812 M${x + 16} 890 Q${x + 24} 842 ${x + 28} 800"/>`;
+          }).join('')}
+        </g>`,
+    };
+  },
+
+  sea: () => ({
+    defs: `<defs><linearGradient id="seaGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#e2f5fb"/><stop offset="0.55" stop-color="#a6dcec"/><stop offset="1" stop-color="#74bcd8"/>
+      </linearGradient></defs>`,
+    body: `
+      <rect width="1200" height="900" fill="url(#seaGrad)"/>
+      <path d="M120 0 L300 0 L180 900 L0 900 Z" fill="${C.white}" opacity="0.10"/>
+      <path d="M520 0 L620 0 L560 900 L430 900 Z" fill="${C.white}" opacity="0.08"/>
+      <path d="M900 0 L1000 0 L980 900 L820 900 Z" fill="${C.white}" opacity="0.09"/>
+      <g fill="${C.white}" opacity="0.5">
+        <circle cx="140" cy="200" r="8"/><circle cx="170" cy="168" r="5"/><circle cx="120" cy="160" r="4"/>
+        <circle cx="980" cy="260" r="7"/><circle cx="1010" cy="230" r="4"/>
+        <circle cx="620" cy="470" r="6"/><circle cx="650" cy="440" r="3.6"/>
+        <circle cx="340" cy="520" r="5"/><circle cx="820" cy="120" r="5"/>
+      </g>
+      <path d="M0 764 Q300 726 600 756 Q900 786 1200 748 L1200 900 L0 900 Z" fill="#ecdcae"/>
+      <path d="M0 764 Q300 726 600 756 Q900 786 1200 748" fill="none" stroke="${C.sand}" stroke-width="5" opacity="0.6"/>
+      <g fill="${C.sand}" opacity="0.5">
+        <circle cx="180" cy="820" r="4"/><circle cx="420" cy="850" r="5"/><circle cx="700" cy="820" r="4"/><circle cx="980" cy="856" r="5"/>
+      </g>
+      <g fill="none" stroke="${C.greenDark}" stroke-width="10" stroke-linecap="round" opacity="0.55">
+        <path d="M60 900 Q40 840 60 800 Q80 760 60 724"/>
+        <path d="M1140 900 Q1160 844 1140 806 Q1120 768 1140 732"/>
+      </g>`,
+  }),
+
+  birds: () => {
+    const base = outdoorBase({ skyTop: '#c2e2f6', skyBottom: '#eef7fb', horizon: 780, ground: '#cfe0a0' });
+    return {
+      defs: base.defs,
+      body: base.body + `
+        <g fill="${C.white}" opacity="0.85">
+          <ellipse cx="240" cy="150" rx="80" ry="26"/><ellipse cx="300" cy="134" rx="58" ry="22"/>
+          <ellipse cx="860" cy="220" rx="72" ry="24"/><ellipse cx="916" cy="206" rx="52" ry="20"/>
+          <ellipse cx="620" cy="480" rx="64" ry="20" opacity="0.6"/>
+        </g>
+        <g stroke="${ink}" stroke-width="3" fill="none" opacity="0.35">
+          <path d="M420 320 Q432 306 444 320 Q456 306 468 320"/>
+          <path d="M1000 420 Q1010 408 1020 420 Q1030 408 1040 420"/>
+        </g>
+        <g stroke="${C.greenDark}" stroke-width="5" stroke-linecap="round" opacity="0.5">
+          ${Array.from({ length: 10 }, (_, i) => {
+            const x = i * 120 + 40;
+            return `<path d="M${x} 890 Q${x + 6} 856 ${x + 2} 824 M${x + 16} 890 Q${x + 24} 848 ${x + 28} 812"/>`;
+          }).join('')}
+        </g>`,
+    };
+  },
+
+  farmmore: () => {
+    const base = outdoorBase({ horizon: 600, ground: '#d8e6a8' });
+    return {
+      defs: base.defs,
+      body: base.body + `
+        <g fill="none" stroke="${C.greenDark}" stroke-width="4" opacity="0.3">
+          ${Array.from({ length: 7 }, (_, i) => {
+            const y = 660 + i * 40;
+            return `<path d="M0 ${y} Q300 ${y - 24} 600 ${y} T1200 ${y}"/>`;
+          }).join('')}
+        </g>
+        <path d="M0 600 L1200 600" stroke="${C.brownDark}" stroke-width="4" opacity="0.3" stroke-dasharray="16 20"/>
+        <g fill="${C.white}" opacity="0.7"><ellipse cx="260" cy="130" rx="70" ry="22"/><ellipse cx="318" cy="118" rx="50" ry="18"/></g>
+        <g fill="${C.white}" opacity="0.55"><ellipse cx="940" cy="190" rx="60" ry="20"/><ellipse cx="992" cy="180" rx="44" ry="16"/></g>`,
+    };
+  },
 };

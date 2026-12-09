@@ -120,6 +120,26 @@
       "id": "toys",
       "title": "玩具",
       "emoji": "🧸"
+    },
+    {
+      "id": "wild",
+      "title": "森林",
+      "emoji": "🦊"
+    },
+    {
+      "id": "sea",
+      "title": "海洋",
+      "emoji": "🌊"
+    },
+    {
+      "id": "birds",
+      "title": "飞鸟",
+      "emoji": "🦜"
+    },
+    {
+      "id": "farmmore",
+      "title": "农庄",
+      "emoji": "🚜"
     }
   ]
 }

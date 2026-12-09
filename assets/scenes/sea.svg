@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <title>海洋 · 单词贴贴</title>
+  <defs>
+    <clipPath id="frame"><rect x="2" y="2" width="1196" height="896" rx="32"/></clipPath>
+    <g id="sym-whale">
+      <path d="M20 80 Q28 34 92 32 Q150 32 172 62 L196 34 Q204 70 186 88 Q120 114 62 100 Q28 96 20 80 Z" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M36 88 Q92 110 168 94" fill="none" stroke="#d9f1fb" stroke-width="10" opacity="0.8"/>
+      <circle cx="52" cy="58" r="3.4" fill="#3f4a52"/>
+      <path d="M30 76 Q22 80 20 86" fill="none" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M60 54 Q66 62 78 60" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.7"/>
+      <path d="M96 34 Q98 16 90 8" fill="none" stroke="#a9dcf2" stroke-width="5" opacity="0.9"/>
+      <path d="M104 32 Q108 14 116 12" fill="none" stroke="#a9dcf2" stroke-width="4" opacity="0.7"/></g>
+    <g id="sym-shark">
+      <path d="M18 64 Q60 30 128 36 Q166 40 184 62 Q166 86 128 92 Q60 98 18 64 Z" fill="#8a9aa0" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M96 38 L106 10 L124 36 Z" fill="#8a9aa0" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M184 62 L204 40 Q202 70 192 78 Z" fill="#8a9aa0" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M70 90 L82 106 L94 92 Z" fill="#8a9aa0" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M18 64 L40 58 L36 68 L54 64 L48 74 L66 68" fill="#ffffff" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="44" cy="52" r="3" fill="#3f4a52"/>
+      <path d="M86 50 L86 70 M96 50 L96 70 M106 50 L106 70" fill="none" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.5"/></g>
+    <g id="sym-dolphin">
+      <path d="M16 86 Q26 44 96 40 Q154 38 184 66 Q170 96 116 102 Q56 104 16 86 Z" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M96 42 Q104 14 124 34 Z" fill="#a9dcf2" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M184 66 L204 40 Q202 76 188 88 Z" fill="#a9dcf2" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M52 98 Q58 110 76 104" fill="#a9dcf2" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M34 92 Q96 108 168 90" fill="none" stroke="#d9f1fb" stroke-width="9" opacity="0.7"/>
+      <circle cx="50" cy="62" r="3.2" fill="#3f4a52"/>
+      <path d="M18 80 Q26 86 38 82" fill="none" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M74 52 Q84 64 76 78" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.5"/></g>
+    <g id="sym-jellyfish">
+      <path d="M16 70 Q16 14 76 14 Q136 14 136 70 Q136 80 124 82 L28 82 Q16 80 16 70 Z" fill="#a48bd0" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M30 82 Q42 94 54 82 Q66 94 78 82 Q90 94 102 82 Q114 94 126 82" fill="#a48bd0" opacity="0.8"/>
+      <g fill="none" stroke="#a48bd0" stroke-width="6" stroke-linecap="round"><path d="M40 86 Q32 112 42 132 Q50 148 40 160"/><path d="M62 86 Q58 114 68 134 Q74 150 66 162"/><path d="M88 86 Q92 114 82 134 Q76 150 86 162"/><path d="M110 86 Q118 112 108 132 Q102 148 112 160"/></g>
+      <circle cx="58" cy="54" r="3.4" fill="#3f4a52"/>
+      <circle cx="94" cy="54" r="3.4" fill="#3f4a52"/>
+      <path d="M70 66 Q76 72 82 66" fill="none" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-seahorse">
+      <path d="M70 40 Q104 46 100 78 Q96 106 76 118 Q58 128 66 146 Q72 160 54 164" fill="none"  stroke-width="26" stroke-linejoin="round" stroke-linecap="round" stroke="#3f4a52"/>
+      <path d="M70 40 Q104 46 100 78 Q96 106 76 118 Q58 128 66 146 Q72 160 54 164" fill="none"  stroke-width="18" stroke-linejoin="round" stroke-linecap="round" stroke="#f19a42"/>
+      <circle cx="70" cy="32" r="18" fill="#f19a42" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M54 28 L28 32 L54 40 Z" fill="#f19a42" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M58 16 L60 4 L66 13 L73 2 L77 13 L84 6 L86 18" fill="#f19a42" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="70" cy="28" r="2.8" fill="#3f4a52"/>
+      <path d="M98 66 Q114 74 100 86" fill="#a9dcf2" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M84 84 Q90 90 86 96 M78 100 Q84 106 80 112" fill="none" stroke="#fbf6ea" stroke-width="3" opacity="0.8"/></g>
+    <g id="sym-octopus">
+      <path d="M26 66 Q26 18 85 18 Q144 18 144 66 Q144 82 132 88 L38 88 Q26 82 26 66 Z" fill="#8b6bb8" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="62" cy="56" r="12" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="108" cy="56" r="12" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="64" cy="58" r="5" fill="#3f4a52"/>
+      <circle cx="106" cy="58" r="5" fill="#3f4a52"/>
+      <path d="M78 74 Q85 82 92 74" fill="none" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <g stroke="#3f4a52" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-linecap="round"><path d="M42 88 Q30 110 40 130 Q46 144 34 152"/><path d="M60 90 Q52 114 62 132 Q68 144 58 154"/><path d="M86 90 Q84 116 90 134 Q94 148 84 156"/><path d="M106 90 Q112 112 104 132 Q100 146 110 156"/><path d="M126 88 Q138 108 130 128 Q126 142 138 150"/></g>
+      <g fill="none" stroke="#8b6bb8" stroke-width="10" stroke-linecap="round"><path d="M42 88 Q30 110 40 130 Q46 144 34 152"/><path d="M60 90 Q52 114 62 132 Q68 144 58 154"/><path d="M86 90 Q84 116 90 134 Q94 148 84 156"/><path d="M106 90 Q112 112 104 132 Q100 146 110 156"/><path d="M126 88 Q138 108 130 128 Q126 142 138 150"/></g></g>
+    <g id="sym-fish">
+      <path d="M116 58 L166 30 L156 58 L166 86 Z" fill="#f19a42" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="72" cy="58" rx="52" ry="32" fill="#f19a42" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M56 28 Q66 10 84 24" fill="#e2b02f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M66 86 Q78 100 92 88" fill="#e2b02f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="46" cy="50" r="4" fill="#3f4a52"/>
+      <circle cx="47" cy="49" r="1.4" fill="#ffffff"/>
+      <path d="M26 58 Q20 62 18 66" fill="none" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M62 40 Q60 58 62 76" fill="none" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M84 44 Q90 58 84 72 M100 46 Q106 58 100 70" fill="none" stroke="#fbf6ea" stroke-width="2.4" opacity="0.7"/></g>
+    <g id="sym-crab">
+      <g fill="none" stroke="#3f4a52" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"><path d="M58 92 Q40 108 24 104"/><path d="M64 102 Q52 122 36 124"/><path d="M74 106 Q68 124 58 132"/><path d="M120 92 Q138 108 154 104"/><path d="M114 102 Q126 122 142 124"/><path d="M104 106 Q110 124 120 132"/></g>
+      <ellipse cx="92" cy="72" rx="46" ry="30" fill="#e8574f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M74 46 L68 28 M110 46 L116 28" fill="none" stroke="#3f4a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="68" cy="26" r="8" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="116" cy="26" r="8" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="68" cy="26" r="3" fill="#3f4a52"/>
+      <circle cx="116" cy="26" r="3" fill="#3f4a52"/>
+      <path d="M28 58 Q8 46 10 24 Q32 28 40 50 Q34 58 28 58 Z" fill="#e8574f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M156 58 Q176 46 174 24 Q152 28 144 50 Q150 58 156 58 Z" fill="#e8574f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M76 78 Q92 88 108 78" fill="none" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-starfish">
+      <path d="M81 12 L101 56 L149 58 L113 88 L127 137 L81 108 L35 137 L49 88 L13 58 L61 56 Z" fill="#f19a42" stroke="#3f4a52" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="81" cy="62" r="4" fill="#fbf6ea" opacity="0.85"/>
+      <circle cx="66" cy="96" r="3.4" fill="#fbf6ea" opacity="0.85"/>
+      <circle cx="96" cy="96" r="3.4" fill="#fbf6ea" opacity="0.85"/>
+      <circle cx="81" cy="120" r="3" fill="#fbf6ea" opacity="0.85"/></g>
+    <g id="sym-shell">
+      <path d="M81 114 L14 60 Q26 22 81 20 Q136 22 148 60 Z" fill="#f19a94" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M81 114 L34 44 M81 114 L56 28 M81 114 L81 22 M81 114 L106 28 M81 114 L128 44" fill="none" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" opacity="0.5"/>
+      <circle cx="81" cy="118" r="6" fill="#e2b02f" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-coral">
+      <g fill="none" stroke="#3f4a52" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" stroke-linecap="round"><path d="M30 152 Q34 112 58 98 Q54 70 74 56"/><path d="M58 98 Q82 104 92 84"/><path d="M92 84 Q100 60 124 54"/><path d="M92 84 Q116 96 122 122"/><path d="M74 56 Q80 38 100 34"/><path d="M74 56 Q62 40 46 38"/></g>
+      <g fill="none" stroke="#f19a94" stroke-width="11" stroke-linecap="round"><path d="M30 152 Q34 112 58 98 Q54 70 74 56"/><path d="M58 98 Q82 104 92 84"/><path d="M92 84 Q100 60 124 54"/><path d="M92 84 Q116 96 122 122"/><path d="M74 56 Q80 38 100 34"/><path d="M74 56 Q62 40 46 38"/></g>
+      <circle cx="74" cy="56" r="4" fill="#fbf6ea" opacity="0.8"/>
+      <circle cx="100" cy="34" r="3.4" fill="#fbf6ea" opacity="0.8"/>
+      <circle cx="46" cy="38" r="3.4" fill="#fbf6ea" opacity="0.8"/></g>
+    <g id="sym-wave">
+      <path d="M6 88 Q18 38 66 30 Q112 22 132 52 Q144 80 118 88 Q96 94 92 70 Q90 56 110 52" fill="none"  stroke-width="26" stroke-linejoin="round" stroke-linecap="round" stroke="#3f4a52"/>
+      <path d="M6 88 Q18 38 66 30 Q112 22 132 52 Q144 80 118 88 Q96 94 92 70 Q90 56 110 52" fill="none"  stroke-width="17" stroke-linejoin="round" stroke-linecap="round" stroke="#5f9fd6"/>
+      <path d="M6 88 Q46 78 92 86 Q136 92 172 82" fill="none" stroke="#a9dcf2" stroke-width="7" opacity="0.85"/>
+      <circle cx="120" cy="48" r="6" fill="#ffffff"/>
+      <circle cx="132" cy="42" r="4.4" fill="#ffffff"/>
+      <circle cx="110" cy="44" r="4" fill="#ffffff"/>
+      <circle cx="146" cy="52" r="3" fill="#ffffff"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    
+      <rect width="1200" height="900" fill="url(#seaGrad)"/>
+      <path d="M120 0 L300 0 L180 900 L0 900 Z" fill="#ffffff" opacity="0.10"/>
+      <path d="M520 0 L620 0 L560 900 L430 900 Z" fill="#ffffff" opacity="0.08"/>
+      <path d="M900 0 L1000 0 L980 900 L820 900 Z" fill="#ffffff" opacity="0.09"/>
+      <g fill="#ffffff" opacity="0.5">
+        <circle cx="140" cy="200" r="8"/><circle cx="170" cy="168" r="5"/><circle cx="120" cy="160" r="4"/>
+        <circle cx="980" cy="260" r="7"/><circle cx="1010" cy="230" r="4"/>
+        <circle cx="620" cy="470" r="6"/><circle cx="650" cy="440" r="3.6"/>
+        <circle cx="340" cy="520" r="5"/><circle cx="820" cy="120" r="5"/>
+      </g>
+      <path d="M0 764 Q300 726 600 756 Q900 786 1200 748 L1200 900 L0 900 Z" fill="#ecdcae"/>
+      <path d="M0 764 Q300 726 600 756 Q900 786 1200 748" fill="none" stroke="#e2b02f" stroke-width="5" opacity="0.6"/>
+      <g fill="#e2b02f" opacity="0.5">
+        <circle cx="180" cy="820" r="4"/><circle cx="420" cy="850" r="5"/><circle cx="700" cy="820" r="4"/><circle cx="980" cy="856" r="5"/>
+      </g>
+      <g fill="none" stroke="#4f8f5f" stroke-width="10" stroke-linecap="round" opacity="0.55">
+        <path d="M60 900 Q40 840 60 800 Q80 760 60 724"/>
+        <path d="M1140 900 Q1160 844 1140 806 Q1120 768 1140 732"/>
+      </g>
+    <linearGradient id="seaGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#e2f5fb"/><stop offset="0.55" stop-color="#a6dcec"/><stop offset="1" stop-color="#74bcd8"/>
+      </linearGradient>
+    <g id="w-whale"><use href="#sym-whale" transform="translate(110 330) rotate(0) scale(0.62) translate(-109 -67)"/></g>
+    <g id="w-shark"><use href="#sym-shark" transform="translate(310 330) rotate(0) scale(0.62) translate(-103 -59)"/></g>
+    <g id="w-dolphin"><use href="#sym-dolphin" transform="translate(510 330) rotate(0) scale(0.62) translate(-103 -63)"/></g>
+    <g id="w-jellyfish"><use href="#sym-jellyfish" transform="translate(710 330) rotate(0) scale(0.62) translate(-76 -84)"/></g>
+    <g id="w-seahorse"><use href="#sym-seahorse" transform="translate(910 330) rotate(0) scale(0.62) translate(-66 -94)"/></g>
+    <g id="w-octopus"><use href="#sym-octopus" transform="translate(1110 330) rotate(0) scale(0.62) translate(-86 -79)"/></g>
+    <g id="w-fish"><use href="#sym-fish" transform="translate(120 650) rotate(0) scale(0.74) translate(-88 -59)"/></g>
+    <g id="w-crab"><use href="#sym-crab" transform="translate(320 650) rotate(0) scale(0.74) translate(-91 -66)"/></g>
+    <g id="w-starfish"><use href="#sym-starfish" transform="translate(520 650) rotate(0) scale(0.74) translate(-81 -79)"/></g>
+    <g id="w-shell"><use href="#sym-shell" transform="translate(720 650) rotate(0) scale(0.74) translate(-81 -64)"/></g>
+    <g id="w-coral"><use href="#sym-coral" transform="translate(920 650) rotate(0) scale(0.74) translate(-81 -79)"/></g>
+    <g id="w-wave"><use href="#sym-wave" transform="translate(1120 650) rotate(0) scale(0.74) translate(-94 -54)"/></g>
+  </g>
+</svg>
