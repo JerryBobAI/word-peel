@@ -73,22 +73,6 @@ export function createUI(root, data, game, handlers) {
     else paintQueue.add(job);
   }
 
-  function paintSquare(canvas, instance, size = 168) {
-    const { sx, sy, sw, sh } = cropRect(instance);
-    const job = () => {
-      canvas.width = size;
-      canvas.height = size;
-      const ctx = canvas.getContext('2d');
-      ctx.clearRect(0, 0, size, size);
-      const scale = Math.min(size / sw, size / sh);
-      const dw = Math.max(1, Math.round(sw * scale));
-      const dh = Math.max(1, Math.round(sh * scale));
-      ctx.drawImage(sceneSource, sx, sy, sw, sh, Math.floor((size - dw) / 2), Math.floor((size - dh) / 2), dw, dh);
-    };
-    if (sceneLoaded) job();
-    else paintQueue.add(job);
-  }
-
   for (const word of data.words) {
     word.instances.forEach((instance, index) => {
       const button = document.createElement('button');
@@ -160,14 +144,15 @@ export function createUI(root, data, game, handlers) {
     const stack = slot.querySelector('.slot-stack');
     const badge = slot.querySelector('.slot-badge');
     const count = stack.children.length;
-    const { chip } = createChip('slot-sticker');
-    paintSquare(chip.querySelector('canvas'), instance);
+    const sticker = document.createElement('canvas');
+    sticker.className = 'slot-sticker';
+    paintCrop(sticker, instance);
     const [dx, dy] = STACK_OFFSETS[count % STACK_OFFSETS.length];
     const angle = STACK_ANGLES[count % STACK_ANGLES.length];
     const scale = Math.max(0.86, 1 - count * 0.04);
-    chip.style.transform = `translate(${dx}%, ${dy}%) rotate(${angle}deg) scale(${scale})`;
-    chip.style.zIndex = String(count + 1);
-    stack.append(chip);
+    sticker.style.transform = `translate(${dx}%, ${dy}%) rotate(${angle}deg) scale(${scale})`;
+    sticker.style.zIndex = String(count + 1);
+    stack.append(sticker);
     slot.classList.add('has-stack');
     if (count + 1 >= word.instances.length) slot.classList.add('filled');
     badge.textContent = String(count + 1);
