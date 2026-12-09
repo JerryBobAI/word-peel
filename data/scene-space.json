@@ -1,0 +1,216 @@
+{
+  "id": "space",
+  "title": "太空",
+  "image": "./assets/scenes/space.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "moon",
+      "zh": "月亮",
+      "id": "moon",
+      "sticker": "assets/stickers-l1/moon.svg",
+      "audio": "assets/audio-l1/moon.mp3",
+      "audioZh": "assets/audio-l1/moon-zh.mp3",
+      "instances": [
+        {
+          "x": 0.05347,
+          "y": 0.31018,
+          "w": 0.08473,
+          "h": 0.11298,
+          "selector": "#w-moon > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "earth",
+      "zh": "地球",
+      "id": "earth",
+      "sticker": "assets/stickers-l1/earth.svg",
+      "audio": "assets/audio-l1/earth.mp3",
+      "audioZh": "assets/audio-l1/earth-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2191,
+          "y": 0.3088,
+          "w": 0.0868,
+          "h": 0.11573,
+          "selector": "#w-earth > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "mars",
+      "zh": "火星",
+      "id": "mars",
+      "sticker": "assets/stickers-l1/mars.svg",
+      "audio": "assets/audio-l1/mars.mp3",
+      "audioZh": "assets/audio-l1/mars-zh.mp3",
+      "instances": [
+        {
+          "x": 0.38628,
+          "y": 0.30949,
+          "w": 0.08577,
+          "h": 0.11436,
+          "selector": "#w-mars > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "planet",
+      "zh": "行星",
+      "id": "planet",
+      "sticker": "assets/stickers-l1/planet.svg",
+      "audio": "assets/audio-l1/planet.mp3",
+      "audioZh": "assets/audio-l1/planet-zh.mp3",
+      "instances": [
+        {
+          "x": 0.54985,
+          "y": 0.31431,
+          "w": 0.09197,
+          "h": 0.10471,
+          "selector": "#w-planet > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "spaceship",
+      "zh": "飞船",
+      "id": "spaceship",
+      "sticker": "assets/stickers-l1/spaceship.svg",
+      "audio": "assets/audio-l1/spaceship.mp3",
+      "audioZh": "assets/audio-l1/spaceship-zh.mp3",
+      "instances": [
+        {
+          "x": 0.7067,
+          "y": 0.31776,
+          "w": 0.1116,
+          "h": 0.09782,
+          "selector": "#w-spaceship > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "telescope",
+      "zh": "望远镜",
+      "id": "telescope",
+      "sticker": "assets/stickers-l1/telescope.svg",
+      "audio": "assets/audio-l1/telescope.mp3",
+      "audioZh": "assets/audio-l1/telescope-zh.mp3",
+      "instances": [
+        {
+          "x": 0.87595,
+          "y": 0.31362,
+          "w": 0.10643,
+          "h": 0.10609,
+          "selector": "#w-telescope > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "astronaut",
+      "zh": "宇航员",
+      "id": "astronaut",
+      "sticker": "assets/stickers-l1/astronaut.svg",
+      "audio": "assets/audio-l1/astronaut.mp3",
+      "audioZh": "assets/audio-l1/astronaut-zh.mp3",
+      "instances": [
+        {
+          "x": 0.04423,
+          "y": 0.73271,
+          "w": 0.1032,
+          "h": 0.1568,
+          "selector": "#w-astronaut > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "alien",
+      "zh": "外星人",
+      "id": "alien",
+      "sticker": "assets/stickers-l1/alien.svg",
+      "audio": "assets/audio-l1/alien.mp3",
+      "audioZh": "assets/audio-l1/alien-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2127,
+          "y": 0.73911,
+          "w": 0.0996,
+          "h": 0.144,
+          "selector": "#w-alien > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "comet",
+      "zh": "彗星",
+      "id": "comet",
+      "sticker": "assets/stickers-l1/comet.svg",
+      "audio": "assets/audio-l1/comet.mp3",
+      "audioZh": "assets/audio-l1/comet-zh.mp3",
+      "instances": [
+        {
+          "x": 0.36977,
+          "y": 0.75591,
+          "w": 0.1188,
+          "h": 0.1104,
+          "selector": "#w-comet > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "satellite",
+      "zh": "卫星",
+      "id": "satellite",
+      "sticker": "assets/stickers-l1/satellite.svg",
+      "audio": "assets/audio-l1/satellite.mp3",
+      "audioZh": "assets/audio-l1/satellite-zh.mp3",
+      "instances": [
+        {
+          "x": 0.53343,
+          "y": 0.75431,
+          "w": 0.1248,
+          "h": 0.1136,
+          "selector": "#w-satellite > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "ufo",
+      "zh": "飞碟",
+      "id": "ufo",
+      "sticker": "assets/stickers-l1/ufo.svg",
+      "audio": "assets/audio-l1/ufo.mp3",
+      "audioZh": "assets/audio-l1/ufo-zh.mp3",
+      "instances": [
+        {
+          "x": 0.7007,
+          "y": 0.76151,
+          "w": 0.1236,
+          "h": 0.0992,
+          "selector": "#w-ufo > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "galaxy",
+      "zh": "星系",
+      "id": "galaxy",
+      "sticker": "assets/stickers-l1/galaxy.svg",
+      "audio": "assets/audio-l1/galaxy.mp3",
+      "audioZh": "assets/audio-l1/galaxy-zh.mp3",
+      "instances": [
+        {
+          "x": 0.87697,
+          "y": 0.74151,
+          "w": 0.1044,
+          "h": 0.1392,
+          "selector": "#w-galaxy > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

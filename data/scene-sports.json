@@ -1,0 +1,216 @@
+{
+  "id": "sports",
+  "title": "运动",
+  "image": "./assets/scenes/sports.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "soccer",
+      "zh": "足球",
+      "id": "soccer",
+      "sticker": "assets/stickers-l1/soccer.svg",
+      "audio": "assets/audio-l1/soccer.mp3",
+      "audioZh": "assets/audio-l1/soccer-zh.mp3",
+      "instances": [
+        {
+          "x": 0.05088,
+          "y": 0.30673,
+          "w": 0.0899,
+          "h": 0.11987,
+          "selector": "#w-soccer > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "tennis",
+      "zh": "网球",
+      "id": "tennis",
+      "sticker": "assets/stickers-l1/tennis.svg",
+      "audio": "assets/audio-l1/tennis.mp3",
+      "audioZh": "assets/audio-l1/tennis-zh.mp3",
+      "instances": [
+        {
+          "x": 0.21755,
+          "y": 0.30811,
+          "w": 0.0899,
+          "h": 0.11711,
+          "selector": "#w-tennis > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "baseball",
+      "zh": "棒球",
+      "id": "baseball",
+      "sticker": "assets/stickers-l1/baseball.svg",
+      "audio": "assets/audio-l1/baseball.mp3",
+      "audioZh": "assets/audio-l1/baseball-zh.mp3",
+      "instances": [
+        {
+          "x": 0.38732,
+          "y": 0.31087,
+          "w": 0.0837,
+          "h": 0.1116,
+          "selector": "#w-baseball > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "volleyball",
+      "zh": "排球",
+      "id": "volleyball",
+      "sticker": "assets/stickers-l1/volleyball.svg",
+      "audio": "assets/audio-l1/volleyball.mp3",
+      "audioZh": "assets/audio-l1/volleyball-zh.mp3",
+      "instances": [
+        {
+          "x": 0.55295,
+          "y": 0.30949,
+          "w": 0.08577,
+          "h": 0.11436,
+          "selector": "#w-volleyball > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "badminton",
+      "zh": "羽毛球",
+      "id": "badminton",
+      "sticker": "assets/stickers-l1/badminton.svg",
+      "audio": "assets/audio-l1/badminton.mp3",
+      "audioZh": "assets/audio-l1/badminton-zh.mp3",
+      "instances": [
+        {
+          "x": 0.71652,
+          "y": 0.30536,
+          "w": 0.09197,
+          "h": 0.12262,
+          "selector": "#w-badminton > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "helmet",
+      "zh": "头盔",
+      "id": "helmet",
+      "sticker": "assets/stickers-l1/helmet.svg",
+      "audio": "assets/audio-l1/helmet.mp3",
+      "audioZh": "assets/audio-l1/helmet-zh.mp3",
+      "instances": [
+        {
+          "x": 0.88112,
+          "y": 0.31362,
+          "w": 0.0961,
+          "h": 0.10609,
+          "selector": "#w-helmet > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "trophy",
+      "zh": "奖杯",
+      "id": "trophy",
+      "sticker": "assets/stickers-l1/trophy.svg",
+      "audio": "assets/audio-l1/trophy.mp3",
+      "audioZh": "assets/audio-l1/trophy-zh.mp3",
+      "instances": [
+        {
+          "x": 0.04603,
+          "y": 0.73671,
+          "w": 0.0996,
+          "h": 0.1488,
+          "selector": "#w-trophy > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "medal",
+      "zh": "奖牌",
+      "id": "medal",
+      "sticker": "assets/stickers-l1/medal.svg",
+      "audio": "assets/audio-l1/medal.mp3",
+      "audioZh": "assets/audio-l1/medal-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2199,
+          "y": 0.73671,
+          "w": 0.0852,
+          "h": 0.1488,
+          "selector": "#w-medal > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "whistle",
+      "zh": "口哨",
+      "id": "whistle",
+      "sticker": "assets/stickers-l1/whistle.svg",
+      "audio": "assets/audio-l1/whistle.mp3",
+      "audioZh": "assets/audio-l1/whistle-zh.mp3",
+      "instances": [
+        {
+          "x": 0.37997,
+          "y": 0.76551,
+          "w": 0.0984,
+          "h": 0.0912,
+          "selector": "#w-whistle > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "skateboard",
+      "zh": "滑板",
+      "id": "skateboard",
+      "sticker": "assets/stickers-l1/skateboard.svg",
+      "audio": "assets/audio-l1/skateboard.mp3",
+      "audioZh": "assets/audio-l1/skateboard-zh.mp3",
+      "instances": [
+        {
+          "x": 0.53463,
+          "y": 0.76551,
+          "w": 0.1224,
+          "h": 0.0912,
+          "selector": "#w-skateboard > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "goal",
+      "zh": "球门",
+      "id": "goal",
+      "sticker": "assets/stickers-l1/goal.svg",
+      "audio": "assets/audio-l1/goal.mp3",
+      "audioZh": "assets/audio-l1/goal-zh.mp3",
+      "instances": [
+        {
+          "x": 0.7067,
+          "y": 0.74631,
+          "w": 0.1116,
+          "h": 0.1296,
+          "selector": "#w-goal > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "bowling",
+      "zh": "保龄球",
+      "id": "bowling",
+      "sticker": "assets/stickers-l1/bowling.svg",
+      "audio": "assets/audio-l1/bowling.mp3",
+      "audioZh": "assets/audio-l1/bowling-zh.mp3",
+      "instances": [
+        {
+          "x": 0.87697,
+          "y": 0.74951,
+          "w": 0.1044,
+          "h": 0.1232,
+          "selector": "#w-bowling > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

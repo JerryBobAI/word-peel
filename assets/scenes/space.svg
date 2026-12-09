@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <title>太空 · 单词贴贴</title>
+  <defs>
+    <clipPath id="frame"><rect x="2" y="2" width="1196" height="896" rx="32"/></clipPath>
+    <g id="sym-moon">
+      <circle cx="82" cy="82" r="60" fill="#f7c948" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="58" cy="58" r="11" fill="#e2b02f" opacity="0.75"/>
+      <circle cx="96" cy="48" r="7" fill="#e2b02f" opacity="0.7"/>
+      <circle cx="104" cy="94" r="10" fill="#e2b02f" opacity="0.7"/>
+      <circle cx="64" cy="106" r="7" fill="#e2b02f" opacity="0.7"/></g>
+    <g id="sym-earth">
+      <circle cx="84" cy="84" r="62" fill="#79b8e8" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M52 42 Q76 30 92 46 Q84 62 62 62 Q50 56 52 42 Z" fill="#7cc47f"/>
+      <path d="M104 60 Q128 54 136 76 Q124 92 108 84 Q100 72 104 60 Z" fill="#7cc47f"/>
+      <path d="M60 96 Q80 90 90 108 Q82 128 64 122 Q54 110 60 96 Z" fill="#7cc47f"/>
+      <path d="M30 66 Q48 54 62 60" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.6"/></g>
+    <g id="sym-mars">
+      <circle cx="83" cy="83" r="61" fill="#d9764a" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="66" cy="62" rx="14" ry="9" fill="#b85c38" opacity="0.8"/>
+      <ellipse cx="104" cy="94" rx="18" ry="11" fill="#b85c38" opacity="0.8"/>
+      <ellipse cx="70" cy="112" rx="10" ry="7" fill="#b85c38" opacity="0.8"/>
+      <path d="M66 24 Q83 34 100 24" fill="none" stroke="#fbf6ea" stroke-width="9" opacity="0.8"/></g>
+    <g id="sym-planet">
+      <ellipse cx="88" cy="76" rx="78" ry="22" transform="rotate(-16 88 76)" fill="none" stroke="#e2b02f" stroke-width="10"/>
+      <circle cx="88" cy="76" r="46" fill="#8b6bb8" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M46 64 Q88 54 130 64 M44 84 Q88 96 132 84" fill="none" stroke="#a48bd0" stroke-width="6" opacity="0.7"/>
+      <path d="M18 90 Q88 118 158 74" fill="none" stroke="#e2b02f" stroke-width="10" stroke-linecap="round"/></g>
+    <g id="sym-spaceship">
+      <path d="M20 80 L86 44 Q124 36 158 48 L196 72 L158 90 Q124 100 86 96 Z" fill="#b9c4cc" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M104 54 Q138 46 168 58 L150 68 Q126 62 112 64 Z" fill="#d9f1fb" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M70 94 L54 124 L104 106 Z" fill="#8a9aa0" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M128 98 L150 126 L172 100 Z" fill="#8a9aa0" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M20 80 L4 74 M20 86 L2 88 M20 92 L6 100" stroke="#f7c948" stroke-width="6" stroke-linecap="round"/>
+      <path d="M92 80 L136 80" stroke="#ffffff" stroke-width="3" opacity="0.6"/></g>
+    <g id="sym-telescope">
+      <g transform="rotate(-24 96 68)">
+        <rect x="34" y="52" width="140" height="28" rx="14" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="160" y="44" width="28" height="44" rx="8" fill="#8a9aa0" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="30" y="48" width="16" height="36" rx="6" fill="#8a9aa0" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g stroke="#8a6b4f" stroke-width="6" stroke-linecap="round">
+        <path d="M92 92 L52 148 M92 92 L118 148 M92 92 L88 148"/>
+      </g></g>
+    <g id="sym-astronaut">
+      <rect x="38" y="16" width="96" height="64" rx="32" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="86" cy="48" rx="30" ry="23" fill="#d9f1fb" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M66 42 Q76 34 88 38" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.8"/>
+      <path d="M58 82 L114 82 L120 150 L52 150 Z" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="24" y="86" width="18" height="50" rx="9" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="130" y="86" width="18" height="50" rx="9" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="33" cy="138" r="10" fill="#f19a94" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="139" cy="138" r="10" fill="#f19a94" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="70" y="98" width="32" height="24" rx="5" fill="#a9dcf2" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="78" cy="110" r="3" fill="#f7c948"/>
+      <circle cx="86" cy="110" r="3" fill="#f19a94"/>
+      <circle cx="94" cy="110" r="3" fill="#7cc47f"/>
+      <rect x="60" y="152" width="20" height="30" rx="9" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="92" y="152" width="20" height="30" rx="9" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="56" y="180" width="28" height="12" rx="6" fill="#e2b02f" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="88" y="180" width="28" height="12" rx="6" fill="#e2b02f" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-alien">
+      <path d="M44 34 Q38 14 26 8" fill="none" stroke="#7cc47f" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="24" cy="8" r="6" fill="#f7c948" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M122 34 Q128 14 140 8" fill="none" stroke="#7cc47f" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="142" cy="8" r="6" fill="#f7c948" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M83 22 Q30 34 32 88 Q34 134 83 152 Q132 134 130 88 Q132 34 83 22 Z" fill="#7cc47f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="62" cy="84" rx="14" ry="21" fill="#3f4a52"/>
+      <ellipse cx="104" cy="84" rx="14" ry="21" fill="#3f4a52"/>
+      <circle cx="58" cy="78" r="4" fill="#ffffff" opacity="0.85"/>
+      <circle cx="100" cy="78" r="4" fill="#ffffff" opacity="0.85"/>
+      <path d="M72 122 Q83 130 94 122" fill="none"  stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" stroke="#4f8f5f"/>
+      <path d="M60 152 L106 152" stroke="#4f8f5f" stroke-width="4" opacity="0.6"/></g>
+    <g id="sym-comet">
+      <g stroke-linecap="round" fill="none">
+        <path d="M136 62 Q88 92 22 116" stroke="#f19a42" stroke-width="12" opacity="0.85"/>
+        <path d="M142 76 Q104 102 44 122" stroke="#f7c948" stroke-width="7" opacity="0.8"/>
+        <path d="M128 52 Q92 78 38 104" stroke="#fbf6ea" stroke-width="4" opacity="0.9"/>
+      </g>
+      <circle cx="150" cy="52" r="24" fill="#fbf6ea" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="144" cy="46" r="7" fill="#ffffff" opacity="0.8"/></g>
+    <g id="sym-satellite">
+      <rect x="86" y="48" width="40" height="46" rx="6" fill="#b9c4cc" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="14" y="54" width="64" height="34" rx="4" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="134" y="54" width="64" height="34" rx="4" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <g stroke="#d9f1fb" stroke-width="2">
+        <path d="M14 71 L78 71 M46 54 L46 88 M134 71 L198 71 M166 54 L166 88"/>
+      </g>
+      <path d="M106 48 L106 24" stroke="#8a9aa0" stroke-width="4"/>
+      <path d="M88 22 Q106 6 124 22" fill="none" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-ufo">
+      <path d="M62 62 Q104 20 146 62 Z" fill="#cfe7dd" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="104" cy="66" rx="88" ry="22" fill="#b9c4cc" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <g fill="#f7c948">
+        <circle cx="48" cy="74" r="4.4"/><circle cx="76" cy="74" r="4.4"/><circle cx="104" cy="74" r="4.4"/><circle cx="132" cy="74" r="4.4"/><circle cx="160" cy="74" r="4.4"/>
+      </g>
+      <path d="M74 88 L138 88 L162 118 L50 118 Z" fill="#f7c948" opacity="0.22"/></g>
+    <g id="sym-galaxy">
+      <path d="M86 86 Q118 42 140 72 Q164 106 120 122 Q80 136 56 108 Q34 80 62 56 Q86 38 106 52" fill="none" stroke="#a48bd0" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+      <circle cx="86" cy="86" r="14" fill="#f7c948" opacity="0.8"/>
+      <g fill="#fbf6ea">
+        <circle cx="36" cy="42" r="2.6"/>
+        <circle cx="142" cy="42" r="2.2"/>
+        <circle cx="150" cy="130" r="2.8"/>
+        <circle cx="30" cy="122" r="2.2"/>
+        <circle cx="120" cy="24" r="1.8"/>
+        <circle cx="24" cy="82" r="1.8"/>
+      </g></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    
+      <rect width="1200" height="900" fill="url(#spaceBg)"/>
+      <g fill="#ffffff">
+        <circle cx="37" cy="61" r="0.9" opacity="0.25"/><circle cx="210" cy="158" r="1.6" opacity="0.37"/><circle cx="383" cy="255" r="2.3" opacity="0.49"/><circle cx="556" cy="352" r="0.9" opacity="0.61"/><circle cx="729" cy="449" r="1.6" opacity="0.73"/><circle cx="902" cy="546" r="2.3" opacity="0.25"/><circle cx="1075" cy="643" r="0.9" opacity="0.37"/><circle cx="48" cy="740" r="1.6" opacity="0.49"/><circle cx="221" cy="837" r="2.3" opacity="0.61"/><circle cx="394" cy="34" r="0.9" opacity="0.73"/><circle cx="567" cy="131" r="1.6" opacity="0.25"/><circle cx="740" cy="228" r="2.3" opacity="0.37"/><circle cx="913" cy="325" r="0.9" opacity="0.49"/><circle cx="1086" cy="422" r="1.6" opacity="0.61"/><circle cx="59" cy="519" r="2.3" opacity="0.73"/><circle cx="232" cy="616" r="0.9" opacity="0.25"/><circle cx="405" cy="713" r="1.6" opacity="0.37"/><circle cx="578" cy="810" r="2.3" opacity="0.49"/><circle cx="751" cy="7" r="0.9" opacity="0.61"/><circle cx="924" cy="104" r="1.6" opacity="0.73"/><circle cx="1097" cy="201" r="2.3" opacity="0.25"/><circle cx="70" cy="298" r="0.9" opacity="0.37"/><circle cx="243" cy="395" r="1.6" opacity="0.49"/><circle cx="416" cy="492" r="2.3" opacity="0.61"/><circle cx="589" cy="589" r="0.9" opacity="0.73"/><circle cx="762" cy="686" r="1.6" opacity="0.25"/><circle cx="935" cy="783" r="2.3" opacity="0.37"/><circle cx="1108" cy="880" r="0.9" opacity="0.49"/><circle cx="81" cy="77" r="1.6" opacity="0.61"/><circle cx="254" cy="174" r="2.3" opacity="0.73"/><circle cx="427" cy="271" r="0.9" opacity="0.25"/><circle cx="600" cy="368" r="1.6" opacity="0.37"/><circle cx="773" cy="465" r="2.3" opacity="0.49"/><circle cx="946" cy="562" r="0.9" opacity="0.61"/><circle cx="1119" cy="659" r="1.6" opacity="0.73"/><circle cx="92" cy="756" r="2.3" opacity="0.25"/><circle cx="265" cy="853" r="0.9" opacity="0.37"/><circle cx="438" cy="50" r="1.6" opacity="0.49"/><circle cx="611" cy="147" r="2.3" opacity="0.61"/><circle cx="784" cy="244" r="0.9" opacity="0.73"/><circle cx="957" cy="341" r="1.6" opacity="0.25"/><circle cx="1130" cy="438" r="2.3" opacity="0.37"/><circle cx="103" cy="535" r="0.9" opacity="0.49"/><circle cx="276" cy="632" r="1.6" opacity="0.61"/><circle cx="449" cy="729" r="2.3" opacity="0.73"/><circle cx="622" cy="826" r="0.9" opacity="0.25"/><circle cx="795" cy="23" r="1.6" opacity="0.37"/><circle cx="968" cy="120" r="2.3" opacity="0.49"/><circle cx="1141" cy="217" r="0.9" opacity="0.61"/><circle cx="114" cy="314" r="1.6" opacity="0.73"/><circle cx="287" cy="411" r="2.3" opacity="0.25"/><circle cx="460" cy="508" r="0.9" opacity="0.37"/><circle cx="633" cy="605" r="1.6" opacity="0.49"/><circle cx="806" cy="702" r="2.3" opacity="0.61"/><circle cx="979" cy="799" r="0.9" opacity="0.73"/><circle cx="1152" cy="896" r="1.6" opacity="0.25"/><circle cx="125" cy="93" r="2.3" opacity="0.37"/><circle cx="298" cy="190" r="0.9" opacity="0.49"/><circle cx="471" cy="287" r="1.6" opacity="0.61"/><circle cx="644" cy="384" r="2.3" opacity="0.73"/><circle cx="817" cy="481" r="0.9" opacity="0.25"/><circle cx="990" cy="578" r="1.6" opacity="0.37"/><circle cx="1163" cy="675" r="2.3" opacity="0.49"/><circle cx="136" cy="772" r="0.9" opacity="0.61"/><circle cx="309" cy="869" r="1.6" opacity="0.73"/><circle cx="482" cy="66" r="2.3" opacity="0.25"/><circle cx="655" cy="163" r="0.9" opacity="0.37"/><circle cx="828" cy="260" r="1.6" opacity="0.49"/><circle cx="1001" cy="357" r="2.3" opacity="0.61"/><circle cx="1174" cy="454" r="0.9" opacity="0.73"/><circle cx="147" cy="551" r="1.6" opacity="0.25"/><circle cx="320" cy="648" r="2.3" opacity="0.37"/><circle cx="493" cy="745" r="0.9" opacity="0.49"/><circle cx="666" cy="842" r="1.6" opacity="0.61"/><circle cx="839" cy="39" r="2.3" opacity="0.73"/><circle cx="1012" cy="136" r="0.9" opacity="0.25"/><circle cx="1185" cy="233" r="1.6" opacity="0.37"/><circle cx="158" cy="330" r="2.3" opacity="0.49"/><circle cx="331" cy="427" r="0.9" opacity="0.61"/><circle cx="504" cy="524" r="1.6" opacity="0.73"/><circle cx="677" cy="621" r="2.3" opacity="0.25"/><circle cx="850" cy="718" r="0.9" opacity="0.37"/><circle cx="1023" cy="815" r="1.6" opacity="0.49"/><circle cx="1196" cy="12" r="2.3" opacity="0.61"/><circle cx="169" cy="109" r="0.9" opacity="0.73"/><circle cx="342" cy="206" r="1.6" opacity="0.25"/><circle cx="515" cy="303" r="2.3" opacity="0.37"/><circle cx="688" cy="400" r="0.9" opacity="0.49"/><circle cx="861" cy="497" r="1.6" opacity="0.61"/><circle cx="1034" cy="594" r="2.3" opacity="0.73"/>
+      </g>
+      <ellipse cx="180" cy="740" rx="240" ry="120" fill="#8b6bb8" opacity="0.12"/>
+      <ellipse cx="1040" cy="280" rx="220" ry="110" fill="#a48bd0" opacity="0.1"/>
+      <circle cx="1010" cy="180" r="90" fill="#b9c4cc" opacity="0.16"/>
+      <ellipse cx="1010" cy="180" rx="150" ry="34" fill="none" stroke="#e2b02f" stroke-width="7" opacity="0.22" transform="rotate(-14 1010 180)"/>
+    <radialGradient id="spaceBg" cx="50%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#1d2b52"/><stop offset="1" stop-color="#0c1330"/>
+    </radialGradient>
+    <g id="w-moon"><use href="#sym-moon" transform="translate(115 330) rotate(0) scale(0.62) translate(-82 -82)"/></g>
+    <g id="w-earth"><use href="#sym-earth" transform="translate(315 330) rotate(0) scale(0.62) translate(-84 -84)"/></g>
+    <g id="w-mars"><use href="#sym-mars" transform="translate(515 330) rotate(0) scale(0.62) translate(-83 -83)"/></g>
+    <g id="w-planet"><use href="#sym-planet" transform="translate(715 330) rotate(0) scale(0.62) translate(-89 -76)"/></g>
+    <g id="w-spaceship"><use href="#sym-spaceship" transform="translate(915 330) rotate(0) scale(0.62) translate(-108 -71)"/></g>
+    <g id="w-telescope"><use href="#sym-telescope" transform="translate(1115 330) rotate(0) scale(0.62) translate(-103 -77)"/></g>
+    <g id="w-astronaut"><use href="#sym-astronaut" transform="translate(115 730) rotate(0) scale(0.72) translate(-86 -98)"/></g>
+    <g id="w-alien"><use href="#sym-alien" transform="translate(315 730) rotate(0) scale(0.72) translate(-83 -90)"/></g>
+    <g id="w-comet"><use href="#sym-comet" transform="translate(515 730) rotate(0) scale(0.72) translate(-99 -69)"/></g>
+    <g id="w-satellite"><use href="#sym-satellite" transform="translate(715 730) rotate(0) scale(0.72) translate(-104 -71)"/></g>
+    <g id="w-ufo"><use href="#sym-ufo" transform="translate(915 730) rotate(0) scale(0.72) translate(-103 -62)"/></g>
+    <g id="w-galaxy"><use href="#sym-galaxy" transform="translate(1115 730) rotate(0) scale(0.72) translate(-87 -87)"/></g>
+  </g>
+</svg>

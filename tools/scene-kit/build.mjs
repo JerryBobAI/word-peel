@@ -10,6 +10,7 @@ import { EXTRA } from './symbols-extra.mjs';
 import { BATCH2 } from './symbols-batch2.mjs';
 import { BATCH3 } from './symbols-batch3.mjs';
 import { BATCH4 } from './symbols-batch4.mjs';
+import { BATCH5 } from './symbols-batch5.mjs';
 import { BACKGROUNDS } from './backgrounds.mjs';
 import { SCENES } from './scenes.mjs';
 
@@ -17,7 +18,7 @@ const ROOT = fileURLToPath(new URL('../..', import.meta.url));
 const W = 1200;
 const H = 900;
 
-const SYMBOLS = { ...PEOPLE, ...BODY, ...ANIMALS, ...FOOD, ...OBJECTS, ...EXTRA, ...BATCH2, ...BATCH3, ...BATCH4 };
+const SYMBOLS = { ...PEOPLE, ...BODY, ...ANIMALS, ...FOOD, ...OBJECTS, ...EXTRA, ...BATCH2, ...BATCH3, ...BATCH4, ...BATCH5 };
 
 mkdirSync(join(ROOT, 'assets/scenes'), { recursive: true });
 mkdirSync(join(ROOT, 'assets/stickers-l1'), { recursive: true });
