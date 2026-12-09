@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
-import { mkdirSync } from 'node:fs';
+import { mkdirSync, readFileSync } from 'node:fs';
 import { withApp } from './harness.mjs';
 
 mkdirSync('artifacts', { recursive: true });
+const registry = JSON.parse(readFileSync('data/scenes.json', 'utf8'));
 
 await withApp(async page => {
   const info = await page.evaluate(() => ({
@@ -19,7 +20,7 @@ await withApp(async page => {
   assert.ok(uses > 0, 'SVG 场景应包含贴纸 use 元素');
 
   const chips = await page.locator('.scene-chip').count();
-  assert.equal(chips, 19, '场景栏应列出 19 个场景');
+  assert.equal(chips, registry.scenes.length, `场景栏应列出 ${registry.scenes.length} 个场景`);
   const active = page.locator('.scene-chip.active');
   assert.equal(await active.count(), 1, '当前场景应有唯一 active 标记');
   assert.match(await active.getAttribute('href'), /scene=classroom/);
@@ -35,5 +36,5 @@ await withApp(async page => {
   assert.equal(await page.locator('.slot').count(), campusWords, '校园场景每个单词一个底框');
   assert.match(await page.title(), /校园/);
   assert.match(await page.locator('.scene-chip.active').textContent(), /校园/);
-  console.log(`render-smoke OK ${info.total} hotspots / 19 scenes / switch OK`);
+  console.log(`render-smoke OK ${info.total} hotspots / ${registry.scenes.length} scenes / switch OK`);
 });

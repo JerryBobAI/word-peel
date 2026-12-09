@@ -1,0 +1,182 @@
+{
+  "id": "colors",
+  "title": "颜色",
+  "image": "./assets/scenes/colors.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "red",
+      "zh": "红色",
+      "id": "red",
+      "sticker": "assets/stickers-l1/red.svg",
+      "audio": "assets/audio-l1/red.mp3",
+      "audioZh": "assets/audio-l1/red-zh.mp3",
+      "instances": [
+        {
+          "x": 0.08125,
+          "y": 0.34167,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-red > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "blue",
+      "zh": "蓝色",
+      "id": "blue",
+      "sticker": "assets/stickers-l1/blue.svg",
+      "audio": "assets/audio-l1/blue.mp3",
+      "audioZh": "assets/audio-l1/blue-zh.mp3",
+      "instances": [
+        {
+          "x": 0.26875,
+          "y": 0.34167,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-blue > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "yellow",
+      "zh": "黄色",
+      "id": "yellow",
+      "sticker": "assets/stickers-l1/yellow.svg",
+      "audio": "assets/audio-l1/yellow.mp3",
+      "audioZh": "assets/audio-l1/yellow-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45625,
+          "y": 0.34167,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-yellow > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "green",
+      "zh": "绿色",
+      "id": "green",
+      "sticker": "assets/stickers-l1/green.svg",
+      "audio": "assets/audio-l1/green.mp3",
+      "audioZh": "assets/audio-l1/green-zh.mp3",
+      "instances": [
+        {
+          "x": 0.64375,
+          "y": 0.34167,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-green > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "purple",
+      "zh": "紫色",
+      "id": "purple",
+      "sticker": "assets/stickers-l1/purple.svg",
+      "audio": "assets/audio-l1/purple.mp3",
+      "audioZh": "assets/audio-l1/purple-zh.mp3",
+      "instances": [
+        {
+          "x": 0.83125,
+          "y": 0.34167,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-purple > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "pink",
+      "zh": "粉色",
+      "id": "pink",
+      "sticker": "assets/stickers-l1/pink.svg",
+      "audio": "assets/audio-l1/pink.mp3",
+      "audioZh": "assets/audio-l1/pink-zh.mp3",
+      "instances": [
+        {
+          "x": 0.08125,
+          "y": 0.71944,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-pink > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "brown",
+      "zh": "棕色",
+      "id": "brown",
+      "sticker": "assets/stickers-l1/brown.svg",
+      "audio": "assets/audio-l1/brown.mp3",
+      "audioZh": "assets/audio-l1/brown-zh.mp3",
+      "instances": [
+        {
+          "x": 0.26875,
+          "y": 0.71944,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-brown > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "black",
+      "zh": "黑色",
+      "id": "black",
+      "sticker": "assets/stickers-l1/black.svg",
+      "audio": "assets/audio-l1/black.mp3",
+      "audioZh": "assets/audio-l1/black-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45625,
+          "y": 0.71944,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-black > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "white",
+      "zh": "白色",
+      "id": "white",
+      "sticker": "assets/stickers-l1/white.svg",
+      "audio": "assets/audio-l1/white.mp3",
+      "audioZh": "assets/audio-l1/white-zh.mp3",
+      "instances": [
+        {
+          "x": 0.64375,
+          "y": 0.71944,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-white > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "grey",
+      "zh": "灰色",
+      "id": "grey",
+      "sticker": "assets/stickers-l1/grey.svg",
+      "audio": "assets/audio-l1/grey.mp3",
+      "audioZh": "assets/audio-l1/grey-zh.mp3",
+      "instances": [
+        {
+          "x": 0.83125,
+          "y": 0.71944,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-grey > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

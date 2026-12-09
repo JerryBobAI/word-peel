@@ -1,0 +1,182 @@
+{
+  "id": "shapes",
+  "title": "形状",
+  "image": "./assets/scenes/shapes.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "circle",
+      "zh": "圆形",
+      "id": "circle",
+      "sticker": "assets/stickers-l1/circle.svg",
+      "audio": "assets/audio-l1/circle.mp3",
+      "audioZh": "assets/audio-l1/circle-zh.mp3",
+      "instances": [
+        {
+          "x": 0.08125,
+          "y": 0.34167,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-circle > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "square",
+      "zh": "正方形",
+      "id": "square",
+      "sticker": "assets/stickers-l1/square.svg",
+      "audio": "assets/audio-l1/square.mp3",
+      "audioZh": "assets/audio-l1/square-zh.mp3",
+      "instances": [
+        {
+          "x": 0.26875,
+          "y": 0.34167,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-square > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "triangle",
+      "zh": "三角形",
+      "id": "triangle",
+      "sticker": "assets/stickers-l1/triangle.svg",
+      "audio": "assets/audio-l1/triangle.mp3",
+      "audioZh": "assets/audio-l1/triangle-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45625,
+          "y": 0.34167,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-triangle > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "rectangle",
+      "zh": "长方形",
+      "id": "rectangle",
+      "sticker": "assets/stickers-l1/rectangle.svg",
+      "audio": "assets/audio-l1/rectangle.mp3",
+      "audioZh": "assets/audio-l1/rectangle-zh.mp3",
+      "instances": [
+        {
+          "x": 0.64083,
+          "y": 0.34944,
+          "w": 0.09333,
+          "h": 0.10111,
+          "selector": "#w-rectangle > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "star",
+      "zh": "星形",
+      "id": "star",
+      "sticker": "assets/stickers-l1/star.svg",
+      "audio": "assets/audio-l1/star.mp3",
+      "audioZh": "assets/audio-l1/star-zh.mp3",
+      "instances": [
+        {
+          "x": 0.83125,
+          "y": 0.34167,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-star > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "heart",
+      "zh": "心形",
+      "id": "heart",
+      "sticker": "assets/stickers-l1/heart.svg",
+      "audio": "assets/audio-l1/heart.mp3",
+      "audioZh": "assets/audio-l1/heart-zh.mp3",
+      "instances": [
+        {
+          "x": 0.08125,
+          "y": 0.71944,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-heart > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "oval",
+      "zh": "椭圆形",
+      "id": "oval",
+      "sticker": "assets/stickers-l1/oval.svg",
+      "audio": "assets/audio-l1/oval.mp3",
+      "audioZh": "assets/audio-l1/oval-zh.mp3",
+      "instances": [
+        {
+          "x": 0.26583,
+          "y": 0.73111,
+          "w": 0.09333,
+          "h": 0.09333,
+          "selector": "#w-oval > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "diamond",
+      "zh": "菱形",
+      "id": "diamond",
+      "sticker": "assets/stickers-l1/diamond.svg",
+      "audio": "assets/audio-l1/diamond.mp3",
+      "audioZh": "assets/audio-l1/diamond-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45625,
+          "y": 0.71944,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-diamond > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "cross",
+      "zh": "十字",
+      "id": "cross",
+      "sticker": "assets/stickers-l1/cross.svg",
+      "audio": "assets/audio-l1/cross.mp3",
+      "audioZh": "assets/audio-l1/cross-zh.mp3",
+      "instances": [
+        {
+          "x": 0.64375,
+          "y": 0.71944,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-cross > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "arrow",
+      "zh": "箭头",
+      "id": "arrow",
+      "sticker": "assets/stickers-l1/arrow.svg",
+      "audio": "assets/audio-l1/arrow.mp3",
+      "audioZh": "assets/audio-l1/arrow-zh.mp3",
+      "instances": [
+        {
+          "x": 0.82542,
+          "y": 0.73111,
+          "w": 0.09917,
+          "h": 0.09333,
+          "selector": "#w-arrow > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

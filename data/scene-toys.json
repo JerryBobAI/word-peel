@@ -1,0 +1,182 @@
+{
+  "id": "toys",
+  "title": "玩具",
+  "image": "./assets/scenes/toys.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "ball",
+      "zh": "球",
+      "id": "ball",
+      "sticker": "assets/stickers-l1/ball.svg",
+      "audio": "assets/audio-l1/ball.mp3",
+      "audioZh": "assets/audio-l1/ball-zh.mp3",
+      "instances": [
+        {
+          "x": 0.08125,
+          "y": 0.34167,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-ball > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "doll",
+      "zh": "娃娃",
+      "id": "doll",
+      "sticker": "assets/stickers-l1/doll.svg",
+      "audio": "assets/audio-l1/doll.mp3",
+      "audioZh": "assets/audio-l1/doll-zh.mp3",
+      "instances": [
+        {
+          "x": 0.27458,
+          "y": 0.33,
+          "w": 0.07583,
+          "h": 0.14,
+          "selector": "#w-doll > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "robot",
+      "zh": "机器人",
+      "id": "robot",
+      "sticker": "assets/stickers-l1/robot.svg",
+      "audio": "assets/audio-l1/robot.mp3",
+      "audioZh": "assets/audio-l1/robot-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45333,
+          "y": 0.33389,
+          "w": 0.09333,
+          "h": 0.13222,
+          "selector": "#w-robot > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "train",
+      "zh": "火车",
+      "id": "train",
+      "sticker": "assets/stickers-l1/train.svg",
+      "audio": "assets/audio-l1/train.mp3",
+      "audioZh": "assets/audio-l1/train-zh.mp3",
+      "instances": [
+        {
+          "x": 0.63208,
+          "y": 0.34556,
+          "w": 0.11083,
+          "h": 0.10889,
+          "selector": "#w-train > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "blocks",
+      "zh": "积木",
+      "id": "blocks",
+      "sticker": "assets/stickers-l1/blocks.svg",
+      "audio": "assets/audio-l1/blocks.mp3",
+      "audioZh": "assets/audio-l1/blocks-zh.mp3",
+      "instances": [
+        {
+          "x": 0.82542,
+          "y": 0.33778,
+          "w": 0.09917,
+          "h": 0.12444,
+          "selector": "#w-blocks > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "teddy",
+      "zh": "泰迪熊",
+      "id": "teddy",
+      "sticker": "assets/stickers-l1/teddy.svg",
+      "audio": "assets/audio-l1/teddy.mp3",
+      "audioZh": "assets/audio-l1/teddy-zh.mp3",
+      "instances": [
+        {
+          "x": 0.08125,
+          "y": 0.71167,
+          "w": 0.0875,
+          "h": 0.13222,
+          "selector": "#w-teddy > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "puzzle",
+      "zh": "拼图",
+      "id": "puzzle",
+      "sticker": "assets/stickers-l1/puzzle.svg",
+      "audio": "assets/audio-l1/puzzle.mp3",
+      "audioZh": "assets/audio-l1/puzzle-zh.mp3",
+      "instances": [
+        {
+          "x": 0.26,
+          "y": 0.72333,
+          "w": 0.105,
+          "h": 0.10889,
+          "selector": "#w-puzzle > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "drum",
+      "zh": "鼓",
+      "id": "drum",
+      "sticker": "assets/stickers-l1/drum.svg",
+      "audio": "assets/audio-l1/drum.mp3",
+      "audioZh": "assets/audio-l1/drum-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45333,
+          "y": 0.71944,
+          "w": 0.09333,
+          "h": 0.11667,
+          "selector": "#w-drum > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "yoyo",
+      "zh": "悠悠球",
+      "id": "yoyo",
+      "sticker": "assets/stickers-l1/yoyo.svg",
+      "audio": "assets/audio-l1/yoyo.mp3",
+      "audioZh": "assets/audio-l1/yoyo-zh.mp3",
+      "instances": [
+        {
+          "x": 0.64375,
+          "y": 0.71556,
+          "w": 0.0875,
+          "h": 0.12444,
+          "selector": "#w-yoyo > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "rocket",
+      "zh": "火箭",
+      "id": "rocket",
+      "sticker": "assets/stickers-l1/rocket.svg",
+      "audio": "assets/audio-l1/rocket.mp3",
+      "audioZh": "assets/audio-l1/rocket-zh.mp3",
+      "instances": [
+        {
+          "x": 0.83417,
+          "y": 0.70778,
+          "w": 0.08167,
+          "h": 0.14,
+          "selector": "#w-rocket > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

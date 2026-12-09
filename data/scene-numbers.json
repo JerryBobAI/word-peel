@@ -1,0 +1,182 @@
+{
+  "id": "numbers",
+  "title": "数字",
+  "image": "./assets/scenes/numbers.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "one",
+      "zh": "一",
+      "id": "one",
+      "sticker": "assets/stickers-l1/one.svg",
+      "audio": "assets/audio-l1/one.mp3",
+      "audioZh": "assets/audio-l1/one-zh.mp3",
+      "instances": [
+        {
+          "x": 0.08125,
+          "y": 0.33,
+          "w": 0.0875,
+          "h": 0.14,
+          "selector": "#w-one > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "two",
+      "zh": "二",
+      "id": "two",
+      "sticker": "assets/stickers-l1/two.svg",
+      "audio": "assets/audio-l1/two.mp3",
+      "audioZh": "assets/audio-l1/two-zh.mp3",
+      "instances": [
+        {
+          "x": 0.26875,
+          "y": 0.33,
+          "w": 0.0875,
+          "h": 0.14,
+          "selector": "#w-two > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "three",
+      "zh": "三",
+      "id": "three",
+      "sticker": "assets/stickers-l1/three.svg",
+      "audio": "assets/audio-l1/three.mp3",
+      "audioZh": "assets/audio-l1/three-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45625,
+          "y": 0.33,
+          "w": 0.0875,
+          "h": 0.14,
+          "selector": "#w-three > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "four",
+      "zh": "四",
+      "id": "four",
+      "sticker": "assets/stickers-l1/four.svg",
+      "audio": "assets/audio-l1/four.mp3",
+      "audioZh": "assets/audio-l1/four-zh.mp3",
+      "instances": [
+        {
+          "x": 0.64375,
+          "y": 0.33,
+          "w": 0.0875,
+          "h": 0.14,
+          "selector": "#w-four > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "five",
+      "zh": "五",
+      "id": "five",
+      "sticker": "assets/stickers-l1/five.svg",
+      "audio": "assets/audio-l1/five.mp3",
+      "audioZh": "assets/audio-l1/five-zh.mp3",
+      "instances": [
+        {
+          "x": 0.83125,
+          "y": 0.33,
+          "w": 0.0875,
+          "h": 0.14,
+          "selector": "#w-five > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "six",
+      "zh": "六",
+      "id": "six",
+      "sticker": "assets/stickers-l1/six.svg",
+      "audio": "assets/audio-l1/six.mp3",
+      "audioZh": "assets/audio-l1/six-zh.mp3",
+      "instances": [
+        {
+          "x": 0.08125,
+          "y": 0.70778,
+          "w": 0.0875,
+          "h": 0.14,
+          "selector": "#w-six > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "seven",
+      "zh": "七",
+      "id": "seven",
+      "sticker": "assets/stickers-l1/seven.svg",
+      "audio": "assets/audio-l1/seven.mp3",
+      "audioZh": "assets/audio-l1/seven-zh.mp3",
+      "instances": [
+        {
+          "x": 0.26875,
+          "y": 0.70778,
+          "w": 0.0875,
+          "h": 0.14,
+          "selector": "#w-seven > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "eight",
+      "zh": "八",
+      "id": "eight",
+      "sticker": "assets/stickers-l1/eight.svg",
+      "audio": "assets/audio-l1/eight.mp3",
+      "audioZh": "assets/audio-l1/eight-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45625,
+          "y": 0.70778,
+          "w": 0.0875,
+          "h": 0.14,
+          "selector": "#w-eight > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "nine",
+      "zh": "九",
+      "id": "nine",
+      "sticker": "assets/stickers-l1/nine.svg",
+      "audio": "assets/audio-l1/nine.mp3",
+      "audioZh": "assets/audio-l1/nine-zh.mp3",
+      "instances": [
+        {
+          "x": 0.64375,
+          "y": 0.70778,
+          "w": 0.0875,
+          "h": 0.14,
+          "selector": "#w-nine > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "ten",
+      "zh": "十",
+      "id": "ten",
+      "sticker": "assets/stickers-l1/ten.svg",
+      "audio": "assets/audio-l1/ten.mp3",
+      "audioZh": "assets/audio-l1/ten-zh.mp3",
+      "instances": [
+        {
+          "x": 0.83125,
+          "y": 0.70778,
+          "w": 0.0875,
+          "h": 0.14,
+          "selector": "#w-ten > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}
