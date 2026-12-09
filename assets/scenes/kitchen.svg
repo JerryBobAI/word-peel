@@ -34,6 +34,37 @@
         <rect x="8" y="36" width="124" height="8" rx="4" fill="#a9744f" stroke="#3f4a52" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
         <path d="M8 24 L132 24 M8 40 L132 40" stroke="#8a6b4f" stroke-width="1.4" opacity="0.5"/>
       </g></g>
+    <g id="sym-cup">
+      <path d="M16 22 L84 22 L78 84 Q76 94 64 94 L36 94 Q24 94 22 84 Z" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M16 22 L84 22 L82 40 L18 40 Z" fill="#a9dcf2"/>
+      <path d="M84 34 Q102 36 100 52 Q98 68 80 68" fill="none" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M34 52 L34 74 M50 52 L50 74 M66 52 L66 74" stroke="#b9c4cc" stroke-width="3" stroke-linecap="round"/></g>
+    <g id="sym-pot">
+      <path d="M22 40 L128 40 L120 104 Q118 112 108 112 L42 112 Q32 112 30 104 Z" fill="#b9c4cc" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="14" y="28" width="122" height="16" rx="8" fill="#8a9aa0" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="75" cy="20" r="8" fill="#8a9aa0" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M22 62 L128 62" stroke="#8a9aa0" stroke-width="3"/>
+      <path d="M40 76 L40 96 M110 76 L110 96" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.6"/></g>
+    <g id="sym-pan">
+      <ellipse cx="66" cy="44" rx="56" ry="30" fill="#8a9aa0" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="66" cy="40" rx="44" ry="21" fill="#b9c4cc"/>
+      <path d="M118 44 L180 32" stroke="#3f4a52" stroke-width="9" stroke-linecap="round"/>
+      <path d="M118 44 L180 32" stroke="#a9744f" stroke-width="5" stroke-linecap="round"/>
+      <ellipse cx="66" cy="40" rx="26" ry="12" fill="#f7c948" opacity="0.5"/></g>
+    <g id="sym-kettle">
+      <path d="M30 46 Q30 104 62 112 L78 112 Q110 104 110 46 Z" fill="#4fb3a5" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="36" y="34" width="68" height="14" rx="7" fill="#4fb3a5" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M44 34 Q70 6 96 34" fill="none" stroke="#3f4a52" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M110 56 L130 44" stroke="#3f4a52" stroke-width="7" stroke-linecap="round"/>
+      <path d="M110 56 L130 44" stroke="#4fb3a5" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M52 66 Q70 58 88 66" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round" opacity="0.7"/></g>
+    <g id="sym-egg">
+      <path d="M45 12 Q78 12 78 58 Q78 96 45 96 Q12 96 12 58 Q12 12 45 12 Z" fill="#fbf6ea" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M30 34 Q36 26 46 26" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/></g>
+    <g id="sym-bread">
+      <path d="M10 58 Q10 18 46 14 Q80 10 112 16 Q150 20 150 58 L150 86 Q150 92 142 92 L18 92 Q10 92 10 86 Z" fill="#e2b02f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M36 30 L28 70 M66 24 L58 70 M96 26 L88 70 M126 32 L118 70" stroke="#a9744f" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M10 58 L150 58" stroke="#8a6b4f" stroke-width="2.4" opacity="0.6"/></g>
   </defs>
   <g clip-path="url(#frame)">
     
@@ -72,5 +103,11 @@
       <use href="#sym-plate" transform="translate(200 790) rotate(0) scale(1.2) translate(-70 -35)"/></g>
     <g id="w-chopsticks"><use href="#sym-chopsticks" transform="translate(620 795) rotate(0) scale(1.35) translate(-70 -30)"/>
       <use href="#sym-chopsticks" transform="translate(940 545) rotate(18) scale(1.15) translate(-70 -30)"/></g>
+    <g id="w-cup"><use href="#sym-cup" transform="translate(70 560) rotate(0) scale(1) translate(-50 -50)"/></g>
+    <g id="w-pot"><use href="#sym-pot" transform="translate(340 690) rotate(0) scale(0.9) translate(-75 -60)"/></g>
+    <g id="w-pan"><use href="#sym-pan" transform="translate(700 690) rotate(0) scale(0.9) translate(-95 -40)"/></g>
+    <g id="w-kettle"><use href="#sym-kettle" transform="translate(1140 670) rotate(0) scale(0.65) translate(-70 -65)"/></g>
+    <g id="w-egg"><use href="#sym-egg" transform="translate(880 690) rotate(0) scale(1) translate(-45 -55)"/></g>
+    <g id="w-bread"><use href="#sym-bread" transform="translate(520 690) rotate(0) scale(0.9) translate(-80 -50)"/></g>
   </g>
 </svg>

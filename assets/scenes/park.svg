@@ -46,6 +46,52 @@
       <path d="M40 56 Q50 26 84 26 Q118 26 130 56" fill="none"  stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke="#8a6b4f"/>
       <rect x="50" y="40" width="60" height="22" rx="6" fill="#a9744f" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
       <path d="M50 50 L110 50" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-kite">
+      <path d="M65 6 L118 58 L65 118 L12 58 Z" fill="#f19a94" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M65 6 L65 118 M12 58 L118 58" stroke="#ffffff" stroke-width="3" opacity="0.8"/>
+      <path d="M65 118 Q52 138 72 146 Q52 158 68 168" fill="none" stroke="#3f4a52" stroke-width="2.6"/>
+      <path d="M60 138 L50 132 M60 138 L72 132 M62 158 L50 152 M62 158 L74 152" stroke="#5f9fd6" stroke-width="3" stroke-linecap="round"/></g>
+    <g id="sym-tree">
+      <rect x="66" y="126" width="18" height="60" rx="6" fill="#a9744f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M75 132 Q62 120 54 104" fill="none" stroke="#8a6b4f" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="75" cy="74" r="50" fill="#7cc47f" stroke="#3f4a52" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="36" cy="98" r="28" fill="#4f8f5f" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="116" cy="98" r="26" fill="#4f8f5f" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="92" cy="48" r="22" fill="#7cc47f" opacity="0.9"/>
+      <circle cx="58" cy="60" r="8" fill="#f19a94" opacity="0.85"/>
+      <circle cx="96" cy="82" r="7" fill="#f7c948" opacity="0.9"/>
+      <circle cx="42" cy="86" r="6" fill="#f7c948" opacity="0.85"/></g>
+    <g id="sym-flower">
+      <path d="M50 146 Q46 108 50 72" fill="none" stroke="#4f8f5f" stroke-width="6" stroke-linecap="round"/>
+      <path d="M50 112 Q30 104 24 88 Q44 88 52 104 Z" fill="#7cc47f" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M50 126 Q70 120 78 104 Q58 102 48 118 Z" fill="#7cc47f" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <g fill="#f19a94" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+        <circle cx="50" cy="20" r="15"/>
+        <circle cx="70" cy="34" r="15"/>
+        <circle cx="62" cy="58" r="15"/>
+        <circle cx="38" cy="58" r="15"/>
+        <circle cx="30" cy="34" r="15"/>
+      </g>
+      <circle cx="50" cy="42" r="13" fill="#f7c948" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-balloon">
+      <ellipse cx="50" cy="48" rx="40" ry="46" fill="#f19a94" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M50 94 L44 106 L56 106 Z" fill="#f19a94" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M50 106 Q44 128 54 142 Q64 152 56 158" fill="none" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M28 34 Q34 22 46 20" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.8"/></g>
+    <g id="sym-bird">
+      <ellipse cx="58" cy="52" rx="34" ry="26" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="88" cy="36" r="17" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M102 34 L118 40 L102 46 Z" fill="#f19a42" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="92" cy="32" r="2.6" fill="#3f4a52"/>
+      <path d="M40 46 Q58 26 76 46 Q58 58 40 46 Z" fill="#a9dcf2"/>
+      <path d="M28 60 Q8 54 12 70 Q22 66 28 60 Z" fill="#a9dcf2" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M52 76 L50 84 M66 76 L68 84" stroke="#f19a42" stroke-width="3" stroke-linecap="round"/></g>
+    <g id="sym-seesaw">
+      <path d="M14 20 L176 34" stroke="#3f4a52" stroke-width="10" stroke-linecap="round"/>
+      <path d="M14 20 L176 34" stroke="#f7c948" stroke-width="5" stroke-linecap="round"/>
+      <path d="M95 30 L85 78 L105 78 Z" fill="#f19a94" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="14" y="12" width="26" height="10" rx="4" fill="#5f9fd6" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="152" y="24" width="26" height="10" rx="4" fill="#7cc47f" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></g>
   </defs>
   <g clip-path="url(#frame)">
     
@@ -81,5 +127,11 @@
       <use href="#sym-sport" transform="translate(880 840) rotate(0) scale(0.85) translate(-65 -50)"/></g>
     <g id="w-picnic"><use href="#sym-picnic" transform="translate(140 800) rotate(0) scale(1) translate(-85 -60)"/>
       <use href="#sym-picnic" transform="translate(760 820) rotate(0) scale(0.95) translate(-85 -60)"/></g>
+    <g id="w-kite"><use href="#sym-kite" transform="translate(900 300) rotate(0) scale(0.8) translate(-65 -85)"/></g>
+    <g id="w-tree"><use href="#sym-tree" transform="translate(1020 585) rotate(0) scale(0.5) translate(-75 -95)"/></g>
+    <g id="w-flower"><use href="#sym-flower" transform="translate(1130 860) rotate(0) scale(0.5) translate(-50 -75)"/></g>
+    <g id="w-balloon"><use href="#sym-balloon" transform="translate(150 300) rotate(0) scale(0.7) translate(-50 -80)"/></g>
+    <g id="w-bird"><use href="#sym-bird" transform="translate(300 320) rotate(0) scale(0.7) translate(-60 -45)"/></g>
+    <g id="w-seesaw"><use href="#sym-seesaw" transform="translate(680 560) rotate(0) scale(0.5) translate(-95 -45)"/></g>
   </g>
 </svg>

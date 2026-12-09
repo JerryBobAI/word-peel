@@ -65,10 +65,10 @@
           "selector": "#w-ruler > use:nth-of-type(1)"
         },
         {
-          "x": 0.6497,
-          "y": 0.8031,
-          "w": 0.16726,
-          "h": 0.08268,
+          "x": 0.63067,
+          "y": 0.73939,
+          "w": 0.15532,
+          "h": 0.07678,
           "selector": "#w-ruler > use:nth-of-type(2)"
         }
       ]
@@ -142,6 +142,108 @@
           "w": 0.10322,
           "h": 0.06141,
           "selector": "#w-crayon > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "computer",
+      "zh": "电脑",
+      "id": "computer",
+      "sticker": "assets/stickers-l1/computer.svg",
+      "audio": "assets/audio-l1/computer.mp3",
+      "audioZh": "assets/audio-l1/computer-zh.mp3",
+      "instances": [
+        {
+          "x": 0.69167,
+          "y": 0.26667,
+          "w": 0.11667,
+          "h": 0.13333,
+          "selector": "#w-computer > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "fan",
+      "zh": "风扇",
+      "id": "fan",
+      "sticker": "assets/stickers-l1/fan.svg",
+      "audio": "assets/audio-l1/fan.mp3",
+      "audioZh": "assets/audio-l1/fan-zh.mp3",
+      "instances": [
+        {
+          "x": 0.00875,
+          "y": 0.14,
+          "w": 0.0825,
+          "h": 0.12,
+          "selector": "#w-fan > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "book",
+      "zh": "书",
+      "id": "book",
+      "sticker": "assets/stickers-l1/book.svg",
+      "audio": "assets/audio-l1/book.mp3",
+      "audioZh": "assets/audio-l1/book-zh.mp3",
+      "instances": [
+        {
+          "x": 0.22625,
+          "y": 0.72778,
+          "w": 0.0975,
+          "h": 0.1,
+          "selector": "#w-book > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "desk",
+      "zh": "书桌",
+      "id": "desk",
+      "sticker": "assets/stickers-l1/desk.svg",
+      "audio": "assets/audio-l1/desk.mp3",
+      "audioZh": "assets/audio-l1/desk-zh.mp3",
+      "instances": [
+        {
+          "x": 0.32917,
+          "y": 0.6,
+          "w": 0.14167,
+          "h": 0.13333,
+          "selector": "#w-desk > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "chair",
+      "zh": "椅子",
+      "id": "chair",
+      "sticker": "assets/stickers-l1/chair.svg",
+      "audio": "assets/audio-l1/chair.mp3",
+      "audioZh": "assets/audio-l1/chair-zh.mp3",
+      "instances": [
+        {
+          "x": 0.81083,
+          "y": 0.49861,
+          "w": 0.095,
+          "h": 0.15833,
+          "selector": "#w-chair > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "clock",
+      "zh": "钟",
+      "id": "clock",
+      "sticker": "assets/stickers-l1/clock.svg",
+      "audio": "assets/audio-l1/clock.mp3",
+      "audioZh": "assets/audio-l1/clock-zh.mp3",
+      "instances": [
+        {
+          "x": 0.87542,
+          "y": 0.11167,
+          "w": 0.0825,
+          "h": 0.11,
+          "selector": "#w-clock > use:nth-of-type(1)"
         }
       ]
     }

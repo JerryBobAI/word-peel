@@ -171,6 +171,74 @@
           "selector": "#w-leaf > use:nth-of-type(2)"
         }
       ]
+    },
+    {
+      "en": "spring",
+      "zh": "春天",
+      "id": "spring",
+      "sticker": "assets/stickers-l1/spring.svg",
+      "audio": "assets/audio-l1/spring.mp3",
+      "audioZh": "assets/audio-l1/spring-zh.mp3",
+      "instances": [
+        {
+          "x": 0.21333,
+          "y": 0.17333,
+          "w": 0.10667,
+          "h": 0.14222,
+          "selector": "#w-spring > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "rain",
+      "zh": "雨",
+      "id": "rain",
+      "sticker": "assets/stickers-l1/rain.svg",
+      "audio": "assets/audio-l1/rain.mp3",
+      "audioZh": "assets/audio-l1/rain-zh.mp3",
+      "instances": [
+        {
+          "x": 0.48833,
+          "y": 0.26667,
+          "w": 0.10667,
+          "h": 0.13333,
+          "selector": "#w-rain > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "mushroom",
+      "zh": "蘑菇",
+      "id": "mushroom",
+      "sticker": "assets/stickers-l1/mushroom.svg",
+      "audio": "assets/audio-l1/mushroom.mp3",
+      "audioZh": "assets/audio-l1/mushroom-zh.mp3",
+      "instances": [
+        {
+          "x": 0.85625,
+          "y": 0.40833,
+          "w": 0.0875,
+          "h": 0.11667,
+          "selector": "#w-mushroom > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "flower",
+      "zh": "花",
+      "id": "flower",
+      "sticker": "assets/stickers-l1/flower.svg",
+      "audio": "assets/audio-l1/flower.mp3",
+      "audioZh": "assets/audio-l1/flower-zh.mp3",
+      "instances": [
+        {
+          "x": 0.13958,
+          "y": 0.06806,
+          "w": 0.05417,
+          "h": 0.10833,
+          "selector": "#w-flower > use:nth-of-type(1)"
+        }
+      ]
     }
   ]
 }

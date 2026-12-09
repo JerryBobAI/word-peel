@@ -6,6 +6,7 @@ import { PEOPLE, BODY } from './people.mjs';
 import { ANIMALS } from './animals.mjs';
 import { FOOD } from './food.mjs';
 import { OBJECTS } from './objects.mjs';
+import { EXTRA } from './symbols-extra.mjs';
 import { BACKGROUNDS } from './backgrounds.mjs';
 import { SCENES } from './scenes.mjs';
 
@@ -13,7 +14,7 @@ const ROOT = fileURLToPath(new URL('../..', import.meta.url));
 const W = 1200;
 const H = 900;
 
-const SYMBOLS = { ...PEOPLE, ...BODY, ...ANIMALS, ...FOOD, ...OBJECTS };
+const SYMBOLS = { ...PEOPLE, ...BODY, ...ANIMALS, ...FOOD, ...OBJECTS, ...EXTRA };
 
 mkdirSync(join(ROOT, 'assets/scenes'), { recursive: true });
 mkdirSync(join(ROOT, 'assets/stickers-l1'), { recursive: true });

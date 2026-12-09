@@ -157,6 +157,74 @@
           "selector": "#w-puppy > use:nth-of-type(2)"
         }
       ]
+    },
+    {
+      "en": "elephant",
+      "zh": "大象",
+      "id": "elephant",
+      "sticker": "assets/stickers-l1/elephant.svg",
+      "audio": "assets/audio-l1/elephant.mp3",
+      "audioZh": "assets/audio-l1/elephant-zh.mp3",
+      "instances": [
+        {
+          "x": 0.14708,
+          "y": 0.46722,
+          "w": 0.1225,
+          "h": 0.13222,
+          "selector": "#w-elephant > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "lion",
+      "zh": "狮子",
+      "id": "lion",
+      "sticker": "assets/stickers-l1/lion.svg",
+      "audio": "assets/audio-l1/lion.mp3",
+      "audioZh": "assets/audio-l1/lion-zh.mp3",
+      "instances": [
+        {
+          "x": 0.36417,
+          "y": 0.45222,
+          "w": 0.105,
+          "h": 0.14,
+          "selector": "#w-lion > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "tiger",
+      "zh": "老虎",
+      "id": "tiger",
+      "sticker": "assets/stickers-l1/tiger.svg",
+      "audio": "assets/audio-l1/tiger.mp3",
+      "audioZh": "assets/audio-l1/tiger-zh.mp3",
+      "instances": [
+        {
+          "x": 0.57792,
+          "y": 0.45611,
+          "w": 0.11083,
+          "h": 0.13222,
+          "selector": "#w-tiger > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "monkey",
+      "zh": "猴子",
+      "id": "monkey",
+      "sticker": "assets/stickers-l1/monkey.svg",
+      "audio": "assets/audio-l1/monkey.mp3",
+      "audioZh": "assets/audio-l1/monkey-zh.mp3",
+      "instances": [
+        {
+          "x": 0.79271,
+          "y": 0.46083,
+          "w": 0.08125,
+          "h": 0.12278,
+          "selector": "#w-monkey > use:nth-of-type(1)"
+        }
+      ]
     }
   ]
 }

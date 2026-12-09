@@ -109,6 +109,108 @@
           "selector": "#w-house > use:nth-of-type(1)"
         }
       ]
+    },
+    {
+      "en": "bed",
+      "zh": "床",
+      "id": "bed",
+      "sticker": "assets/stickers-l1/bed.svg",
+      "audio": "assets/audio-l1/bed.mp3",
+      "audioZh": "assets/audio-l1/bed-zh.mp3",
+      "instances": [
+        {
+          "x": 0.67875,
+          "y": 0.78444,
+          "w": 0.1425,
+          "h": 0.12,
+          "selector": "#w-bed > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "door",
+      "zh": "门",
+      "id": "door",
+      "sticker": "assets/stickers-l1/door.svg",
+      "audio": "assets/audio-l1/door.mp3",
+      "audioZh": "assets/audio-l1/door-zh.mp3",
+      "instances": [
+        {
+          "x": 0.00833,
+          "y": 0.51167,
+          "w": 0.07,
+          "h": 0.13222,
+          "selector": "#w-door > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "window",
+      "zh": "窗户",
+      "id": "window",
+      "sticker": "assets/stickers-l1/window.svg",
+      "audio": "assets/audio-l1/window.mp3",
+      "audioZh": "assets/audio-l1/window-zh.mp3",
+      "instances": [
+        {
+          "x": 0.78958,
+          "y": 0.27889,
+          "w": 0.0875,
+          "h": 0.10889,
+          "selector": "#w-window > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "mirror",
+      "zh": "镜子",
+      "id": "mirror",
+      "sticker": "assets/stickers-l1/mirror.svg",
+      "audio": "assets/audio-l1/mirror.mp3",
+      "audioZh": "assets/audio-l1/mirror-zh.mp3",
+      "instances": [
+        {
+          "x": 0.18313,
+          "y": 0.37639,
+          "w": 0.05042,
+          "h": 0.09167,
+          "selector": "#w-mirror > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "pillow",
+      "zh": "枕头",
+      "id": "pillow",
+      "sticker": "assets/stickers-l1/pillow.svg",
+      "audio": "assets/audio-l1/pillow.mp3",
+      "audioZh": "assets/audio-l1/pillow-zh.mp3",
+      "instances": [
+        {
+          "x": 0.67708,
+          "y": 0.78889,
+          "w": 0.0625,
+          "h": 0.05556,
+          "selector": "#w-pillow > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "wardrobe",
+      "zh": "衣柜",
+      "id": "wardrobe",
+      "sticker": "assets/stickers-l1/wardrobe.svg",
+      "audio": "assets/audio-l1/wardrobe.mp3",
+      "audioZh": "assets/audio-l1/wardrobe-zh.mp3",
+      "instances": [
+        {
+          "x": 0.89542,
+          "y": 0.77944,
+          "w": 0.07583,
+          "h": 0.13,
+          "selector": "#w-wardrobe > use:nth-of-type(1)"
+        }
+      ]
     }
   ]
 }

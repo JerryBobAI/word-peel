@@ -41,10 +41,10 @@
       "audioZh": "assets/audio-l1/lake-zh.mp3",
       "instances": [
         {
-          "x": 0.40104,
-          "y": 0.79722,
-          "w": 0.19792,
-          "h": 0.13889,
+          "x": 0.40896,
+          "y": 0.76389,
+          "w": 0.18208,
+          "h": 0.12778,
           "selector": "#w-lake > use:nth-of-type(1)"
         },
         {
@@ -190,6 +190,74 @@
           "w": 0.0875,
           "h": 0.13533,
           "selector": "#w-plant > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "river",
+      "zh": "河流",
+      "id": "river",
+      "sticker": "assets/stickers-l1/river.svg",
+      "audio": "assets/audio-l1/river.mp3",
+      "audioZh": "assets/audio-l1/river-zh.mp3",
+      "instances": [
+        {
+          "x": 0.4375,
+          "y": 0.89222,
+          "w": 0.125,
+          "h": 0.1,
+          "selector": "#w-river > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "rock",
+      "zh": "岩石",
+      "id": "rock",
+      "sticker": "assets/stickers-l1/rock.svg",
+      "audio": "assets/audio-l1/rock.mp3",
+      "audioZh": "assets/audio-l1/rock-zh.mp3",
+      "instances": [
+        {
+          "x": 0.09167,
+          "y": 0.9,
+          "w": 0.1,
+          "h": 0.08889,
+          "selector": "#w-rock > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "sky",
+      "zh": "天空",
+      "id": "sky",
+      "sticker": "assets/stickers-l1/sky.svg",
+      "audio": "assets/audio-l1/sky.mp3",
+      "audioZh": "assets/audio-l1/sky-zh.mp3",
+      "instances": [
+        {
+          "x": 0.76042,
+          "y": 0.2875,
+          "w": 0.1125,
+          "h": 0.09167,
+          "selector": "#w-sky > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "butterfly",
+      "zh": "蝴蝶",
+      "id": "butterfly",
+      "sticker": "assets/stickers-l1/butterfly.svg",
+      "audio": "assets/audio-l1/butterfly.mp3",
+      "audioZh": "assets/audio-l1/butterfly-zh.mp3",
+      "instances": [
+        {
+          "x": 0.28958,
+          "y": 0.21611,
+          "w": 0.0875,
+          "h": 0.10111,
+          "selector": "#w-butterfly > use:nth-of-type(1)"
         }
       ]
     }

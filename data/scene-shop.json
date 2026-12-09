@@ -151,6 +151,108 @@
           "selector": "#w-sale > use:nth-of-type(2)"
         }
       ]
+    },
+    {
+      "en": "rice",
+      "zh": "大米",
+      "id": "rice",
+      "sticker": "assets/stickers-l1/rice.svg",
+      "audio": "assets/audio-l1/rice.mp3",
+      "audioZh": "assets/audio-l1/rice-zh.mp3",
+      "instances": [
+        {
+          "x": 0.04896,
+          "y": 0.27917,
+          "w": 0.06875,
+          "h": 0.10833,
+          "selector": "#w-rice > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "sugar",
+      "zh": "糖",
+      "id": "sugar",
+      "sticker": "assets/stickers-l1/sugar.svg",
+      "audio": "assets/audio-l1/sugar.mp3",
+      "audioZh": "assets/audio-l1/sugar-zh.mp3",
+      "instances": [
+        {
+          "x": 0.13458,
+          "y": 0.25333,
+          "w": 0.06417,
+          "h": 0.09333,
+          "selector": "#w-sugar > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "salt",
+      "zh": "盐",
+      "id": "salt",
+      "sticker": "assets/stickers-l1/salt.svg",
+      "audio": "assets/audio-l1/salt.mp3",
+      "audioZh": "assets/audio-l1/salt-zh.mp3",
+      "instances": [
+        {
+          "x": 0.80708,
+          "y": 0.25333,
+          "w": 0.0525,
+          "h": 0.09333,
+          "selector": "#w-salt > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "cheese",
+      "zh": "奶酪",
+      "id": "cheese",
+      "sticker": "assets/stickers-l1/cheese.svg",
+      "audio": "assets/audio-l1/cheese.mp3",
+      "audioZh": "assets/audio-l1/cheese-zh.mp3",
+      "instances": [
+        {
+          "x": 0.23417,
+          "y": 0.26111,
+          "w": 0.08167,
+          "h": 0.07778,
+          "selector": "#w-cheese > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "butter",
+      "zh": "黄油",
+      "id": "butter",
+      "sticker": "assets/stickers-l1/butter.svg",
+      "audio": "assets/audio-l1/butter.mp3",
+      "audioZh": "assets/audio-l1/butter-zh.mp3",
+      "instances": [
+        {
+          "x": 0.69542,
+          "y": 0.26889,
+          "w": 0.07583,
+          "h": 0.06222,
+          "selector": "#w-butter > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "basket",
+      "zh": "篮子",
+      "id": "basket",
+      "sticker": "assets/stickers-l1/basket.svg",
+      "audio": "assets/audio-l1/basket.mp3",
+      "audioZh": "assets/audio-l1/basket-zh.mp3",
+      "instances": [
+        {
+          "x": 0.90417,
+          "y": 0.29667,
+          "w": 0.075,
+          "h": 0.07333,
+          "selector": "#w-basket > use:nth-of-type(1)"
+        }
+      ]
     }
   ]
 }
