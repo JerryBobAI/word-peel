@@ -99,26 +99,48 @@
       <circle cx="1040" cy="120" r="54" fill="#f7c948" opacity="0.9"/><circle cx="1040" cy="120" r="76" fill="#f7c948" opacity="0.2"/>
       
       <path d="M0 640 Q300 610 600 640 T1200 640 L1200 900 L0 900 Z" fill="#cfd8c4"/>
+        <g><g transform="translate(250 150) scale(0.9)" fill="#ffffff" opacity="0.92">
+    <ellipse cx="-44" cy="6" rx="30" ry="20"/>
+    <ellipse cx="0" cy="-8" rx="42" ry="28"/>
+    <ellipse cx="44" cy="4" rx="32" ry="20"/>
+    <rect x="-72" y="4" width="144" height="24" rx="12"/>
+  </g><g transform="translate(700 118) scale(0.7)" fill="#ffffff" opacity="0.92">
+    <ellipse cx="-44" cy="6" rx="30" ry="20"/>
+    <ellipse cx="0" cy="-8" rx="42" ry="28"/>
+    <ellipse cx="44" cy="4" rx="32" ry="20"/>
+    <rect x="-72" y="4" width="144" height="24" rx="12"/>
+  </g><g transform="translate(940 250) scale(0.55)" fill="#ffffff" opacity="0.92">
+    <ellipse cx="-44" cy="6" rx="30" ry="20"/>
+    <ellipse cx="0" cy="-8" rx="42" ry="28"/>
+    <ellipse cx="44" cy="4" rx="32" ry="20"/>
+    <rect x="-72" y="4" width="144" height="24" rx="12"/>
+  </g></g>
         <rect y="640" width="1200" height="90" fill="#ded6c6"/>
+        <g stroke="#c9c0ae" stroke-width="3" opacity="0.8">
+          <path d="M0 664 L1200 664 M0 688 L1200 688 M0 712 L1200 712"/>
+          <path d="M120 640 L120 730 M300 640 L300 730 M480 640 L480 730 M660 640 L660 730 M840 640 L840 730 M1020 640 L1020 730"/>
+        </g>
+        <path d="M0 640 L1200 640" stroke="#3f4a52" stroke-width="3" opacity="0.2"/>
         <rect y="730" width="1200" height="170" fill="#8f9aa0"/>
-        <path d="M40 815 L200 815 M280 815 L440 815 M520 815 L680 815 M760 815 L920 815 M1000 815 L1160 815" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
-        <path d="M0 642 L1200 642" stroke="#3f4a52" stroke-width="3" opacity="0.25"/>
+        <path d="M0 730 L1200 730" stroke="#3f4a52" stroke-width="3" opacity="0.3"/>
+        <path d="M20 806 L1180 806" stroke="#ffffff" stroke-width="7" stroke-dasharray="50 42" opacity="0.55"/>
     
       <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0" stop-color="#a9dcf2"/><stop offset="1" stop-color="#d9f1fb"/>
       </linearGradient>
     
-    <g id="w-supermarket"><use href="#sym-supermarket" transform="translate(180 650) rotate(0) scale(1.2) translate(-95 -80)"/></g>
-    <g id="w-bookstore"><use href="#sym-bookstore" transform="translate(590 655) rotate(0) scale(1.15) translate(-90 -85)"/></g>
-    <g id="w-cinema"><use href="#sym-cinema" transform="translate(930 650) rotate(0) scale(1.15) translate(-95 -85)"/></g>
-    <g id="w-museum"><use href="#sym-museum" transform="translate(350 565) rotate(0) scale(0.9) translate(-95 -85)"/></g>
-    <g id="w-hospital"><use href="#sym-hospital" transform="translate(750 565) rotate(0) scale(0.9) translate(-95 -80)"/></g>
-    <g id="w-library"><use href="#sym-library" transform="translate(1120 568) rotate(0) scale(0.85) translate(-95 -85)"/></g>
-    <g id="w-bus"><use href="#sym-bus" transform="translate(150 820) rotate(0) scale(0.7) translate(-105 -65)"/></g>
-    <g id="w-car"><use href="#sym-car" transform="translate(400 830) rotate(0) scale(0.7) translate(-95 -55)"/></g>
-    <g id="w-taxi"><use href="#sym-taxi" transform="translate(650 830) rotate(0) scale(0.7) translate(-95 -60)"/></g>
-    <g id="w-trafficlight"><use href="#sym-trafficlight" transform="translate(830 800) rotate(0) scale(0.55) translate(-45 -90)"/></g>
-    <g id="w-crosswalk"><use href="#sym-crosswalk" transform="translate(1010 830) rotate(0) scale(0.7) translate(-90 -55)"/></g>
-    <g id="w-streetlamp"><use href="#sym-streetlamp" transform="translate(1130 760) rotate(0) scale(0.55) translate(-60 -140)"/></g>
+    <g id="w-supermarket"><use href="#sym-supermarket" transform="translate(130 620) rotate(0) scale(1) translate(-95 -80)"/></g>
+    <g id="w-bookstore"><use href="#sym-bookstore" transform="translate(470 619) rotate(0) scale(0.95) translate(-90 -85)"/></g>
+    <g id="w-cinema"><use href="#sym-cinema" transform="translate(820 621) rotate(0) scale(1) translate(-95 -85)"/></g>
+    <g id="w-museum"><use href="#sym-museum" transform="translate(305 622) rotate(0) scale(0.8) translate(-95 -85)"/></g>
+    <g id="w-hospital"><use href="#sym-hospital" transform="translate(640 626) rotate(0) scale(0.8) translate(-95 -80)"/></g>
+    <g id="w-library"><use href="#sym-library" transform="translate(1000 631) rotate(0) scale(0.78) translate(-95 -85)"/></g>
+    <g id="w-bus"><use href="#sym-bus" transform="translate(170 857) rotate(0) scale(0.66) translate(-105 -65)"/></g>
+    <g id="w-car"><use href="#sym-car" transform="translate(420 862) rotate(0) scale(0.62) translate(-95 -55)"/>
+      <use href="#sym-car" transform="translate(760 870) rotate(0) scale(0.5) translate(-95 -55)"/></g>
+    <g id="w-taxi"><use href="#sym-taxi" transform="translate(620 862) rotate(0) scale(0.62) translate(-95 -60)"/></g>
+    <g id="w-trafficlight"><use href="#sym-trafficlight" transform="translate(840 802) rotate(0) scale(0.55) translate(-45 -90)"/></g>
+    <g id="w-crosswalk"><use href="#sym-crosswalk" transform="translate(950 845) rotate(0) scale(0.75) translate(-90 -55)"/></g>
+    <g id="w-streetlamp"><use href="#sym-streetlamp" transform="translate(1140 712) rotate(0) scale(0.5) translate(-60 -140)"/></g>
   </g>
 </svg>

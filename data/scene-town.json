@@ -17,10 +17,10 @@
       "audioZh": "assets/audio-l1/supermarket-zh.mp3",
       "instances": [
         {
-          "x": 0.055,
-          "y": 0.61556,
-          "w": 0.19,
-          "h": 0.21333,
+          "x": 0.02917,
+          "y": 0.6,
+          "w": 0.15833,
+          "h": 0.17778,
           "selector": "#w-supermarket > use:nth-of-type(1)"
         }
       ]
@@ -34,10 +34,10 @@
       "audioZh": "assets/audio-l1/bookstore-zh.mp3",
       "instances": [
         {
-          "x": 0.40542,
-          "y": 0.61917,
-          "w": 0.1725,
-          "h": 0.21722,
+          "x": 0.32042,
+          "y": 0.59806,
+          "w": 0.1425,
+          "h": 0.17944,
           "selector": "#w-bookstore > use:nth-of-type(1)"
         }
       ]
@@ -51,10 +51,10 @@
       "audioZh": "assets/audio-l1/cinema-zh.mp3",
       "instances": [
         {
-          "x": 0.68396,
-          "y": 0.61361,
-          "w": 0.18208,
-          "h": 0.21722,
+          "x": 0.60417,
+          "y": 0.59556,
+          "w": 0.15833,
+          "h": 0.18889,
           "selector": "#w-cinema > use:nth-of-type(1)"
         }
       ]
@@ -68,10 +68,10 @@
       "audioZh": "assets/audio-l1/museum-zh.mp3",
       "instances": [
         {
-          "x": 0.22042,
-          "y": 0.54278,
-          "w": 0.1425,
-          "h": 0.17,
+          "x": 0.19083,
+          "y": 0.61556,
+          "w": 0.12667,
+          "h": 0.15111,
           "selector": "#w-museum > use:nth-of-type(1)"
         }
       ]
@@ -85,10 +85,10 @@
       "audioZh": "assets/audio-l1/hospital-zh.mp3",
       "instances": [
         {
-          "x": 0.55375,
-          "y": 0.54778,
-          "w": 0.1425,
-          "h": 0.16,
+          "x": 0.47,
+          "y": 0.62444,
+          "w": 0.12667,
+          "h": 0.14222,
           "selector": "#w-hospital > use:nth-of-type(1)"
         }
       ]
@@ -102,10 +102,10 @@
       "audioZh": "assets/audio-l1/library-zh.mp3",
       "instances": [
         {
-          "x": 0.86604,
-          "y": 0.55083,
-          "w": 0.13458,
-          "h": 0.16056,
+          "x": 0.77158,
+          "y": 0.62744,
+          "w": 0.1235,
+          "h": 0.14733,
           "selector": "#w-library > use:nth-of-type(1)"
         }
       ]
@@ -119,10 +119,10 @@
       "audioZh": "assets/audio-l1/bus-zh.mp3",
       "instances": [
         {
-          "x": 0.06375,
-          "y": 0.86056,
-          "w": 0.1225,
-          "h": 0.10111,
+          "x": 0.08392,
+          "y": 0.90456,
+          "w": 0.1155,
+          "h": 0.09533,
           "selector": "#w-bus > use:nth-of-type(1)"
         }
       ]
@@ -136,11 +136,18 @@
       "audioZh": "assets/audio-l1/car-zh.mp3",
       "instances": [
         {
-          "x": 0.27792,
-          "y": 0.87944,
-          "w": 0.11083,
-          "h": 0.08556,
+          "x": 0.30092,
+          "y": 0.91989,
+          "w": 0.09817,
+          "h": 0.07578,
           "selector": "#w-car > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.59375,
+          "y": 0.93611,
+          "w": 0.07917,
+          "h": 0.06111,
+          "selector": "#w-car > use:nth-of-type(2)"
         }
       ]
     },
@@ -153,10 +160,10 @@
       "audioZh": "assets/audio-l1/taxi-zh.mp3",
       "instances": [
         {
-          "x": 0.48625,
-          "y": 0.87556,
-          "w": 0.11083,
-          "h": 0.09333,
+          "x": 0.46758,
+          "y": 0.91644,
+          "w": 0.09817,
+          "h": 0.08267,
           "selector": "#w-taxi > use:nth-of-type(1)"
         }
       ]
@@ -170,8 +177,8 @@
       "audioZh": "assets/audio-l1/trafficlight-zh.mp3",
       "instances": [
         {
-          "x": 0.67104,
-          "y": 0.83389,
+          "x": 0.67937,
+          "y": 0.83611,
           "w": 0.04125,
           "h": 0.11,
           "selector": "#w-trafficlight > use:nth-of-type(1)"
@@ -187,10 +194,10 @@
       "audioZh": "assets/audio-l1/crosswalk-zh.mp3",
       "instances": [
         {
-          "x": 0.78917,
-          "y": 0.87944,
-          "w": 0.105,
-          "h": 0.08556,
+          "x": 0.73542,
+          "y": 0.89306,
+          "w": 0.1125,
+          "h": 0.09167,
           "selector": "#w-crosswalk > use:nth-of-type(1)"
         }
       ]
@@ -204,10 +211,10 @@
       "audioZh": "assets/audio-l1/streetlamp-zh.mp3",
       "instances": [
         {
-          "x": 0.91417,
-          "y": 0.75889,
-          "w": 0.055,
-          "h": 0.17111,
+          "x": 0.925,
+          "y": 0.71333,
+          "w": 0.05,
+          "h": 0.15556,
           "selector": "#w-streetlamp > use:nth-of-type(1)"
         }
       ]

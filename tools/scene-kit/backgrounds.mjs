@@ -583,11 +583,42 @@ export const BACKGROUNDS = {
     defs: '',
     body: roomBase({ wall: '#f5efdf', floor: '#e0c9a6', base: '#c9ab82', y: 620 })
       + awning(40, 56, 1120, [C.green, C.white])
-      + `<g fill="#e8d6b8" stroke="${ink}" stroke-width="3">
-           <rect x="80" y="300" width="300" height="14"/><rect x="820" y="300" width="300" height="14"/>
-           <rect x="80" y="420" width="300" height="14"/><rect x="820" y="420" width="300" height="14"/>
+      + `<g>
+           <!-- 左货架：落地两层木板 -->
+           <rect x="60" y="330" width="370" height="14" rx="4" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>
+           <rect x="60" y="460" width="370" height="14" rx="4" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>
+           <path d="M74 330 L74 620 M416 330 L416 620" stroke="${C.brownDark}" stroke-width="6"/>
+           <path d="M74 396 L416 396" stroke="${C.brownDark}" stroke-width="3" opacity="0.25"/>
          </g>
-         <g stroke="${C.brownDark}" stroke-width="6"><path d="M90 300 L90 500 M370 300 L370 500 M830 300 L830 500 M1110 300 L1110 500"/></g>`,
+         <!-- 右货架 -->
+         <g>
+           <rect x="770" y="330" width="370" height="14" rx="4" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>
+           <rect x="770" y="460" width="370" height="14" rx="4" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>
+           <path d="M784 330 L784 620 M1126 330 L1126 620" stroke="${C.brownDark}" stroke-width="6"/>
+         </g>
+         <!-- 中央立式冷柜 -->
+         <g>
+           <rect x="470" y="236" width="260" height="384" rx="12" fill="${C.bluePale}" stroke="${ink}" stroke-width="4"/>
+           <rect x="486" y="252" width="108" height="352" rx="6" fill="#eaf7fc" stroke="${ink}" stroke-width="2.6"/>
+           <rect x="606" y="252" width="108" height="352" rx="6" fill="#eaf7fc" stroke="${ink}" stroke-width="2.6"/>
+           <path d="M486 330 L594 330 M486 430 L594 430 M606 330 L714 330 M606 430 L714 430" stroke="${C.greyDark}" stroke-width="4"/>
+           <rect x="540" y="236" width="12" height="384" fill="${C.greyDark}" opacity="0.45"/>
+           <rect x="548" y="352" width="8" height="44" rx="4" fill="${C.greyDark}"/>
+           <rect x="640" y="352" width="8" height="44" rx="4" fill="${C.greyDark}"/>
+         </g>
+         <!-- 收银台 -->
+         <g>
+           <rect x="830" y="660" width="330" height="18" rx="6" fill="${C.wood}" stroke="${ink}" stroke-width="3.4"/>
+           <rect x="846" y="678" width="298" height="100" fill="#e7c9a1" stroke="${ink}" stroke-width="3.2"/>
+           <path d="M996 684 L996 772" stroke="${C.brownDark}" stroke-width="2.6" opacity="0.35"/>
+           <g fill="${C.greyDark}" stroke="${ink}" stroke-width="3">
+             <rect x="856" y="596" width="96" height="64" rx="6"/>
+             <rect x="868" y="578" width="72" height="20" rx="4"/>
+           </g>
+           <circle cx="880" cy="626" r="6" fill="${C.green}"/><circle cx="904" cy="626" r="6" fill="${C.white}"/><circle cx="928" cy="626" r="6" fill="${C.redSoft}"/>
+         </g>
+         <!-- 悬挂特价牌 -->
+         <path d="M620 116 L620 152" stroke="${ink}" stroke-width="2.4" opacity="0.55"/>`,
   }),
 
   park: () => {
@@ -595,10 +626,20 @@ export const BACKGROUNDS = {
     return {
       defs: base.defs,
       body: base.body + `
-        <path d="M150 900 Q420 640 660 640 Q900 640 1150 900" fill="none" stroke="#e8dcc2" stroke-width="120" stroke-linecap="round"/>
-        <path d="M150 900 Q420 640 660 640 Q900 640 1150 900" fill="none" stroke="#d8c9a8" stroke-width="100" stroke-linecap="round" stroke-dasharray="12 24"/>
-        ${treeArt(1000, 620, 1.1)}${treeArt(220, 600, 0.85, C.greenDark)}
-        <path d="M0 600 L1200 600" stroke="${C.greenDark}" stroke-width="4" opacity="0.3"/>`,
+        <rect y="600" width="1200" height="86" fill="#e8dcc2"/>
+        <path d="M0 643 L1200 643" stroke="#d8c9a8" stroke-width="5" stroke-dasharray="18 22"/>
+        <path d="M0 600 L1200 600" stroke="${C.greenDark}" stroke-width="4" opacity="0.25"/>
+        <!-- 篮球半场 -->
+        <rect x="40" y="742" width="390" height="158" rx="10" fill="#cbb894" opacity="0.85"/>
+        <path d="M40 806 L430 806" stroke="${C.white}" stroke-width="5" opacity="0.85"/>
+        <path d="M390 742 L390 580" stroke="${C.greyDark}" stroke-width="9"/>
+        <rect x="342" y="540" width="96" height="58" rx="6" fill="${C.white}" stroke="${ink}" stroke-width="3.4"/>
+        <rect x="372" y="566" width="36" height="24" fill="none" stroke="${C.red}" stroke-width="3.4"/>
+        <path d="M364 622 L416 622" stroke="${C.orange}" stroke-width="6" stroke-linecap="round"/>
+        <path d="M378 622 L386 646 M402 622 L394 646" stroke="${C.white}" stroke-width="2.4" opacity="0.8"/>
+        <!-- 游乐区沙地 -->
+        <ellipse cx="860" cy="812" rx="130" ry="40" fill="#e7d3a8" opacity="0.85"/>
+        ${grassTufts([[520, 720], [1000, 700], [300, 880], [640, 880], [1150, 860]])}`,
     };
   },
 
@@ -610,7 +651,12 @@ export const BACKGROUNDS = {
         <path d="M0 520 Q160 380 340 470 Q500 550 640 470 Q800 380 1000 470 Q1110 520 1200 500 L1200 620 L0 620 Z" fill="#9cc6a8" opacity="0.85"/>
         <path d="M0 560 Q220 460 440 540 Q660 610 900 520 Q1060 460 1200 540 L1200 620 L0 620 Z" fill="#86b896" opacity="0.8"/>
         <g fill="${C.white}" opacity="0.7"><ellipse cx="260" cy="150" rx="70" ry="24"/><ellipse cx="320" cy="136" rx="50" ry="20"/></g>
-        <g fill="${C.white}" opacity="0.6"><ellipse cx="900" cy="200" rx="60" ry="20"/><ellipse cx="950" cy="188" rx="44" ry="17"/></g>`,
+        <g fill="${C.white}" opacity="0.6"><ellipse cx="900" cy="200" rx="60" ry="20"/><ellipse cx="950" cy="188" rx="44" ry="17"/></g>
+        <g>
+          <path d="M118 866 Q150 738 245 730 Q340 738 372 866 Z" fill="#6fb872"/>
+          <path d="M152 858 Q182 788 245 780 Q308 788 338 858" fill="none" stroke="#5aa663" stroke-width="4" opacity="0.6"/>
+        </g>
+        ${grassTufts([[60, 760], [300, 720], [520, 780], [760, 720], [1040, 760], [1150, 800], [240, 870], [700, 870]])}`,
     };
   },
 
@@ -619,10 +665,16 @@ export const BACKGROUNDS = {
     return {
       defs: base.defs,
       body: base.body + `
+        <g>${cloudArt(250, 150, 0.9)}${cloudArt(700, 118, 0.7)}${cloudArt(940, 250, 0.55)}</g>
         <rect y="640" width="1200" height="90" fill="#ded6c6"/>
+        <g stroke="#c9c0ae" stroke-width="3" opacity="0.8">
+          <path d="M0 664 L1200 664 M0 688 L1200 688 M0 712 L1200 712"/>
+          <path d="M120 640 L120 730 M300 640 L300 730 M480 640 L480 730 M660 640 L660 730 M840 640 L840 730 M1020 640 L1020 730"/>
+        </g>
+        <path d="M0 640 L1200 640" stroke="${ink}" stroke-width="3" opacity="0.2"/>
         <rect y="730" width="1200" height="170" fill="#8f9aa0"/>
-        <path d="M40 815 L200 815 M280 815 L440 815 M520 815 L680 815 M760 815 L920 815 M1000 815 L1160 815" stroke="${C.white}" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
-        <path d="M0 642 L1200 642" stroke="${ink}" stroke-width="3" opacity="0.25"/>`,
+        <path d="M0 730 L1200 730" stroke="${ink}" stroke-width="3" opacity="0.3"/>
+        <path d="M20 806 L1180 806" stroke="${C.white}" stroke-width="7" stroke-dasharray="50 42" opacity="0.55"/>`,
     };
   },
 
