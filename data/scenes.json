@@ -165,6 +165,26 @@
       "id": "drinks",
       "title": "饮料",
       "emoji": "🥤"
+    },
+    {
+      "id": "school",
+      "title": "学校",
+      "emoji": "🏫"
+    },
+    {
+      "id": "music",
+      "title": "音乐",
+      "emoji": "🎵"
+    },
+    {
+      "id": "sports",
+      "title": "运动",
+      "emoji": "⚽"
+    },
+    {
+      "id": "space",
+      "title": "太空",
+      "emoji": "🚀"
     }
   ]
 }

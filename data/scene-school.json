@@ -1,0 +1,216 @@
+{
+  "id": "school",
+  "title": "学校",
+  "image": "./assets/scenes/school.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "chalk",
+      "zh": "粉笔",
+      "id": "chalk",
+      "sticker": "assets/stickers-l1/chalk.svg",
+      "audio": "assets/audio-l1/chalk.mp3",
+      "audioZh": "assets/audio-l1/chalk-zh.mp3",
+      "instances": [
+        {
+          "x": 0.05708,
+          "y": 0.33291,
+          "w": 0.0775,
+          "h": 0.06751,
+          "selector": "#w-chalk > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "school",
+      "zh": "学校",
+      "id": "school",
+      "sticker": "assets/stickers-l1/school.svg",
+      "audio": "assets/audio-l1/school.mp3",
+      "audioZh": "assets/audio-l1/school-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2005,
+          "y": 0.30811,
+          "w": 0.124,
+          "h": 0.11711,
+          "selector": "#w-school > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "uniform",
+      "zh": "校服",
+      "id": "uniform",
+      "sticker": "assets/stickers-l1/uniform.svg",
+      "audio": "assets/audio-l1/uniform.mp3",
+      "audioZh": "assets/audio-l1/uniform-zh.mp3",
+      "instances": [
+        {
+          "x": 0.38215,
+          "y": 0.30811,
+          "w": 0.09403,
+          "h": 0.11711,
+          "selector": "#w-uniform > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "notebook",
+      "zh": "笔记本",
+      "id": "notebook",
+      "sticker": "assets/stickers-l1/notebook.svg",
+      "audio": "assets/audio-l1/notebook.mp3",
+      "audioZh": "assets/audio-l1/notebook-zh.mp3",
+      "instances": [
+        {
+          "x": 0.55398,
+          "y": 0.3026,
+          "w": 0.0837,
+          "h": 0.12813,
+          "selector": "#w-notebook > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "marker",
+      "zh": "马克笔",
+      "id": "marker",
+      "sticker": "assets/stickers-l1/marker.svg",
+      "audio": "assets/audio-l1/marker.mp3",
+      "audioZh": "assets/audio-l1/marker-zh.mp3",
+      "instances": [
+        {
+          "x": 0.72323,
+          "y": 0.33222,
+          "w": 0.07853,
+          "h": 0.06889,
+          "selector": "#w-marker > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "scissors",
+      "zh": "剪刀",
+      "id": "scissors",
+      "sticker": "assets/stickers-l1/scissors.svg",
+      "audio": "assets/audio-l1/scissors.mp3",
+      "audioZh": "assets/audio-l1/scissors-zh.mp3",
+      "instances": [
+        {
+          "x": 0.88473,
+          "y": 0.32396,
+          "w": 0.08887,
+          "h": 0.08542,
+          "selector": "#w-scissors > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "glue",
+      "zh": "胶水",
+      "id": "glue",
+      "sticker": "assets/stickers-l1/glue.svg",
+      "audio": "assets/audio-l1/glue.mp3",
+      "audioZh": "assets/audio-l1/glue-zh.mp3",
+      "instances": [
+        {
+          "x": 0.05323,
+          "y": 0.74391,
+          "w": 0.0852,
+          "h": 0.1344,
+          "selector": "#w-glue > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "bell",
+      "zh": "铃铛",
+      "id": "bell",
+      "sticker": "assets/stickers-l1/bell.svg",
+      "audio": "assets/audio-l1/bell.mp3",
+      "audioZh": "assets/audio-l1/bell-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2163,
+          "y": 0.75111,
+          "w": 0.0924,
+          "h": 0.12,
+          "selector": "#w-bell > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "locker",
+      "zh": "储物柜",
+      "id": "locker",
+      "sticker": "assets/stickers-l1/locker.svg",
+      "audio": "assets/audio-l1/locker.mp3",
+      "audioZh": "assets/audio-l1/locker-zh.mp3",
+      "instances": [
+        {
+          "x": 0.38297,
+          "y": 0.73671,
+          "w": 0.0924,
+          "h": 0.1488,
+          "selector": "#w-locker > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "globe",
+      "zh": "地球仪",
+      "id": "globe",
+      "sticker": "assets/stickers-l1/globe.svg",
+      "audio": "assets/audio-l1/globe.mp3",
+      "audioZh": "assets/audio-l1/globe-zh.mp3",
+      "instances": [
+        {
+          "x": 0.54603,
+          "y": 0.74391,
+          "w": 0.0996,
+          "h": 0.1344,
+          "selector": "#w-globe > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "map",
+      "zh": "地图",
+      "id": "map",
+      "sticker": "assets/stickers-l1/map.svg",
+      "audio": "assets/audio-l1/map.mp3",
+      "audioZh": "assets/audio-l1/map-zh.mp3",
+      "instances": [
+        {
+          "x": 0.7091,
+          "y": 0.75591,
+          "w": 0.1068,
+          "h": 0.1104,
+          "selector": "#w-map > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "homework",
+      "zh": "作业",
+      "id": "homework",
+      "sticker": "assets/stickers-l1/homework.svg",
+      "audio": "assets/audio-l1/homework.mp3",
+      "audioZh": "assets/audio-l1/homework-zh.mp3",
+      "instances": [
+        {
+          "x": 0.88057,
+          "y": 0.73831,
+          "w": 0.0972,
+          "h": 0.1456,
+          "selector": "#w-homework > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

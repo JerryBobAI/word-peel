@@ -627,4 +627,71 @@ export const BACKGROUNDS = {
       </g>
       <rect y="368" width="1200" height="18" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>`,
   }),
+
+  school: () => {
+    const base = outdoorBase({ skyTop: '#cfe9fa', skyBottom: '#eff9fd', horizon: 520, ground: '#bfe0a8', hill: false });
+    return {
+      defs: base.defs,
+      body: base.body + `
+        ${fenceArt(520, C.white)}
+        <g fill="none" stroke="${C.white}" stroke-width="5" opacity="0.85">
+          <path d="M470 690 L550 690 L550 750 L470 750 Z"/>
+          <path d="M500 750 L580 750 L580 810 L500 810 Z"/>
+          <path d="M470 810 L550 810 L550 870 L470 870 Z"/>
+          <path d="M550 690 L630 690 L630 750 L550 750 Z"/>
+        </g>
+        ${cloudArt(300, 140, 1.1)}${cloudArt(880, 100, 0.9)}
+        ${grassTufts([[120, 870], [300, 890], [900, 880], [1080, 860]])}`,
+    };
+  },
+
+  music: () => ({
+    defs: '',
+    body: `
+      <rect width="1200" height="900" fill="#4e3d63"/>
+      <g fill="#ffe9a8" opacity="0.15">
+        <path d="M330 0 L200 620 L450 620 Z"/>
+        <path d="M870 0 L750 620 L1000 620 Z"/>
+      </g>
+      <rect y="620" width="1200" height="280" fill="#3a2c4a"/>
+      <rect y="612" width="1200" height="12" fill="#2b2038"/>
+      <path d="M0 0 L130 0 Q96 310 140 620 L0 620 Z" fill="#6b2f47"/>
+      <path d="M1200 0 L1070 0 Q1104 310 1060 620 L1200 620 Z" fill="#6b2f47"/>`,
+  }),
+
+  sports: () => {
+    const base = outdoorBase({ skyTop: '#cfe8f7', skyBottom: '#eff9fd', horizon: 520, ground: '#8fce77', hill: false });
+    return {
+      defs: base.defs,
+      body: base.body + `
+        <g fill="none" stroke="${C.white}" stroke-width="5" opacity="0.75">
+          <circle cx="600" cy="760" r="180"/>
+          <path d="M0 760 L1200 760"/>
+          <path d="M0 560 L0 900 M1200 560 L1200 900"/>
+        </g>
+        ${cloudArt(270, 130, 1)}${cloudArt(930, 110, 0.8)}
+        ${grassTufts([[150, 880], [420, 890], [760, 884], [1040, 872]])}`,
+    };
+  },
+
+  space: () => ({
+    defs: `<defs><radialGradient id="spaceBg" cx="50%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#1d2b52"/><stop offset="1" stop-color="#0c1330"/>
+    </radialGradient></defs>`,
+    body: `
+      <rect width="1200" height="900" fill="url(#spaceBg)"/>
+      <g fill="#ffffff">
+        ${Array.from({ length: 90 }, (_, i) => {
+          const x = (i * 173 + 37) % 1200;
+          const y = (i * 97 + 61) % 900;
+          const r = 0.9 + (i % 3) * 0.7;
+          const o = 0.25 + ((i % 5) / 5) * 0.6;
+          return `<circle cx="${x}" cy="${y}" r="${r}" opacity="${o.toFixed(2)}"/>`;
+        }).join('')}
+      </g>
+      <ellipse cx="180" cy="740" rx="240" ry="120" fill="${C.purple}" opacity="0.12"/>
+      <ellipse cx="1040" cy="280" rx="220" ry="110" fill="${C.lilac}" opacity="0.1"/>
+      <circle cx="1010" cy="180" r="90" fill="${C.grey}" opacity="0.16"/>
+      <ellipse cx="1010" cy="180" rx="150" ry="34" fill="none" stroke="${C.sand}" stroke-width="7" opacity="0.22" transform="rotate(-14 1010 180)"/>`,
+  }),
 };

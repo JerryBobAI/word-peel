@@ -1,0 +1,216 @@
+{
+  "id": "music",
+  "title": "音乐",
+  "image": "./assets/scenes/music.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "piano",
+      "zh": "钢琴",
+      "id": "piano",
+      "sticker": "assets/stickers-l1/piano.svg",
+      "audio": "assets/audio-l1/piano.mp3",
+      "audioZh": "assets/audio-l1/piano-zh.mp3",
+      "instances": [
+        {
+          "x": 0.03848,
+          "y": 0.31362,
+          "w": 0.1147,
+          "h": 0.10609,
+          "selector": "#w-piano > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "guitar",
+      "zh": "吉他",
+      "id": "guitar",
+      "sticker": "assets/stickers-l1/guitar.svg",
+      "audio": "assets/audio-l1/guitar.mp3",
+      "audioZh": "assets/audio-l1/guitar-zh.mp3",
+      "instances": [
+        {
+          "x": 0.21755,
+          "y": 0.29984,
+          "w": 0.0899,
+          "h": 0.13364,
+          "selector": "#w-guitar > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "violin",
+      "zh": "小提琴",
+      "id": "violin",
+      "sticker": "assets/stickers-l1/violin.svg",
+      "audio": "assets/audio-l1/violin.mp3",
+      "audioZh": "assets/audio-l1/violin-zh.mp3",
+      "instances": [
+        {
+          "x": 0.38732,
+          "y": 0.3026,
+          "w": 0.0837,
+          "h": 0.12813,
+          "selector": "#w-violin > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "flute",
+      "zh": "长笛",
+      "id": "flute",
+      "sticker": "assets/stickers-l1/flute.svg",
+      "audio": "assets/audio-l1/flute.mp3",
+      "audioZh": "assets/audio-l1/flute-zh.mp3",
+      "instances": [
+        {
+          "x": 0.54468,
+          "y": 0.33704,
+          "w": 0.1023,
+          "h": 0.05924,
+          "selector": "#w-flute > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "trumpet",
+      "zh": "小号",
+      "id": "trumpet",
+      "sticker": "assets/stickers-l1/trumpet.svg",
+      "audio": "assets/audio-l1/trumpet.mp3",
+      "audioZh": "assets/audio-l1/trumpet-zh.mp3",
+      "instances": [
+        {
+          "x": 0.71238,
+          "y": 0.3274,
+          "w": 0.10023,
+          "h": 0.07853,
+          "selector": "#w-trumpet > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "harp",
+      "zh": "竖琴",
+      "id": "harp",
+      "sticker": "assets/stickers-l1/harp.svg",
+      "audio": "assets/audio-l1/harp.mp3",
+      "audioZh": "assets/audio-l1/harp-zh.mp3",
+      "instances": [
+        {
+          "x": 0.88938,
+          "y": 0.30191,
+          "w": 0.07957,
+          "h": 0.12951,
+          "selector": "#w-harp > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "microphone",
+      "zh": "话筒",
+      "id": "microphone",
+      "sticker": "assets/stickers-l1/microphone.svg",
+      "audio": "assets/audio-l1/microphone.mp3",
+      "audioZh": "assets/audio-l1/microphone-zh.mp3",
+      "instances": [
+        {
+          "x": 0.05863,
+          "y": 0.74151,
+          "w": 0.0744,
+          "h": 0.1392,
+          "selector": "#w-microphone > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "headphones",
+      "zh": "耳机",
+      "id": "headphones",
+      "sticker": "assets/stickers-l1/headphones.svg",
+      "audio": "assets/audio-l1/headphones.mp3",
+      "audioZh": "assets/audio-l1/headphones-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2103,
+          "y": 0.74471,
+          "w": 0.1044,
+          "h": 0.1328,
+          "selector": "#w-headphones > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "speaker",
+      "zh": "音箱",
+      "id": "speaker",
+      "sticker": "assets/stickers-l1/speaker.svg",
+      "audio": "assets/audio-l1/speaker.mp3",
+      "audioZh": "assets/audio-l1/speaker-zh.mp3",
+      "instances": [
+        {
+          "x": 0.38597,
+          "y": 0.74231,
+          "w": 0.0864,
+          "h": 0.1376,
+          "selector": "#w-speaker > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "xylophone",
+      "zh": "木琴",
+      "id": "xylophone",
+      "sticker": "assets/stickers-l1/xylophone.svg",
+      "audio": "assets/audio-l1/xylophone.mp3",
+      "audioZh": "assets/audio-l1/xylophone-zh.mp3",
+      "instances": [
+        {
+          "x": 0.53643,
+          "y": 0.76071,
+          "w": 0.1188,
+          "h": 0.1008,
+          "selector": "#w-xylophone > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "keyboard",
+      "zh": "电子琴",
+      "id": "keyboard",
+      "sticker": "assets/stickers-l1/keyboard.svg",
+      "audio": "assets/audio-l1/keyboard.mp3",
+      "audioZh": "assets/audio-l1/keyboard-zh.mp3",
+      "instances": [
+        {
+          "x": 0.7007,
+          "y": 0.76071,
+          "w": 0.1236,
+          "h": 0.1008,
+          "selector": "#w-keyboard > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "tambourine",
+      "zh": "手鼓",
+      "id": "tambourine",
+      "sticker": "assets/stickers-l1/tambourine.svg",
+      "audio": "assets/audio-l1/tambourine.mp3",
+      "audioZh": "assets/audio-l1/tambourine-zh.mp3",
+      "instances": [
+        {
+          "x": 0.88297,
+          "y": 0.74951,
+          "w": 0.0924,
+          "h": 0.1232,
+          "selector": "#w-tambourine > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

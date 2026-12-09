@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <title>学校 · 单词贴贴</title>
+  <defs>
+    <clipPath id="frame"><rect x="2" y="2" width="1196" height="896" rx="32"/></clipPath>
+    <g id="sym-chalk">
+      <g transform="rotate(-14 75 48)">
+        <rect x="24" y="28" width="102" height="32" rx="16" fill="#fbf6ea" stroke="#3f4a52" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="46" y="28" width="36" height="32" fill="#a9dcf2"/>
+        <path d="M54 40 L74 40" stroke="#ffffff" stroke-width="3"/>
+        <path d="M36 34 L42 34" stroke="#ffffff" stroke-width="3" opacity="0.9"/>
+      </g>
+      <g fill="#b9c4cc" opacity="0.55">
+        <circle cx="30" cy="82" r="3.4"/>
+        <circle cx="40" cy="90" r="2.6"/>
+        <circle cx="22" cy="88" r="2.2"/>
+      </g></g>
+    <g id="sym-school">
+      <path d="M120 20 L120 2" stroke="#8a9aa0" stroke-width="3.4"/>
+      <path d="M121 4 L144 10 L121 17 Z" fill="#e8574f" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="26" y="66" width="188" height="96" rx="6" fill="#f4d9c2" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M20 68 L120 20 L220 68 Z" fill="#e8574f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="120" cy="48" r="14" fill="#ffffff" stroke="#3f4a52" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M120 48 L120 39 M120 48 L126 52" stroke="#3f4a52" stroke-width="2.4" stroke-linecap="round"/>
+      <rect x="100" y="86" width="40" height="14" rx="4" fill="#fbf6ea" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="104" y="112" width="32" height="50" rx="3" fill="#a9744f" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <g fill="#d9f1fb" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+        <rect x="44" y="96" width="26" height="28" rx="3"/>
+        <rect x="78" y="96" width="14" height="28" rx="3"/>
+        <rect x="136" y="96" width="14" height="28" rx="3"/>
+        <rect x="158" y="96" width="26" height="28" rx="3"/>
+      </g>
+      <rect x="14" y="158" width="212" height="10" rx="4" fill="#b9c4cc"/></g>
+    <g id="sym-uniform">
+      <path d="M62 22 L82 22 Q91 32 100 22 L120 22 L140 50 L122 62 L122 96 L60 96 L60 62 L42 50 Z" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M82 22 L91 40 L100 22" fill="none"  stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke="#a9dcf2"/>
+      <circle cx="91" cy="50" r="2.6" fill="#a9dcf2"/>
+      <circle cx="91" cy="66" r="2.6" fill="#a9dcf2"/>
+      <circle cx="91" cy="82" r="2.6" fill="#a9dcf2"/>
+      <path d="M60 106 L122 106 L134 154 L48 154 Z" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M74 110 L71 150 M91 110 L91 150 M108 110 L111 150" stroke="#d9f1fb" stroke-width="3" opacity="0.6"/></g>
+    <g id="sym-notebook">
+      <rect x="30" y="12" width="112" height="160" rx="8" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="20" y="12" width="22" height="160" rx="7" fill="#a9dcf2" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <g fill="none" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+        <circle cx="40" cy="26" r="5"/><circle cx="40" cy="44" r="5"/><circle cx="40" cy="62" r="5"/><circle cx="40" cy="80" r="5"/><circle cx="40" cy="98" r="5"/><circle cx="40" cy="116" r="5"/><circle cx="40" cy="134" r="5"/><circle cx="40" cy="152" r="5"/>
+      </g>
+      <g stroke="#d9f1fb" stroke-width="3">
+        <path d="M62 40 L128 40"/><path d="M62 60 L128 60"/><path d="M62 80 L128 80"/><path d="M62 100 L128 100"/><path d="M62 120 L128 120"/><path d="M62 140 L128 140"/>
+      </g>
+      <path d="M56 26 L56 158" stroke="#f19a94" stroke-width="2.4" opacity="0.8"/></g>
+    <g id="sym-marker">
+      <rect x="16" y="34" width="86" height="32" rx="9" fill="#e8574f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="18" y="44" width="30" height="12" fill="#ffffff" opacity="0.55"/>
+      <rect x="98" y="32" width="26" height="36" rx="5" fill="#8a9aa0" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M124 42 L144 50 L124 58 Z" fill="#b9c4cc" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-scissors">
+      <g fill="none" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round">
+        <circle cx="34" cy="34" r="15"/>
+        <circle cx="34" cy="90" r="15"/>
+      </g>
+      <path d="M46 42 L120 74 L142 88 L126 94 L120 74" fill="#b9c4cc" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M46 82 L120 50 L142 36 L126 30 L120 50" fill="#b9c4cc" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="86" cy="62" r="5" fill="#8a9aa0" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-glue">
+      <rect x="38" y="38" width="64" height="112" rx="14" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="48" y="18" width="44" height="24" rx="5" fill="#f19a42" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M62 18 L62 6 L78 6 L78 18" fill="none"  stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke="#f19a42"/>
+      <rect x="46" y="76" width="48" height="42" rx="6" fill="#fbf6ea" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M70 88 Q78 96 70 104 Q62 96 70 88 Z" fill="#5f9fd6"/></g>
+    <g id="sym-bell">
+      <circle cx="77" cy="16" r="7" fill="#8a9aa0" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M28 96 Q28 40 77 36 Q126 40 126 96 Z" fill="#f7c948" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="18" y="94" width="118" height="15" rx="7" fill="#f7c948" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="77" cy="120" r="9" fill="#8a9aa0" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M46 78 Q50 56 70 48" fill="none" stroke="#ffffff" stroke-width="5" opacity="0.7"/></g>
+    <g id="sym-locker">
+      <rect x="20" y="10" width="114" height="164" rx="8" fill="#8fb4c9" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="20" y="10" width="114" height="22" fill="#7aa3ba" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <g stroke="#3f4a52" stroke-width="2.6" opacity="0.55">
+        <path d="M34 46 L120 46 M34 56 L120 56 M34 66 L120 66 M34 76 L120 76"/>
+      </g>
+      <rect x="110" y="92" width="10" height="30" rx="4" fill="#8a9aa0" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="115" cy="136" r="5" fill="#8a9aa0" stroke="#3f4a52" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="38" y="94" width="30" height="20" rx="3" fill="#fbf6ea" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-globe">
+      <circle cx="78" cy="64" r="46" fill="#a9dcf2" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M52 42 Q66 34 76 46 Q62 56 52 42 Z" fill="#7cc47f"/>
+      <path d="M86 62 Q102 54 108 70 Q96 82 86 62 Z" fill="#7cc47f"/>
+      <path d="M62 84 Q74 78 80 90 Q68 96 62 84 Z" fill="#7cc47f"/>
+      <path d="M78 18 Q98 64 78 110 Q58 64 78 18" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.6"/>
+      <path d="M40 118 Q78 148 116 118" fill="none"  stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke="#8a6b4f"/>
+      <path d="M78 110 L78 144" fill="none"  stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke="#8a6b4f"/>
+      <ellipse cx="78" cy="150" rx="26" ry="7" fill="#c47a4e" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-map">
+      <path d="M18 34 L62 20 L112 36 L160 22 L160 104 L112 118 L62 102 L18 116 Z" fill="#fbf6ea" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M62 20 L62 102 M112 36 L112 118" stroke="#3f4a52" stroke-width="2.2" opacity="0.4"/>
+      <path d="M36 88 Q62 60 90 76 Q120 92 142 52" fill="none" stroke="#e8574f" stroke-width="3.4" stroke-dasharray="9 7"/>
+      <circle cx="36" cy="88" r="5" fill="#e8574f"/>
+      <circle cx="142" cy="52" r="5" fill="#e8574f"/></g>
+    <g id="sym-homework">
+      <rect x="30" y="14" width="102" height="152" rx="6" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <g stroke="#b9c4cc" stroke-width="3">
+        <path d="M46 42 L118 42 M46 60 L118 60 M46 78 L118 78 M46 96 L100 96"/>
+      </g>
+      <path d="M48 118 L62 134 L94 94" fill="none" stroke="#4f8f5f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="rotate(38 122 128)">
+        <rect x="116" y="100" width="13" height="52" fill="#f7c948" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M116 152 L122.5 168 L129 152 Z" fill="#e2b02f" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="116" y="100" width="13" height="8" fill="#f19a94"/>
+      </g></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    
+      <rect width="1200" height="900" fill="url(#bgSky)"/>
+      <circle cx="1040" cy="120" r="54" fill="#f7c948" opacity="0.9"/><circle cx="1040" cy="120" r="76" fill="#f7c948" opacity="0.2"/>
+      
+      <path d="M0 520 Q300 490 600 520 T1200 520 L1200 900 L0 900 Z" fill="#bfe0a8"/>
+        <rect x="10" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="106" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="202" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="298" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="394" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="490" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="586" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="682" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="778" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="874" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="970" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="1066" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="1162" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><path d="M0 486 L1200 486 M0 510 L1200 510" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+    <path d="M0 486 L1200 486 M0 510 L1200 510" stroke="#3f4a52" stroke-width="2.6" opacity="0.35"/>
+        <g fill="none" stroke="#ffffff" stroke-width="5" opacity="0.85">
+          <path d="M470 690 L550 690 L550 750 L470 750 Z"/>
+          <path d="M500 750 L580 750 L580 810 L500 810 Z"/>
+          <path d="M470 810 L550 810 L550 870 L470 870 Z"/>
+          <path d="M550 690 L630 690 L630 750 L550 750 Z"/>
+        </g>
+        <g transform="translate(300 140) scale(1.1)" fill="#ffffff" opacity="0.92">
+    <ellipse cx="-44" cy="6" rx="30" ry="20"/>
+    <ellipse cx="0" cy="-8" rx="42" ry="28"/>
+    <ellipse cx="44" cy="4" rx="32" ry="20"/>
+    <rect x="-72" y="4" width="144" height="24" rx="12"/>
+  </g><g transform="translate(880 100) scale(0.9)" fill="#ffffff" opacity="0.92">
+    <ellipse cx="-44" cy="6" rx="30" ry="20"/>
+    <ellipse cx="0" cy="-8" rx="42" ry="28"/>
+    <ellipse cx="44" cy="4" rx="32" ry="20"/>
+    <rect x="-72" y="4" width="144" height="24" rx="12"/>
+  </g>
+        <g stroke="#4f8f5f" stroke-width="2.4" stroke-linecap="round" opacity="0.4" fill="none">
+    <path d="M120 870 q-4 -10 -8 -14 M120 870 q0 -12 2 -18 M120 870 q5 -9 10 -12"/><path d="M300 890 q-4 -10 -8 -14 M300 890 q0 -12 2 -18 M300 890 q5 -9 10 -12"/><path d="M900 880 q-4 -10 -8 -14 M900 880 q0 -12 2 -18 M900 880 q5 -9 10 -12"/><path d="M1080 860 q-4 -10 -8 -14 M1080 860 q0 -12 2 -18 M1080 860 q5 -9 10 -12"/>
+  </g>
+    
+      <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#cfe9fa"/><stop offset="1" stop-color="#eff9fd"/>
+      </linearGradient>
+    
+    <g id="w-chalk"><use href="#sym-chalk" transform="translate(115 330) rotate(0) scale(0.62) translate(-75 -49)"/></g>
+    <g id="w-school"><use href="#sym-school" transform="translate(315 330) rotate(0) scale(0.62) translate(-120 -85)"/></g>
+    <g id="w-uniform"><use href="#sym-uniform" transform="translate(515 330) rotate(0) scale(0.62) translate(-91 -85)"/></g>
+    <g id="w-notebook"><use href="#sym-notebook" transform="translate(715 330) rotate(0) scale(0.62) translate(-81 -93)"/></g>
+    <g id="w-marker"><use href="#sym-marker" transform="translate(915 330) rotate(0) scale(0.62) translate(-76 -50)"/></g>
+    <g id="w-scissors"><use href="#sym-scissors" transform="translate(1115 330) rotate(0) scale(0.62) translate(-86 -62)"/></g>
+    <g id="w-glue"><use href="#sym-glue" transform="translate(115 730) rotate(0) scale(0.72) translate(-71 -84)"/></g>
+    <g id="w-bell"><use href="#sym-bell" transform="translate(315 730) rotate(0) scale(0.72) translate(-77 -75)"/></g>
+    <g id="w-locker"><use href="#sym-locker" transform="translate(515 730) rotate(0) scale(0.72) translate(-77 -93)"/></g>
+    <g id="w-globe"><use href="#sym-globe" transform="translate(715 730) rotate(0) scale(0.72) translate(-83 -84)"/></g>
+    <g id="w-map"><use href="#sym-map" transform="translate(915 730) rotate(0) scale(0.72) translate(-89 -69)"/></g>
+    <g id="w-homework"><use href="#sym-homework" transform="translate(1115 730) rotate(0) scale(0.72) translate(-81 -91)"/></g>
+  </g>
+</svg>
