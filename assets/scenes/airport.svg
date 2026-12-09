@@ -126,49 +126,86 @@
   </defs>
   <g clip-path="url(#frame)">
     
-      <rect width="1200" height="900" fill="url(#bgSky)"/>
-      <circle cx="1040" cy="120" r="54" fill="#f7c948" opacity="0.9"/><circle cx="1040" cy="120" r="76" fill="#f7c948" opacity="0.2"/>
-      
-      <path d="M0 600 Q300 570 600 600 T1200 600 L1200 900 L0 900 Z" fill="#b7c0c6"/>
-        <path d="M380 620 L820 620 L1090 900 L110 900 Z" fill="#9aa4ab"/>
-        <path d="M600 640 L600 900" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-dasharray="34 26" opacity="0.85"/>
-        <g fill="#f7c948" opacity="0.8">
-          <circle cx="410" cy="636" r="5"/><circle cx="330" cy="700" r="5"/><circle cx="250" cy="770" r="5"/>
-          <circle cx="790" cy="636" r="5"/><circle cx="870" cy="700" r="5"/><circle cx="950" cy="770" r="5"/>
-        </g>
-        <path d="M0 596 L1200 596" stroke="#8a9aa0" stroke-width="6" opacity="0.5"/>
-        <g transform="translate(280 150) scale(1)" fill="#ffffff" opacity="0.92">
+    <rect width="1200" height="700" fill="#edf2f5"/>
+    <rect y="700" width="1200" height="200" fill="#c8cdd2"/>
+    <rect y="684" width="1200" height="16" fill="#aeb5bb"/>
+    
+    <path d="M0 730 Q600 690 1200 730" fill="none" stroke="#aeb5bb" stroke-width="4" opacity="0.5"/>
+        <!-- 落地窗：外面是停机坪 -->
+        <rect x="506" y="64" width="674" height="592" rx="10" fill="#dce8ef" stroke="#8a9aa0" stroke-width="8"/>
+        <rect x="522" y="80" width="642" height="560" fill="#cfe9f8"/>
+        <rect x="522" y="452" width="642" height="188" fill="#b9c2c8"/>
+        <path d="M522 452 L1164 452" stroke="#8a9aa0" stroke-width="4" opacity="0.45"/>
+        <path d="M540 470 L620 470 M700 470 L760 470 M840 470 L910 470 M990 470 L1060 470" stroke="#ffffff" stroke-width="4" opacity="0.55"/>
+        <g transform="translate(700 150) scale(0.7)" fill="#ffffff" opacity="0.92">
     <ellipse cx="-44" cy="6" rx="30" ry="20"/>
     <ellipse cx="0" cy="-8" rx="42" ry="28"/>
     <ellipse cx="44" cy="4" rx="32" ry="20"/>
     <rect x="-72" y="4" width="144" height="24" rx="12"/>
-  </g><g transform="translate(880 120) scale(0.85)" fill="#ffffff" opacity="0.92">
-    <ellipse cx="-44" cy="6" rx="30" ry="20"/>
-    <ellipse cx="0" cy="-8" rx="42" ry="28"/>
-    <ellipse cx="44" cy="4" rx="32" ry="20"/>
-    <rect x="-72" y="4" width="144" height="24" rx="12"/>
-  </g><g transform="translate(1080 230) scale(0.6)" fill="#ffffff" opacity="0.92">
+  </g><g transform="translate(1010 120) scale(0.55)" fill="#ffffff" opacity="0.92">
     <ellipse cx="-44" cy="6" rx="30" ry="20"/>
     <ellipse cx="0" cy="-8" rx="42" ry="28"/>
     <ellipse cx="44" cy="4" rx="32" ry="20"/>
     <rect x="-72" y="4" width="144" height="24" rx="12"/>
   </g>
+
+        <!-- 值机柜台 -->
+        <rect x="20" y="462" width="470" height="24" rx="4" fill="#c47a4e" stroke="#5c6a72" stroke-width="3"/>
+        <rect x="20" y="486" width="470" height="214" fill="#dfe5e8" stroke="#5c6a72" stroke-width="3"/>
+        <g stroke="#8a9aa0" stroke-width="2.2" opacity="0.28">
+          <path d="M130 502 L130 684 M250 502 L250 684 M370 502 L370 684"/>
+        </g>
+        <rect x="52" y="516" width="160" height="72" rx="5" fill="#ffffff" stroke="#5c6a72" stroke-width="2.4" opacity="0.7"/>
+        <path d="M66 540 L198 540 M66 558 L170 558 M66 576 L186 576" stroke="#8a9aa0" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+
+        <!-- 机场标志框 -->
+        <rect x="176" y="112" width="208" height="172" rx="8" fill="#fbf6ea" stroke="#a9744f" stroke-width="5"/>
+        <rect x="192" y="128" width="176" height="140" rx="4" fill="#fbf6ec" stroke="#5c6a72" stroke-width="2.2" opacity="0.9"/>
+
+        <!-- 候机座椅 -->
+        
+      <g>
+        <rect x="536" y="614" width="132" height="78" rx="16" fill="#a9dcf2" stroke="#5c6a72" stroke-width="3"/>
+        <rect x="542" y="622" width="120" height="44" rx="11" fill="#d9f1fb" opacity="0.75"/>
+        <rect x="532" y="678" width="140" height="34" rx="10" fill="#5f9fd6" stroke="#5c6a72" stroke-width="3"/>
+        <path d="M542 712 L542 740 M658 712 L658 740" stroke="#8a9aa0" stroke-width="5" stroke-linecap="round"/>
+        <rect x="526" y="664" width="14" height="22" rx="5" fill="#8a9aa0"/>
+        <rect x="664" y="664" width="14" height="22" rx="5" fill="#8a9aa0"/>
+      </g>
+      <g>
+        <rect x="686" y="614" width="132" height="78" rx="16" fill="#a9dcf2" stroke="#5c6a72" stroke-width="3"/>
+        <rect x="692" y="622" width="120" height="44" rx="11" fill="#d9f1fb" opacity="0.75"/>
+        <rect x="682" y="678" width="140" height="34" rx="10" fill="#5f9fd6" stroke="#5c6a72" stroke-width="3"/>
+        <path d="M692 712 L692 740 M808 712 L808 740" stroke="#8a9aa0" stroke-width="5" stroke-linecap="round"/>
+        <rect x="676" y="664" width="14" height="22" rx="5" fill="#8a9aa0"/>
+        <rect x="814" y="664" width="14" height="22" rx="5" fill="#8a9aa0"/>
+      </g>
+      <g>
+        <rect x="836" y="614" width="132" height="78" rx="16" fill="#a9dcf2" stroke="#5c6a72" stroke-width="3"/>
+        <rect x="842" y="622" width="120" height="44" rx="11" fill="#d9f1fb" opacity="0.75"/>
+        <rect x="832" y="678" width="140" height="34" rx="10" fill="#5f9fd6" stroke="#5c6a72" stroke-width="3"/>
+        <path d="M842 712 L842 740 M958 712 L958 740" stroke="#8a9aa0" stroke-width="5" stroke-linecap="round"/>
+        <rect x="826" y="664" width="14" height="22" rx="5" fill="#8a9aa0"/>
+        <rect x="964" y="664" width="14" height="22" rx="5" fill="#8a9aa0"/>
+      </g>
     
-      <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#bfe3f7"/><stop offset="1" stop-color="#eef9ff"/>
-      </linearGradient>
-    
-    <g id="w-airport"><use href="#sym-airport" transform="translate(115 610) rotate(0) scale(0.6) translate(-117 -78)"/></g>
-    <g id="w-plane"><use href="#sym-plane" transform="translate(315 610) rotate(0) scale(0.6) translate(-117 -73)"/></g>
-    <g id="w-passport"><use href="#sym-passport" transform="translate(515 610) rotate(0) scale(0.6) translate(-75 -86)"/></g>
-    <g id="w-ticket"><use href="#sym-ticket" transform="translate(715 610) rotate(0) scale(0.6) translate(-96 -61)"/></g>
-    <g id="w-luggage"><use href="#sym-luggage" transform="translate(915 610) rotate(0) scale(0.6) translate(-86 -88)"/></g>
-    <g id="w-suitcase"><use href="#sym-suitcase" transform="translate(1115 610) rotate(0) scale(0.6) translate(-97 -71)"/></g>
-    <g id="w-pilot"><use href="#sym-pilot" transform="translate(115 790) rotate(0) scale(0.72) translate(-81 -93)"/></g>
-    <g id="w-helicopter"><use href="#sym-helicopter" transform="translate(315 790) rotate(0) scale(0.72) translate(-108 -67)"/></g>
-    <g id="w-tower"><use href="#sym-tower" transform="translate(515 790) rotate(0) scale(0.72) translate(-76 -96)"/></g>
-    <g id="w-runway"><use href="#sym-runway" transform="translate(715 790) rotate(0) scale(0.72) translate(-112 -62)"/></g>
-    <g id="w-wing"><use href="#sym-wing" transform="translate(915 790) rotate(0) scale(0.72) translate(-112 -64)"/></g>
-    <g id="w-seatbelt"><use href="#sym-seatbelt" transform="translate(1115 790) rotate(0) scale(0.72) translate(-97 -63)"/></g>
+    <g id="w-airport"><use href="#sym-airport" transform="translate(280 190) rotate(0) scale(0.55) translate(-117 -78)"/></g>
+    <g id="w-plane"><use href="#sym-plane" transform="translate(720 240) rotate(0) scale(0.55) translate(-117 -73)"/></g>
+    <g id="w-passport"><use href="#sym-passport" transform="translate(160 424) rotate(0) scale(0.45) translate(-75 -86)"/></g>
+    <g id="w-ticket"><use href="#sym-ticket" transform="translate(300 431) rotate(0) scale(0.5) translate(-96 -61)"/>
+      <use href="#sym-ticket" transform="translate(410 431) rotate(0) scale(0.5) translate(-96 -61)"/></g>
+    <g id="w-luggage"><use href="#sym-luggage" transform="translate(560 745) rotate(0) scale(0.5) translate(-86 -88)"/>
+      <use href="#sym-luggage" transform="translate(690 745) rotate(0) scale(0.5) translate(-86 -88)"/>
+      <use href="#sym-luggage" transform="translate(820 745) rotate(0) scale(0.45) translate(-86 -88)"/></g>
+    <g id="w-suitcase"><use href="#sym-suitcase" transform="translate(250 720) rotate(0) scale(0.5) translate(-97 -71)"/>
+      <use href="#sym-suitcase" transform="translate(940 735) rotate(0) scale(0.48) translate(-97 -71)"/></g>
+    <g id="w-pilot"><use href="#sym-pilot" transform="translate(1040 600) rotate(0) scale(0.55) translate(-81 -93)"/></g>
+    <g id="w-helicopter"><use href="#sym-helicopter" transform="translate(1000 205) rotate(0) scale(0.5) translate(-108 -67)"/></g>
+    <g id="w-tower"><use href="#sym-tower" transform="translate(1110 420) rotate(0) scale(0.5) translate(-76 -96)"/></g>
+    <g id="w-runway"><use href="#sym-runway" transform="translate(730 520) rotate(0) scale(0.5) translate(-112 -62)"/></g>
+    <g id="w-wing"><use href="#sym-wing" transform="translate(930 540) rotate(0) scale(0.5) translate(-112 -64)"/></g>
+    <g id="w-seatbelt"><use href="#sym-seatbelt" transform="translate(610 650) rotate(0) scale(0.4) translate(-97 -63)"/>
+      <use href="#sym-seatbelt" transform="translate(760 650) rotate(0) scale(0.4) translate(-97 -63)"/>
+      <use href="#sym-seatbelt" transform="translate(910 650) rotate(0) scale(0.4) translate(-97 -63)"/></g>
   </g>
 </svg>

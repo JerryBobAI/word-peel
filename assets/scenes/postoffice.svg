@@ -92,27 +92,56 @@
   </defs>
   <g clip-path="url(#frame)">
     
-    <rect width="1200" height="600" fill="#fdf1e2"/>
-    <rect y="600" width="1200" height="300" fill="#ddc3a1"/>
-    <rect y="584" width="1200" height="16" fill="#c9a97e"/>
+    <rect width="1200" height="640" fill="#fdf1e2"/>
+    <rect y="640" width="1200" height="260" fill="#ddc3a1"/>
+    <rect y="624" width="1200" height="16" fill="#c9a97e"/>
     
-    <path d="M0 630 Q600 590 1200 630" fill="none" stroke="#c9a97e" stroke-width="4" opacity="0.5"/>
-        <g fill="none" stroke="#5c6a72" stroke-width="2.6" opacity="0.18"><rect x="60" y="62" width="122" height="48" rx="4"/><rect x="195" y="62" width="122" height="48" rx="4"/><rect x="330" y="62" width="122" height="48" rx="4"/><rect x="465" y="62" width="122" height="48" rx="4"/><rect x="600" y="62" width="122" height="48" rx="4"/><rect x="735" y="62" width="122" height="48" rx="4"/><rect x="870" y="62" width="122" height="48" rx="4"/><rect x="1005" y="62" width="122" height="48" rx="4"/><rect x="60" y="120" width="122" height="48" rx="4"/><rect x="195" y="120" width="122" height="48" rx="4"/><rect x="330" y="120" width="122" height="48" rx="4"/><rect x="465" y="120" width="122" height="48" rx="4"/><rect x="600" y="120" width="122" height="48" rx="4"/><rect x="735" y="120" width="122" height="48" rx="4"/><rect x="870" y="120" width="122" height="48" rx="4"/><rect x="1005" y="120" width="122" height="48" rx="4"/><rect x="60" y="178" width="122" height="48" rx="4"/><rect x="195" y="178" width="122" height="48" rx="4"/><rect x="330" y="178" width="122" height="48" rx="4"/><rect x="465" y="178" width="122" height="48" rx="4"/><rect x="600" y="178" width="122" height="48" rx="4"/><rect x="735" y="178" width="122" height="48" rx="4"/><rect x="870" y="178" width="122" height="48" rx="4"/><rect x="1005" y="178" width="122" height="48" rx="4"/></g>
-        <g fill="#fbf6ea" opacity="0.5">
-          <rect x="74" y="100" width="20" height="12" rx="2"/><rect x="209" y="100" width="20" height="12" rx="2"/><rect x="344" y="100" width="20" height="12" rx="2"/><rect x="479" y="100" width="20" height="12" rx="2"/><rect x="614" y="100" width="20" height="12" rx="2"/><rect x="749" y="100" width="20" height="12" rx="2"/><rect x="884" y="100" width="20" height="12" rx="2"/><rect x="1019" y="100" width="20" height="12" rx="2"/>
+    <path d="M0 670 Q600 630 1200 670" fill="none" stroke="#c9a97e" stroke-width="4" opacity="0.5"/>
+        <!-- 信箱格 -->
+        <rect x="34" y="72" width="572" height="344" rx="10" fill="#fbf6ea" stroke="#5c6a72" stroke-width="3.4"/>
+        <g><rect x="46" y="84" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="136" y="84" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="226" y="84" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="316" y="84" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="406" y="84" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="496" y="84" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="46" y="164" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="136" y="164" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="226" y="164" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="316" y="164" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="406" y="164" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="496" y="164" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="46" y="244" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="136" y="244" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="226" y="244" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="316" y="244" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="406" y="244" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="496" y="244" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="46" y="324" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="136" y="324" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="226" y="324" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="316" y="324" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="406" y="324" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/><rect x="496" y="324" width="82" height="72" rx="4" fill="#f9e9d5" stroke="#5c6a72" stroke-width="2.4" opacity="0.9"/></g>
+        <g fill="#fbf6ea" stroke="#5c6a72" stroke-width="2" opacity="0.65">
+          <rect x="66" y="130" width="22" height="12" rx="2"/>
+          <rect x="246" y="290" width="22" height="12" rx="2"/>
+          <rect x="426" y="210" width="22" height="12" rx="2"/>
         </g>
+        <text x="320" y="56" text-anchor="middle" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#a9744f" opacity="0.55">MAIL</text>
+
+        <!-- 墙上海报框（邮局照片/标志） -->
+        <rect x="636" y="84" width="288" height="292" rx="8" fill="#fbf6ea" stroke="#a9744f" stroke-width="5"/>
+        <rect x="654" y="102" width="252" height="256" rx="4" fill="#fbf4e8" stroke="#5c6a72" stroke-width="2.2" opacity="0.9"/>
+
+        <!-- 柜台 -->
+        <rect x="0" y="520" width="960" height="22" fill="#c47a4e" stroke="#5c6a72" stroke-width="3"/>
+        <rect x="0" y="542" width="960" height="98" fill="#d9b283" stroke="#5c6a72" stroke-width="3"/>
+        <g stroke="#a9744f" stroke-width="2.4" opacity="0.35">
+          <path d="M120 560 L120 630 M320 560 L320 630 M520 560 L520 630 M720 560 L720 630 M900 560 L900 630"/>
+        </g>
+        <!-- 门 -->
+        <g fill="#f6efe1" stroke="#5c6a72" stroke-width="3">
+          <rect x="982" y="300" width="188" height="340" rx="6"/>
+          <rect x="1004" y="330" width="144" height="112" rx="4" fill="#d9f1fb" opacity="0.8"/>
+        </g>
+        <circle cx="1148" cy="502" r="6" fill="#e2b02f"/>
+        <path d="M982 640 L1170 640" stroke="#5c6a72" stroke-width="3"/>
     
-    <g id="w-envelope"><use href="#sym-envelope" transform="translate(115 330) rotate(0) scale(0.62) translate(-96 -66)"/></g>
-    <g id="w-stamp"><use href="#sym-stamp" transform="translate(315 330) rotate(0) scale(0.62) translate(-76 -76)"/></g>
-    <g id="w-package"><use href="#sym-package" transform="translate(515 330) rotate(0) scale(0.62) translate(-92 -76)"/></g>
-    <g id="w-postcard"><use href="#sym-postcard" transform="translate(715 330) rotate(0) scale(0.62) translate(-101 -66)"/></g>
-    <g id="w-mailbox"><use href="#sym-mailbox" transform="translate(915 330) rotate(0) scale(0.62) translate(-76 -86)"/></g>
-    <g id="w-postmark"><use href="#sym-postmark" transform="translate(1115 330) rotate(0) scale(0.62) translate(-93 -68)"/></g>
-    <g id="w-letter"><use href="#sym-letter" transform="translate(115 730) rotate(0) scale(0.72) translate(-86 -71)"/></g>
-    <g id="w-postman"><use href="#sym-postman" transform="translate(315 730) rotate(0) scale(0.72) translate(-81 -92)"/></g>
-    <g id="w-address"><use href="#sym-address" transform="translate(515 730) rotate(0) scale(0.72) translate(-89 -65)"/></g>
-    <g id="w-scale"><use href="#sym-scale" transform="translate(715 730) rotate(0) scale(0.72) translate(-92 -73)"/></g>
-    <g id="w-tape"><use href="#sym-tape" transform="translate(915 730) rotate(0) scale(0.72) translate(-86 -61)"/></g>
-    <g id="w-postoffice"><use href="#sym-postoffice" transform="translate(1115 730) rotate(0) scale(0.66) translate(-116 -82)"/></g>
+    <g id="w-envelope"><use href="#sym-envelope" transform="translate(140 487) rotate(0) scale(0.5) translate(-96 -66)"/>
+      <use href="#sym-envelope" transform="translate(177 120) rotate(0) scale(0.38) translate(-96 -66)"/>
+      <use href="#sym-envelope" transform="translate(250 700) rotate(0) scale(0.45) translate(-96 -66)"/></g>
+    <g id="w-stamp"><use href="#sym-stamp" transform="translate(350 490) rotate(0) scale(0.5) translate(-76 -76)"/>
+      <use href="#sym-stamp" transform="translate(357 120) rotate(0) scale(0.4) translate(-76 -76)"/></g>
+    <g id="w-package"><use href="#sym-package" transform="translate(560 482) rotate(0) scale(0.55) translate(-92 -76)"/>
+      <use href="#sym-package" transform="translate(480 690) rotate(0) scale(0.5) translate(-92 -76)"/></g>
+    <g id="w-postcard"><use href="#sym-postcard" transform="translate(255 494) rotate(0) scale(0.5) translate(-101 -66)"/>
+      <use href="#sym-postcard" transform="translate(447 200) rotate(0) scale(0.36) translate(-101 -66)"/></g>
+    <g id="w-mailbox"><use href="#sym-mailbox" transform="translate(110 670) rotate(0) scale(0.55) translate(-76 -86)"/></g>
+    <g id="w-postmark"><use href="#sym-postmark" transform="translate(900 495) rotate(0) scale(0.5) translate(-93 -68)"/></g>
+    <g id="w-letter"><use href="#sym-letter" transform="translate(450 491) rotate(0) scale(0.5) translate(-86 -71)"/>
+      <use href="#sym-letter" transform="translate(177 200) rotate(0) scale(0.4) translate(-86 -71)"/></g>
+    <g id="w-postman"><use href="#sym-postman" transform="translate(1010 590) rotate(0) scale(0.55) translate(-81 -92)"/></g>
+    <g id="w-address"><use href="#sym-address" transform="translate(500 590) rotate(0) scale(0.5) translate(-89 -65)"/></g>
+    <g id="w-scale"><use href="#sym-scale" transform="translate(680 484) rotate(0) scale(0.55) translate(-92 -73)"/></g>
+    <g id="w-tape"><use href="#sym-tape" transform="translate(800 495) rotate(0) scale(0.5) translate(-86 -61)"/></g>
+    <g id="w-postoffice"><use href="#sym-postoffice" transform="translate(770 225) rotate(0) scale(0.62) translate(-116 -82)"/></g>
   </g>
 </svg>

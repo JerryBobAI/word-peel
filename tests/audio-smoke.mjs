@@ -6,8 +6,13 @@ const FAKE_AUDIO = () => {
   window.__plays = [];
   HTMLMediaElement.prototype.play = function () {
     window.__plays.push({ src: this.src, at: performance.now() });
-    setTimeout(() => this.dispatchEvent(new Event('ended')), 400);
+    // 同一元素被反复 play 时先取消上一轮的计时，否则旧 ended 会提前截断新读音
+    clearTimeout(this.__fakeEnd);
+    this.__fakeEnd = setTimeout(() => this.dispatchEvent(new Event('ended')), 400);
     return Promise.resolve();
+  };
+  HTMLMediaElement.prototype.pause = function () {
+    clearTimeout(this.__fakeEnd);
   };
 };
 

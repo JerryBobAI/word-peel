@@ -17,10 +17,10 @@
       "audioZh": "assets/audio-l1/airport-zh.mp3",
       "instances": [
         {
-          "x": 0.03733,
-          "y": 0.62578,
-          "w": 0.117,
-          "h": 0.104,
+          "x": 0.17971,
+          "y": 0.16344,
+          "w": 0.10725,
+          "h": 0.09533,
           "selector": "#w-airport > use:nth-of-type(1)"
         }
       ]
@@ -34,10 +34,10 @@
       "audioZh": "assets/audio-l1/plane-zh.mp3",
       "instances": [
         {
-          "x": 0.204,
-          "y": 0.62911,
-          "w": 0.117,
-          "h": 0.09733,
+          "x": 0.54637,
+          "y": 0.22206,
+          "w": 0.10725,
+          "h": 0.08922,
           "selector": "#w-plane > use:nth-of-type(1)"
         }
       ]
@@ -51,10 +51,10 @@
       "audioZh": "assets/audio-l1/passport-zh.mp3",
       "instances": [
         {
-          "x": 0.39167,
-          "y": 0.62044,
-          "w": 0.075,
-          "h": 0.11467,
+          "x": 0.10521,
+          "y": 0.42811,
+          "w": 0.05625,
+          "h": 0.086,
           "selector": "#w-passport > use:nth-of-type(1)"
         }
       ]
@@ -68,11 +68,18 @@
       "audioZh": "assets/audio-l1/ticket-zh.mp3",
       "instances": [
         {
-          "x": 0.54783,
-          "y": 0.63711,
-          "w": 0.096,
-          "h": 0.08133,
+          "x": 0.21,
+          "y": 0.445,
+          "w": 0.08,
+          "h": 0.06778,
           "selector": "#w-ticket > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.30167,
+          "y": 0.445,
+          "w": 0.08,
+          "h": 0.06778,
+          "selector": "#w-ticket > use:nth-of-type(2)"
         }
       ]
     },
@@ -85,11 +92,25 @@
       "audioZh": "assets/audio-l1/luggage-zh.mp3",
       "instances": [
         {
-          "x": 0.7195,
-          "y": 0.61911,
-          "w": 0.086,
-          "h": 0.11733,
+          "x": 0.43083,
+          "y": 0.77889,
+          "w": 0.07167,
+          "h": 0.09778,
           "selector": "#w-luggage > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.53917,
+          "y": 0.77889,
+          "w": 0.07167,
+          "h": 0.09778,
+          "selector": "#w-luggage > use:nth-of-type(2)"
+        },
+        {
+          "x": 0.65108,
+          "y": 0.78378,
+          "w": 0.0645,
+          "h": 0.088,
+          "selector": "#w-luggage > use:nth-of-type(3)"
         }
       ]
     },
@@ -102,11 +123,18 @@
       "audioZh": "assets/audio-l1/suitcase-zh.mp3",
       "instances": [
         {
-          "x": 0.88067,
-          "y": 0.63044,
-          "w": 0.097,
-          "h": 0.09467,
+          "x": 0.16792,
+          "y": 0.76056,
+          "w": 0.08083,
+          "h": 0.07889,
           "selector": "#w-suitcase > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.74453,
+          "y": 0.7788,
+          "w": 0.0776,
+          "h": 0.07573,
+          "selector": "#w-suitcase > use:nth-of-type(2)"
         }
       ]
     },
@@ -119,10 +147,10 @@
       "audioZh": "assets/audio-l1/pilot-zh.mp3",
       "instances": [
         {
-          "x": 0.04723,
-          "y": 0.80338,
-          "w": 0.0972,
-          "h": 0.1488,
+          "x": 0.82954,
+          "y": 0.60983,
+          "w": 0.07425,
+          "h": 0.11367,
           "selector": "#w-pilot > use:nth-of-type(1)"
         }
       ]
@@ -136,10 +164,10 @@
       "audioZh": "assets/audio-l1/helicopter-zh.mp3",
       "instances": [
         {
-          "x": 0.1977,
-          "y": 0.82418,
-          "w": 0.1296,
-          "h": 0.1072,
+          "x": 0.78833,
+          "y": 0.19056,
+          "w": 0.09,
+          "h": 0.07444,
           "selector": "#w-helicopter > use:nth-of-type(1)"
         }
       ]
@@ -153,10 +181,10 @@
       "audioZh": "assets/audio-l1/tower-zh.mp3",
       "instances": [
         {
-          "x": 0.38357,
-          "y": 0.80098,
-          "w": 0.0912,
-          "h": 0.1536,
+          "x": 0.89333,
+          "y": 0.41333,
+          "w": 0.06333,
+          "h": 0.10667,
           "selector": "#w-tower > use:nth-of-type(1)"
         }
       ]
@@ -170,10 +198,10 @@
       "audioZh": "assets/audio-l1/runway-zh.mp3",
       "instances": [
         {
-          "x": 0.52863,
-          "y": 0.82818,
-          "w": 0.1344,
-          "h": 0.0992,
+          "x": 0.56167,
+          "y": 0.54333,
+          "w": 0.09333,
+          "h": 0.06889,
           "selector": "#w-runway > use:nth-of-type(1)"
         }
       ]
@@ -187,10 +215,10 @@
       "audioZh": "assets/audio-l1/wing-zh.mp3",
       "instances": [
         {
-          "x": 0.6953,
-          "y": 0.82658,
-          "w": 0.1344,
-          "h": 0.1024,
+          "x": 0.72833,
+          "y": 0.56444,
+          "w": 0.09333,
+          "h": 0.07111,
           "selector": "#w-wing > use:nth-of-type(1)"
         }
       ]
@@ -204,11 +232,25 @@
       "audioZh": "assets/audio-l1/seatbelt-zh.mp3",
       "instances": [
         {
-          "x": 0.87097,
-          "y": 0.82738,
-          "w": 0.1164,
-          "h": 0.1008,
+          "x": 0.476,
+          "y": 0.69422,
+          "w": 0.06467,
+          "h": 0.056,
           "selector": "#w-seatbelt > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.601,
+          "y": 0.69422,
+          "w": 0.06467,
+          "h": 0.056,
+          "selector": "#w-seatbelt > use:nth-of-type(2)"
+        },
+        {
+          "x": 0.726,
+          "y": 0.69422,
+          "w": 0.06467,
+          "h": 0.056,
+          "selector": "#w-seatbelt > use:nth-of-type(3)"
         }
       ]
     }
