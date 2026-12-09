@@ -70,15 +70,15 @@ export function createUI(root, data, game, handlers) {
   }
 
   function updateHud() {
-    counter.textContent = `${game.collected.size} / ${game.words.length}`;
+    counter.textContent = `${game.peeledCount} / ${game.totalInstances}`;
   }
 
   function markCollected(wordId) {
     slotByWord.get(wordId)?.classList.add('filled');
   }
 
-  const STACK_ANGLES = [0, -10, 9, -14, 12, -7, 15, -11];
-  const STACK_OFFSETS = [[0, 0], [13, -9], [-13, 9], [15, 11], [-16, -10], [8, 13], [-8, -13], [14, -12]];
+  const STACK_ANGLES = [0, -6, 5, -9, 8, -4, 10, -7];
+  const STACK_OFFSETS = [[0, 0], [2, -2], [-2, 2], [3, 2], [-3, -2], [1, 3], [-1, -3], [2, 1]];
 
   function createHole(wordId, index) {
     const word = wordById.get(wordId);
@@ -115,12 +115,14 @@ export function createUI(root, data, game, handlers) {
     sticker.draggable = false;
     const [dx, dy] = STACK_OFFSETS[count % STACK_OFFSETS.length];
     const angle = STACK_ANGLES[count % STACK_ANGLES.length];
+    const scale = Math.max(0.86, 1 - count * 0.04);
     const flip = instance.flip ? ' scaleX(-1)' : '';
     const rot = instance.rot ? ` rotate(${instance.rot}deg)` : '';
-    sticker.style.transform = `translate(${dx}%, ${dy}%) rotate(${angle}deg)${flip}${rot}`;
+    sticker.style.transform = `translate(${dx}%, ${dy}%) rotate(${angle}deg) scale(${scale})${flip}${rot}`;
     sticker.style.zIndex = String(count + 1);
     stack.append(sticker);
-    slot.classList.add('filled', 'has-stack');
+    slot.classList.add('has-stack');
+    if (count + 1 >= word.instances.length) slot.classList.add('filled');
     badge.textContent = String(count + 1);
     badge.hidden = false;
     return count + 1;

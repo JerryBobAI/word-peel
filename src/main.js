@@ -2,6 +2,7 @@ import {
   createGame,
   collectWord,
   finishNaming,
+  registerPeel,
   answerReview,
   resetGame,
 } from './state.js';
@@ -66,9 +67,12 @@ attachDrag({
     list.push(index);
     peels.set(wordId, list);
     ui.addPeel(wordId, index);
+    const peelResult = registerPeel(game);
+    ui.updateHud();
     if (game.collected.has(wordId)) {
       playWord(wordId);
       save();
+      if (peelResult.reviewStarted) ui.showReview(game);
       return;
     }
     const result = collectWord(game, wordId);

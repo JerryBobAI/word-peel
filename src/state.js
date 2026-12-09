@@ -41,16 +41,23 @@ function startReview(state, rng = Math.random) {
 export function createGame(words, saved = null) {
   const known = new Set(words.map(word => word.id));
   const collected = new Set((saved?.collected ?? []).filter(id => known.has(id)));
+  const totalInstances = words.reduce((sum, word) => sum + (word.instances?.length ?? 1), 0);
+  const savedPeels = saved?.peels;
+  const peeledCount = savedPeels
+    ? Object.values(savedPeels).reduce((sum, list) => sum + (Array.isArray(list) ? list.length : 0), 0)
+    : (collected.size === words.length ? totalInstances : collected.size);
   const state = {
     words: words.map(word => ({ ...word })),
     collected,
+    peeledCount: Math.min(peeledCount, totalInstances),
+    totalInstances,
     misses: { ...(saved?.misses ?? {}) },
     attempts: saved?.attempts ?? 0,
     phase: 'explore',
     activeWordId: null,
     review: null,
   };
-  if (collected.size === state.words.length) startReview(state);
+  if (collected.size === state.words.length && state.peeledCount === totalInstances) startReview(state);
   return state;
 }
 
@@ -68,12 +75,25 @@ export function collectWord(state, wordId) {
 export function finishNaming(state, rng = Math.random) {
   if (state.phase !== 'naming') return { ok: false, reason: 'phase' };
   state.activeWordId = null;
-  if (state.collected.size === state.words.length) {
+  if (state.collected.size === state.words.length && state.peeledCount === state.totalInstances) {
     startReview(state, rng);
   } else {
     state.phase = 'explore';
   }
   return { ok: true, phase: state.phase };
+}
+
+export function registerPeel(state) {
+  state.peeledCount = Math.min(state.totalInstances, state.peeledCount + 1);
+  if (
+    state.phase === 'explore'
+    && state.collected.size === state.words.length
+    && state.peeledCount === state.totalInstances
+  ) {
+    startReview(state);
+    return { ok: true, reviewStarted: true };
+  }
+  return { ok: true, reviewStarted: false };
 }
 
 export function answerReview(state, choiceId) {
@@ -97,6 +117,7 @@ export function answerReview(state, choiceId) {
 
 export function resetGame(state) {
   state.collected.clear();
+  state.peeledCount = 0;
   state.phase = 'explore';
   state.activeWordId = null;
   state.review = null;
