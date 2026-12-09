@@ -65,41 +65,78 @@
   </defs>
   <g clip-path="url(#frame)">
     
-    <rect width="1200" height="640" fill="#f2e0cc"/>
-    <rect y="640" width="1200" height="260" fill="#b98a62"/>
-    <rect y="624" width="1200" height="16" fill="#a97a52"/>
+    <rect width="1200" height="640" fill="#f4e2cb"/>
+    <rect y="640" width="1200" height="260" fill="#a9784f"/>
+    <rect y="624" width="1200" height="16" fill="#96683f"/>
     
-    <path d="M0 670 Q600 630 1200 670" fill="none" stroke="#a97a52" stroke-width="4" opacity="0.5"/><g fill="#e8574f" stroke="#3f4a52" stroke-width="3">
-           <ellipse cx="260" cy="150" rx="34" ry="42"/><rect x="252" y="100" width="16" height="18"/>
-           <ellipse cx="600" cy="130" rx="34" ry="42"/><rect x="592" y="80" width="16" height="18"/>
-           <ellipse cx="940" cy="150" rx="34" ry="42"/><rect x="932" y="100" width="16" height="18"/>
+    <path d="M0 670 Q600 630 1200 670" fill="none" stroke="#96683f" stroke-width="4" opacity="0.5"/><g>
+           <rect x="60" y="100" width="240" height="200" rx="6" fill="#fdf3e0" stroke="#8a6b4f" stroke-width="5"/>
+           <g stroke="#8a6b4f" stroke-width="3" opacity="0.75" fill="none">
+             <path d="M120 100 L120 300 M180 100 L180 300 M240 100 L240 300"/>
+             <path d="M60 150 L300 150 M60 200 L300 200 M60 250 L300 250"/>
+           </g>
          </g>
-         <g stroke="#e2b02f" stroke-width="3" opacity="0.7">
-           <path d="M226 128 L294 128 M234 150 L286 150 M226 172 L294 172"/>
-           <path d="M566 108 L634 108 M574 130 L626 130 M566 152 L634 152"/>
-           <path d="M906 128 L974 128 M914 150 L966 150 M906 172 L974 172"/>
+         <g stroke="#3f4a52" stroke-width="3" fill="none">
+           <path d="M480 60 L480 106 M640 60 L640 86 M800 60 L800 106"/>
          </g>
-         <ellipse cx="600" cy="690" rx="430" ry="90" fill="#c98a58" stroke="#3f4a52" stroke-width="4"/>
+         <g fill="#e8574f" stroke="#3f4a52" stroke-width="3">
+           <ellipse cx="480" cy="150" rx="34" ry="42"/><rect x="472" y="102" width="16" height="18"/>
+           <ellipse cx="640" cy="130" rx="34" ry="42"/><rect x="632" y="82" width="16" height="18"/>
+           <ellipse cx="800" cy="150" rx="34" ry="42"/><rect x="792" y="102" width="16" height="18"/>
+         </g>
+         <g stroke="#e2b02f" stroke-width="3" opacity="0.7" fill="none">
+           <path d="M446 128 L514 128 M454 150 L506 150 M446 172 L514 172"/>
+           <path d="M606 108 L674 108 M614 130 L666 130 M606 152 L674 152"/>
+           <path d="M766 128 L834 128 M774 150 L826 150 M766 172 L834 172"/>
+         </g>
+         <!-- 备餐柜 + 蒸笼 -->
+         <g>
+           <rect x="40" y="470" width="390" height="18" rx="6" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.4"/>
+           <rect x="56" y="488" width="358" height="140" fill="#e7c9a1" stroke="#3f4a52" stroke-width="3.2"/>
+           <path d="M56 522 L414 522 M235 488 L235 628" stroke="#8a6b4f" stroke-width="2.6" opacity="0.45"/>
+           <g fill="#e3c79b" stroke="#3f4a52" stroke-width="2.6">
+             <rect x="66" y="396" width="86" height="24" rx="6"/>
+             <rect x="66" y="421" width="86" height="24" rx="6"/>
+             <rect x="66" y="446" width="86" height="24" rx="6"/>
+           </g>
+           <rect x="228" y="452" width="104" height="18" rx="5" fill="#e8d6b8" stroke="#3f4a52" stroke-width="2.6"/>
+         </g>
+         <!-- 地面菜筐 -->
+         <g>
+           <rect x="40" y="760" width="240" height="84" rx="8" fill="#b98a62" stroke="#3f4a52" stroke-width="3.4"/>
+           <path d="M52 782 L268 782 M52 806 L268 806" stroke="#8a6b4f" stroke-width="2.4" opacity="0.5"/>
+           <rect x="300" y="760" width="210" height="84" rx="8" fill="#c99a6e" stroke="#3f4a52" stroke-width="3.4"/>
+           <path d="M312 782 L498 782 M312 806 L498 806" stroke="#8a6b4f" stroke-width="2.4" opacity="0.5"/>
+         </g>
+         <!-- 椅子与圆桌 -->
+         <g>
+           <rect x="552" y="508" width="78" height="16" rx="8" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.2"/>
+           <rect x="980" y="508" width="78" height="16" rx="8" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.2"/>
+           <rect x="560" y="518" width="62" height="100" rx="8" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.4"/>
+           <rect x="988" y="518" width="62" height="100" rx="8" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.4"/>
+           <g stroke="#8a6b4f" stroke-width="3" opacity="0.5">
+             <path d="M578 534 L578 606 M604 534 L604 606 M1006 534 L1006 606 M1032 534 L1032 606"/>
+           </g>
+         </g>
+         <ellipse cx="600" cy="830" rx="290" ry="54" fill="#f19a94" opacity="0.3"/>
+         <path d="M770 792 L830 792 L810 872 L790 872 Z" fill="#8a6b4f" stroke="#3f4a52" stroke-width="3"/>
+         <ellipse cx="800" cy="680" rx="290" ry="115" fill="#c47a4e" stroke="#3f4a52" stroke-width="4"/>
+         <ellipse cx="800" cy="665" rx="150" ry="52" fill="#e9cda8" stroke="#3f4a52" stroke-width="3"/>
     
-    <g id="w-beef"><use href="#sym-beef" transform="translate(270 650) rotate(0) scale(1.3) translate(-70 -52)"/>
-      <use href="#sym-beef" transform="translate(770 760) rotate(0) scale(1.05) translate(-70 -52)"/></g>
-    <g id="w-chicken"><use href="#sym-chicken" transform="translate(480 640) rotate(0) scale(1.2) translate(-65 -43)"/>
-      <use href="#sym-chicken" transform="translate(760 840) rotate(0) scale(1) translate(-65 -43)"/></g>
-    <g id="w-noodles"><use href="#sym-noodles" transform="translate(690 640) rotate(0) scale(1.25) translate(-75 -58)"/>
-      <use href="#sym-noodles" transform="translate(390 830) rotate(0) scale(1.05) translate(-75 -58)"/></g>
-    <g id="w-soup"><use href="#sym-soup" transform="translate(880 640) rotate(0) scale(1.2) translate(-70 -55)"/>
-      <use href="#sym-soup" transform="translate(1060 820) rotate(0) scale(1) translate(-70 -55)"/></g>
-    <g id="w-vegetable"><use href="#sym-vegetable" transform="translate(1070 650) rotate(0) scale(1.15) translate(-60 -64)"/>
-      <use href="#sym-vegetable" transform="translate(180 820) rotate(0) scale(1.05) translate(-60 -64)"/></g>
-    <g id="w-tomato"><use href="#sym-tomato" transform="translate(430 490) rotate(0) scale(1.2) translate(-48 -48)"/>
-      <use href="#sym-tomato" transform="translate(1060 500) rotate(0) scale(1.1) translate(-48 -48)"/></g>
-    <g id="w-potato"><use href="#sym-potato" transform="translate(620 500) rotate(0) scale(1.2) translate(-58 -42)"/>
-      <use href="#sym-potato" transform="translate(330 500) rotate(0) scale(1.15) translate(-58 -42)"/></g>
-    <g id="w-carrot"><use href="#sym-carrot" transform="translate(800 490) rotate(0) scale(1.15) translate(-54 -64)"/>
-      <use href="#sym-carrot" transform="translate(220 500) rotate(0) scale(1.15) translate(-54 -64)"/></g>
-    <g id="w-rice"><use href="#sym-rice" transform="translate(100 650) rotate(0) scale(0.8) translate(-55 -65)"/></g>
-    <g id="w-dumpling"><use href="#sym-dumpling" transform="translate(920 800) rotate(0) scale(0.8) translate(-65 -50)"/></g>
-    <g id="w-tofu"><use href="#sym-tofu" transform="translate(620 760) rotate(0) scale(0.6) translate(-65 -55)"/></g>
-    <g id="w-springroll"><use href="#sym-springroll" transform="translate(620 860) rotate(0) scale(0.55) translate(-75 -45)"/></g>
+    <g id="w-beef"><use href="#sym-beef" transform="translate(840 595) rotate(0) scale(0.9) translate(-70 -52)"/></g>
+    <g id="w-chicken"><use href="#sym-chicken" transform="translate(990 610) rotate(0) scale(0.85) translate(-65 -43)"/></g>
+    <g id="w-noodles"><use href="#sym-noodles" transform="translate(690 722) rotate(0) scale(0.85) translate(-75 -58)"/></g>
+    <g id="w-soup"><use href="#sym-soup" transform="translate(680 605) rotate(0) scale(0.95) translate(-70 -55)"/></g>
+    <g id="w-vegetable"><use href="#sym-vegetable" transform="translate(455 715) rotate(0) scale(0.7) translate(-60 -64)"/></g>
+    <g id="w-tomato"><use href="#sym-tomato" transform="translate(110 719) rotate(0) scale(0.85) translate(-48 -48)"/></g>
+    <g id="w-potato"><use href="#sym-potato" transform="translate(215 724) rotate(0) scale(0.85) translate(-58 -42)"/></g>
+    <g id="w-carrot"><use href="#sym-carrot" transform="translate(360 706) rotate(0) scale(0.85) translate(-54 -64)"/></g>
+    <g id="w-rice"><use href="#sym-rice" transform="translate(380 430) rotate(0) scale(0.7) translate(-55 -65)"/>
+      <use href="#sym-rice" transform="translate(1085 640) rotate(0) scale(0.55) translate(-55 -65)"/></g>
+    <g id="w-dumpling"><use href="#sym-dumpling" transform="translate(110 360) rotate(0) scale(0.7) translate(-65 -50)"/>
+      <use href="#sym-dumpling" transform="translate(850 725) rotate(0) scale(0.75) translate(-65 -50)"/></g>
+    <g id="w-tofu"><use href="#sym-tofu" transform="translate(990 715) rotate(0) scale(0.7) translate(-65 -55)"/></g>
+    <g id="w-springroll"><use href="#sym-springroll" transform="translate(280 435) rotate(0) scale(0.75) translate(-75 -45)"/>
+      <use href="#sym-springroll" transform="translate(790 665) rotate(0) scale(0.45) translate(-75 -45)"/></g>
   </g>
 </svg>
