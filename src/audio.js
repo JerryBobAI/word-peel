@@ -39,6 +39,37 @@ export function preload(words) {
   }
 }
 
+// iOS Safari 自动播放策略：<audio> 元素的第一次 play() 必须发生在用户手势内，
+// 否则被静默拒绝（promise reject）。词卡是贴纸落下后 160ms 才弹的，play() 落在
+// 手势之外 → 第一次拖入常常没声音，之后某次点「再听一次」把手势内播放补上才恢复。
+// 解法：第一次按住贴纸（pointerdown 手势内）把所有预载元素静音播放一次再暂停，
+// 每个元素完成解锁，之后延迟播放不再被吞。
+let unlocked = false;
+export function unlockAudio() {
+  if (unlocked) return;
+  unlocked = true;
+  for (const entry of cache.values()) {
+    for (const audio of [entry.en, entry.zh]) {
+      if (!audio) continue;
+      audio.muted = true;
+      const playback = audio.play();
+      if (!playback) {
+        audio.muted = false;
+        continue;
+      }
+      playback
+        .then(() => {
+          audio.pause();
+          audio.currentTime = 0;
+          audio.muted = false;
+        })
+        .catch(() => {
+          audio.muted = false;
+        });
+    }
+  }
+}
+
 function stopAll() {
   token += 1;
   playing = false;
