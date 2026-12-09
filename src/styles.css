@@ -101,7 +101,7 @@ body {
   z-index: 50;
   pointer-events: none;
   transform-origin: center;
-  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.28));
+  filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff) drop-shadow(0 6px 8px rgba(0, 0, 0, 0.25));
   will-change: transform;
 }
 

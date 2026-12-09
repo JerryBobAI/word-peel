@@ -1,4 +1,4 @@
-import { createGame } from './state.js';
+import { createGame, collectWord } from './state.js';
 import { createUI } from './ui.js';
 import { attachDrag } from './drag.js';
 import { preload } from './audio.js';
@@ -15,7 +15,16 @@ const ui = createUI(document.querySelector('#app'), data, game, {
   onReset: () => {},
 });
 
-attachDrag({ ui, game, onCollect: () => {}, onWrong: () => {} });
+attachDrag({
+  ui,
+  game,
+  onCollect: wordId => {
+    const result = collectWord(game, wordId);
+    if (!result.ok) return;
+    ui.markCollected(wordId);
+  },
+  onWrong: () => {},
+});
 
 document.body.classList.toggle('debug', debug);
 if (debug) window.__sceneWords = { game, data };
