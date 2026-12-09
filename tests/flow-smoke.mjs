@@ -5,6 +5,7 @@ import { withApp, drag } from './harness.mjs';
 mkdirSync('artifacts', { recursive: true });
 
 await withApp(async page => {
+  const total = await page.evaluate(() => window.__sceneWords.game.totalInstances);
   let peeled = 0;
   while (await page.locator('.hotspot:not(:disabled)').count()) {
     if ((peeled += 1) > 40) throw new Error('实例未收敛，剥离循环失控');
@@ -17,7 +18,7 @@ await withApp(async page => {
       await page.locator('.word-card').waitFor({ state: 'detached' });
     }
   }
-  assert.equal(peeled, 20, '六个词共 20 个实例应全部剥完');
+  assert.equal(peeled, total, '场景里的实例应全部剥完');
 
   await page.locator('.review').waitFor();
   for (let i = 0; i < 3; i += 1) {
@@ -34,6 +35,6 @@ await withApp(async page => {
   await page.screenshot({ path: 'artifacts/album.png', fullPage: true });
 
   await page.locator('.again').click();
-  assert.equal((await page.locator('.counter').textContent()).trim(), '0 / 20');
+  assert.equal((await page.locator('.counter').textContent()).trim(), `0 / ${total}`);
   console.log('flow-smoke OK');
 });

@@ -24,7 +24,7 @@ function waitForServer(server) {
   });
 }
 
-export async function withApp(fn) {
+export async function withApp(fn, options = {}) {
   const server = spawn(process.execPath, ['serve.mjs', '0'], { cwd: ROOT });
   const url = await waitForServer(server);
   const browser = await chromium.launch({
@@ -33,6 +33,7 @@ export async function withApp(fn) {
   });
   const page = await browser.newPage({ viewport: { width: 900, height: 1200 } });
   try {
+    if (options.init) await page.addInitScript(options.init);
     await page.goto(`${url}/?debug=1`);
     await page.waitForSelector('.stage');
     await fn(page, url);
