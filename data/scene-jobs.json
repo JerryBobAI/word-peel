@@ -17,10 +17,10 @@
       "audioZh": "assets/audio-l1/doctor-zh.mp3",
       "instances": [
         {
-          "x": 0.04813,
-          "y": 0.75639,
-          "w": 0.07875,
-          "h": 0.19833,
+          "x": 0.47917,
+          "y": 0.75,
+          "w": 0.075,
+          "h": 0.18889,
           "selector": "#w-doctor > use:nth-of-type(1)"
         }
       ]
@@ -34,10 +34,10 @@
       "audioZh": "assets/audio-l1/nurse-zh.mp3",
       "instances": [
         {
-          "x": 0.1625,
-          "y": 0.76111,
-          "w": 0.075,
-          "h": 0.18889,
+          "x": 0.57688,
+          "y": 0.75472,
+          "w": 0.07125,
+          "h": 0.17944,
           "selector": "#w-nurse > use:nth-of-type(1)"
         }
       ]
@@ -51,10 +51,10 @@
       "audioZh": "assets/audio-l1/teacher-zh.mp3",
       "instances": [
         {
-          "x": 0.275,
-          "y": 0.76111,
-          "w": 0.075,
-          "h": 0.18889,
+          "x": 0.28521,
+          "y": 0.75472,
+          "w": 0.07125,
+          "h": 0.17944,
           "selector": "#w-teacher > use:nth-of-type(1)"
         }
       ]
@@ -68,10 +68,10 @@
       "audioZh": "assets/audio-l1/cook-zh.mp3",
       "instances": [
         {
-          "x": 0.38562,
-          "y": 0.75639,
-          "w": 0.07875,
-          "h": 0.19833,
+          "x": 0.18104,
+          "y": 0.75472,
+          "w": 0.07125,
+          "h": 0.17944,
           "selector": "#w-cook > use:nth-of-type(1)"
         }
       ]
@@ -85,8 +85,8 @@
       "audioZh": "assets/audio-l1/police-zh.mp3",
       "instances": [
         {
-          "x": 0.5,
-          "y": 0.76111,
+          "x": 0.38333,
+          "y": 0.75,
           "w": 0.075,
           "h": 0.18889,
           "selector": "#w-police > use:nth-of-type(1)"
@@ -102,10 +102,10 @@
       "audioZh": "assets/audio-l1/driver-zh.mp3",
       "instances": [
         {
-          "x": 0.6125,
-          "y": 0.77222,
-          "w": 0.075,
-          "h": 0.18889,
+          "x": 0.65604,
+          "y": 0.76028,
+          "w": 0.07125,
+          "h": 0.17944,
           "selector": "#w-driver > use:nth-of-type(1)"
         }
       ]
@@ -119,8 +119,8 @@
       "audioZh": "assets/audio-l1/singer-zh.mp3",
       "instances": [
         {
-          "x": 0.725,
-          "y": 0.76111,
+          "x": 0.75833,
+          "y": 0.71667,
           "w": 0.075,
           "h": 0.18889,
           "selector": "#w-singer > use:nth-of-type(1)"
@@ -136,10 +136,10 @@
       "audioZh": "assets/audio-l1/farmer-zh.mp3",
       "instances": [
         {
-          "x": 0.83562,
-          "y": 0.7675,
-          "w": 0.07875,
-          "h": 0.19833,
+          "x": 0.08292,
+          "y": 0.70389,
+          "w": 0.0675,
+          "h": 0.17,
           "selector": "#w-farmer > use:nth-of-type(1)"
         }
       ]
@@ -153,10 +153,10 @@
       "audioZh": "assets/audio-l1/aunt-zh.mp3",
       "instances": [
         {
-          "x": 0.92271,
-          "y": 0.76583,
-          "w": 0.07125,
-          "h": 0.17944,
+          "x": 0.87042,
+          "y": 0.77056,
+          "w": 0.0675,
+          "h": 0.17,
           "selector": "#w-aunt > use:nth-of-type(1)"
         }
       ]
@@ -170,10 +170,10 @@
       "audioZh": "assets/audio-l1/hospital-zh.mp3",
       "instances": [
         {
-          "x": 0.37958,
-          "y": 0.49111,
-          "w": 0.17417,
-          "h": 0.19556,
+          "x": 0.3875,
+          "y": 0.5,
+          "w": 0.15833,
+          "h": 0.17778,
           "selector": "#w-hospital > use:nth-of-type(1)"
         }
       ]
