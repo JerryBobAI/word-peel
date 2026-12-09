@@ -426,7 +426,7 @@ export async function createUI(root, data, game, handlers, registry) {
     overlay.hidden = false;
     overlay.innerHTML = `
       <div class="word-card" role="dialog" aria-modal="true">
-        <img src="${word.sticker}" alt="">
+        <img src="${word.sticker}" alt="" draggable="false">
         <p class="word-en">${word.en}</p>
         <p class="word-zh">${word.zh}</p>
         <div class="word-actions">
@@ -512,7 +512,7 @@ export async function createUI(root, data, game, handlers, registry) {
         <div class="album-grid">
           ${state.words.map(word => `
             <button class="album-card" type="button" data-word="${word.id}">
-              <img src="${word.sticker}" alt="">
+              <img src="${word.sticker}" alt="" draggable="false">
               <span>${word.en}</span>
               <small>${word.zh}</small>
             </button>`).join('')}
