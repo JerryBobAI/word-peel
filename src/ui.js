@@ -33,6 +33,62 @@ export function createUI(root, data, game, handlers) {
   const slots = [];
   const slotByWord = new Map();
 
+  // 贴纸直接从场景图裁这一格像素，位置天然与场景对齐。
+  const [SCENE_W, SCENE_H] = data.imageSize;
+  const sceneSource = new Image();
+  sceneSource.src = data.image;
+  let sceneLoaded = sceneSource.complete && sceneSource.naturalWidth > 0;
+  const paintQueue = new Set();
+  sceneSource.addEventListener('load', () => {
+    sceneLoaded = true;
+    for (const job of paintQueue) job();
+    paintQueue.clear();
+  });
+
+  function cropRect(instance) {
+    return {
+      sx: Math.round(instance.x * SCENE_W),
+      sy: Math.round(instance.y * SCENE_H),
+      sw: Math.max(1, Math.round(instance.w * SCENE_W)),
+      sh: Math.max(1, Math.round(instance.h * SCENE_H)),
+    };
+  }
+
+  function createChip(className) {
+    const chip = document.createElement('span');
+    chip.className = `chip ${className}`;
+    const canvas = document.createElement('canvas');
+    chip.append(canvas);
+    return { chip, canvas };
+  }
+
+  function paintCrop(canvas, instance) {
+    const { sx, sy, sw, sh } = cropRect(instance);
+    const job = () => {
+      canvas.width = sw;
+      canvas.height = sh;
+      canvas.getContext('2d').drawImage(sceneSource, sx, sy, sw, sh, 0, 0, sw, sh);
+    };
+    if (sceneLoaded) job();
+    else paintQueue.add(job);
+  }
+
+  function paintSquare(canvas, instance, size = 168) {
+    const { sx, sy, sw, sh } = cropRect(instance);
+    const job = () => {
+      canvas.width = size;
+      canvas.height = size;
+      const ctx = canvas.getContext('2d');
+      ctx.clearRect(0, 0, size, size);
+      const scale = Math.min(size / sw, size / sh);
+      const dw = Math.max(1, Math.round(sw * scale));
+      const dh = Math.max(1, Math.round(sh * scale));
+      ctx.drawImage(sceneSource, sx, sy, sw, sh, Math.floor((size - dw) / 2), Math.floor((size - dh) / 2), dw, dh);
+    };
+    if (sceneLoaded) job();
+    else paintQueue.add(job);
+  }
+
   for (const word of data.words) {
     word.instances.forEach((instance, index) => {
       const button = document.createElement('button');
@@ -40,17 +96,11 @@ export function createUI(root, data, game, handlers) {
       button.className = 'hotspot';
       button.dataset.word = word.id;
       button.dataset.index = String(index);
-      button.dataset.sticker = word.sticker;
       button.setAttribute('aria-label', word.zh);
       button.style.left = `${instance.x * 100}%`;
       button.style.top = `${instance.y * 100}%`;
       button.style.width = `${instance.w * 100}%`;
       button.style.height = `${instance.h * 100}%`;
-      if (instance.flip) button.dataset.flip = '1';
-      if (instance.rot) {
-        button.dataset.rot = String(instance.rot);
-        button.style.transform = `rotate(${instance.rot}deg)`;
-      }
       hotspotLayer.append(button);
       hotspots.push(button);
     });
@@ -79,25 +129,27 @@ export function createUI(root, data, game, handlers) {
 
   const STACK_ANGLES = [0, -6, 5, -9, 8, -4, 10, -7];
   const STACK_OFFSETS = [[0, 0], [2, -2], [-2, 2], [3, 2], [-3, -2], [1, 3], [-1, -3], [2, 1]];
+  const CHIP_PAD = 3;
 
   function createHole(wordId, index) {
-    const word = wordById.get(wordId);
-    const instance = word.instances[index];
-    const hole = document.createElement('img');
-    hole.className = 'hole';
-    hole.src = word.sticker;
-    hole.alt = '';
-    hole.draggable = false;
-    hole.style.left = `${instance.x * 100}%`;
-    hole.style.top = `${instance.y * 100}%`;
-    hole.style.width = `${instance.w * 100}%`;
-    hole.style.height = `${instance.h * 100}%`;
-    const parts = ['scale(1.12)'];
-    if (instance.flip) parts.unshift('scaleX(-1)');
-    if (instance.rot) parts.push(`rotate(${instance.rot}deg)`);
-    hole.style.transform = parts.join(' ');
-    holeLayer.append(hole);
-    return hole;
+    const instance = wordById.get(wordId).instances[index];
+    const { chip, canvas } = createChip('hole');
+    paintCrop(canvas, instance);
+    chip.style.left = `calc(${instance.x * 100}% - ${CHIP_PAD}px)`;
+    chip.style.top = `calc(${instance.y * 100}% - ${CHIP_PAD}px)`;
+    chip.style.width = `${instance.w * 100}%`;
+    chip.style.height = `${instance.h * 100}%`;
+    holeLayer.append(chip);
+    return chip;
+  }
+
+  function createDragChip(wordId, index) {
+    const instance = wordById.get(wordId).instances[index];
+    const { chip, canvas } = createChip('drag-sticker');
+    paintCrop(canvas, instance);
+    chip.style.width = `${instance.w * stage.clientWidth}px`;
+    chip.style.height = `${instance.h * stage.clientHeight}px`;
+    return chip;
   }
 
   function addPeel(wordId, index) {
@@ -108,19 +160,14 @@ export function createUI(root, data, game, handlers) {
     const stack = slot.querySelector('.slot-stack');
     const badge = slot.querySelector('.slot-badge');
     const count = stack.children.length;
-    const sticker = document.createElement('img');
-    sticker.className = 'slot-sticker';
-    sticker.src = word.sticker;
-    sticker.alt = '';
-    sticker.draggable = false;
+    const { chip } = createChip('slot-sticker');
+    paintSquare(chip.querySelector('canvas'), instance);
     const [dx, dy] = STACK_OFFSETS[count % STACK_OFFSETS.length];
     const angle = STACK_ANGLES[count % STACK_ANGLES.length];
     const scale = Math.max(0.86, 1 - count * 0.04);
-    const flip = instance.flip ? ' scaleX(-1)' : '';
-    const rot = instance.rot ? ` rotate(${instance.rot}deg)` : '';
-    sticker.style.transform = `translate(${dx}%, ${dy}%) rotate(${angle}deg) scale(${scale})${flip}${rot}`;
-    sticker.style.zIndex = String(count + 1);
-    stack.append(sticker);
+    chip.style.transform = `translate(${dx}%, ${dy}%) rotate(${angle}deg) scale(${scale})`;
+    chip.style.zIndex = String(count + 1);
+    stack.append(chip);
     slot.classList.add('has-stack');
     if (count + 1 >= word.instances.length) slot.classList.add('filled');
     badge.textContent = String(count + 1);
@@ -235,6 +282,7 @@ export function createUI(root, data, game, handlers) {
     markCollected,
     addPeel,
     createHole,
+    createDragChip,
     showWordCard,
     clearOverlay,
     showReview,

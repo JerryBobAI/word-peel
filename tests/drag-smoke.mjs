@@ -99,20 +99,20 @@ await withApp(async page => {
   assert.equal(await page.locator('.slot-sticker').count(), 2, '重复抠应再叠一张贴纸');
   assert.equal(await page.locator('.slot-badge').first().textContent(), '2', '角标应累加到 2');
 
-  // 朝向：抠场景里镜像的实例，槽内贴纸应保留镜像
-  const flippedHotspot = page.locator('.hotspot[data-word="airplane"][data-flip="1"]:not(:disabled)').first();
-  const flippedBox = await flippedHotspot.boundingBox();
+  // 第三个同类实例同样可抠：贴纸累加到 3，每个实例原地留一张场景裁片
+  const thirdHotspot = page.locator('.hotspot[data-word="airplane"]:not(:disabled)').first();
+  const thirdBox = await thirdHotspot.boundingBox();
   const airplaneSlot = await page.locator('.slot[data-word="airplane"]').first().boundingBox();
-  assert.ok(flippedBox && airplaneSlot, '镜像实例与底框应有布局盒子');
-  await page.mouse.move(flippedBox.x + flippedBox.width / 2, flippedBox.y + flippedBox.height / 2);
+  assert.ok(thirdBox && airplaneSlot, '实例与底框应有布局盒子');
+  await page.mouse.move(thirdBox.x + thirdBox.width / 2, thirdBox.y + thirdBox.height / 2);
   await page.mouse.down();
   await page.mouse.move(airplaneSlot.x + airplaneSlot.width / 2, airplaneSlot.y + airplaneSlot.height / 2, { steps: 8 });
   await page.mouse.up();
   await page.waitForTimeout(350);
-  assert.equal(await page.locator('.slot-badge').first().textContent(), '3', '镜像实例也应计入角标');
-  const lastStickerTransform = await page.locator('.slot-sticker').last().evaluate(el => el.style.transform);
-  assert.ok(lastStickerTransform.includes('scaleX(-1)'), `镜像实例的槽内贴纸应保留翻转，实际 ${lastStickerTransform}`);
-  const mirroredHole = await page.locator('.hole').last().evaluate(el => el.style.transform);
-  assert.ok(mirroredHole.includes('scaleX(-1)'), `镜像实例的原地贴纸应保留翻转，实际 ${mirroredHole}`);
+  assert.equal(await page.locator('.slot-badge').first().textContent(), '3', '第三个实例也应计入角标');
+  assert.equal(await page.locator('.slot-sticker').count(), 3, '槽内应叠三张贴纸');
+  assert.equal(await page.locator('.hole').count(), 3, '每个实例原地留下一张场景裁片');
+  const drawn = await page.locator('.hole canvas').first().evaluate(canvas => [canvas.width, canvas.height]);
+  assert.ok(drawn[0] > 10 && drawn[1] > 10, `裁片应绘制场景像素，实际 ${drawn}`);
   console.log('drag-smoke OK');
 });
