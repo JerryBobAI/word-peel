@@ -9,10 +9,17 @@ import {
 import { createUI } from './ui.js';
 import { attachDrag } from './drag.js';
 import { preload, playWord } from './audio.js';
+import { playWordDone, playCorrect, playError, playWin } from './sfx.js';
 
-const KEY = 'scene_words_v1';
-const debug = new URLSearchParams(location.search).has('debug');
-const data = await fetch('./data/scene-airport.json').then(response => response.json());
+const params = new URLSearchParams(location.search);
+const debug = params.has('debug');
+const sceneParam = params.get('scene');
+const registry = await fetch('./data/scenes.json').then(response => response.json());
+const sceneId = sceneParam || registry.default;
+const dataFile = sceneId.startsWith('scene-') ? sceneId : `scene-${sceneId}`;
+const data = await fetch(`./data/${dataFile}.json`).then(response => response.json());
+const KEY = data.id === 'airport' ? 'word_peel_v1' : `word_peel_v1:${data.id}`;
+document.title = `${data.title} · 单词贴贴`;
 const saved = loadSaved();
 const game = createGame(data.words, saved);
 const peels = new Map();
@@ -20,7 +27,7 @@ let reviewLock = false;
 
 preload(data.words);
 
-const ui = createUI(document.querySelector('#app'), data, game, {
+const ui = await createUI(document.querySelector('#app'), data, game, {
   onDone: () => {
     const result = finishNaming(game);
     if (!result.ok) return;
@@ -34,16 +41,20 @@ const ui = createUI(document.querySelector('#app'), data, game, {
     reviewLock = true;
     const result = answerReview(game, wordId);
     if (!result.correct) {
+      playError();
       ui.shakeChoice(wordId);
-      playWord(game.review.current.target);
+      playWord(game.review.current.target, { zh: false });
       save();
       setTimeout(() => { reviewLock = false; }, 350);
       return;
     }
+    playCorrect();
+    ui.flashChoice(wordId);
     setTimeout(() => {
       reviewLock = false;
       if (result.done) {
         ui.showAlbum(game);
+        playWin();
         save();
       } else {
         ui.showReview(game);
@@ -57,7 +68,7 @@ const ui = createUI(document.querySelector('#app'), data, game, {
     ui.renderAll();
     save();
   },
-});
+}, registry);
 
 attachDrag({
   ui,
@@ -77,7 +88,11 @@ attachDrag({
     }
     const result = collectWord(game, wordId);
     if (!result.ok) return;
-    ui.showWordCard(wordId);
+    // 等贴纸落到槽里再弹词卡，和「哒」一声对齐
+    setTimeout(() => {
+      playWordDone();
+      ui.showWordCard(wordId);
+    }, 160);
   },
   onWrong: () => {},
 });

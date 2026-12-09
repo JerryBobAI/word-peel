@@ -36,7 +36,12 @@ await withApp(async page => {
   const second = await page.locator('.drag-sticker').evaluate(el => el.style.transform);
 
   assert.notEqual(second, first, '贴纸应跟手移动');
-  assert.ok(second.includes(`${bx}px`) && second.includes(`${by}px`), `贴纸 transform 应包含第二次坐标 (${bx}, ${by})，实际 ${second}`);
+  // 按在热点中心时抓取偏移为 0，贴纸中心应落在指针坐标（允许亚像素误差）
+  const moved = second.match(/translate\(([-\d.]+)px, ([-\d.]+)px\)/);
+  assert.ok(
+    moved && Math.abs(Number(moved[1]) - bx) < 1.5 && Math.abs(Number(moved[2]) - by) < 1.5,
+    `贴纸中心应跟到 (${bx}, ${by})，实际 ${second}`,
+  );
 
   // pointercancel 立即清理：取消后立即无贴纸/空洞（空白松手改走回弹，取消路径不回归）
   const pointerId = await page.evaluate(() => window.__lastPointerId);
@@ -88,12 +93,12 @@ await withApp(async page => {
   // 重复抠：放对已收集的词只重播读音，不再弹词卡，计数不变
   await page.locator('.word-card .done').click();
   await page.locator('.word-card').waitFor({ state: 'detached' });
-  assert.equal((await page.locator('.counter').textContent()).trim(), `1 / ${total}`, '进度按实例计');
+  assert.equal((await page.locator('.counter').textContent()).trim(), `已撕下 1 / ${total} 个单词`, '进度按实例计');
   await drag(page, 'airplane', 'airplane');
   await page.waitForTimeout(350);
   assert.equal(await page.locator('.word-card').count(), 0, '重复抠词不应再弹词卡');
   assert.equal(await page.locator('.hole').count(), 2, '每抠一处各留一个空洞');
-  assert.equal((await page.locator('.counter').textContent()).trim(), `2 / ${total}`, '进度按实例累加');
+  assert.equal((await page.locator('.counter').textContent()).trim(), `已撕下 2 / ${total} 个单词`, '进度按实例累加');
   const remainingAfter = await page.locator('.hotspot[data-word="airplane"]:not(:disabled)').count();
   assert.equal(remainingAfter, airplaneTotal - 2, '每次只禁用被抠的那一处');
   assert.equal(await page.locator('.slot-sticker').count(), 2, '重复抠应再叠一张贴纸');
@@ -115,4 +120,4 @@ await withApp(async page => {
   const drawn = await page.locator('.hole canvas').first().evaluate(canvas => [canvas.width, canvas.height]);
   assert.ok(drawn[0] > 10 && drawn[1] > 10, `裁片应绘制场景像素，实际 ${drawn}`);
   console.log('drag-smoke OK');
-});
+}, { scene: 'scene-airport' });

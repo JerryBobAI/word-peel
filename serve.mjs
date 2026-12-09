@@ -78,6 +78,7 @@ export function createStaticServer(root = ROOT) {
         'Content-Length': range.end - range.start + 1,
         'Content-Range': `bytes ${range.start}-${range.end}/${stat.size}`,
         'Accept-Ranges': 'bytes',
+        'Cache-Control': 'no-cache',
       });
       if (req.method === 'HEAD') {
         res.end();
@@ -90,6 +91,7 @@ export function createStaticServer(root = ROOT) {
       'Content-Type': type,
       'Content-Length': stat.size,
       'Accept-Ranges': 'bytes',
+      'Cache-Control': 'no-cache',
     });
     if (req.method === 'HEAD') {
       res.end();

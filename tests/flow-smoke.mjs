@@ -11,7 +11,7 @@ await withApp(async page => {
     if ((peeled += 1) > 40) throw new Error('实例未收敛，剥离循环失控');
     const word = await page.locator('.hotspot:not(:disabled)').first().evaluate(el => el.dataset.word);
     await drag(page, word, word);
-    await page.waitForTimeout(120);
+    await page.waitForTimeout(300);
     const done = page.locator('.word-card .done');
     if (await done.count()) {
       await done.click();
@@ -29,12 +29,13 @@ await withApp(async page => {
 
   await page.locator('.album').waitFor();
   assert.equal(await page.locator('.album-card').count(), 6);
-  const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('scene_words_v1')));
+  const saved = await page.evaluate(() => JSON.parse(localStorage.getItem(`word_peel_v1:${window.__sceneWords.data.id}`)));
   assert.equal(saved.collected.length, 6);
+  assert.equal(saved.sceneId, 'classroom');
   assert.ok(saved.completedAt);
   await page.screenshot({ path: 'artifacts/album.png', fullPage: true });
 
   await page.locator('.again').click();
-  assert.equal((await page.locator('.counter').textContent()).trim(), `0 / ${total}`);
+  assert.equal((await page.locator('.counter').textContent()).trim(), `已撕下 0 / ${total} 个单词`);
   console.log('flow-smoke OK');
 });

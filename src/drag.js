@@ -1,6 +1,33 @@
+import { unlock, playPeel, playSnap, playError } from './sfx.js';
+import { onPlaybackEnd } from './audio.js';
+
 export function attachDrag({ ui, onCollect, onWrong }) {
   let drag = null;
   let nearSlot = null;
+  let hintOff = null;
+  let hintTimer = 0;
+
+  function clearHintWait() {
+    hintOff?.();
+    hintOff = null;
+    clearTimeout(hintTimer);
+  }
+
+  // 放对后提示留着，等这一遍英文+中文读完再淡出；8s 兜底防止音频异常时卡住
+  function hideHintAfterSpeech() {
+    clearHintWait();
+    hintTimer = setTimeout(() => { hintOff?.(); hintOff = null; ui.hideDragWord(); }, 8000);
+    hintOff = onPlaybackEnd(() => {
+      clearTimeout(hintTimer);
+      hintOff = null;
+      ui.hideDragWord();
+    });
+  }
+
+  function hideHintNow() {
+    clearHintWait();
+    ui.hideDragWord();
+  }
 
   function setNear(slot) {
     if (nearSlot === slot) return;
@@ -16,12 +43,46 @@ export function attachDrag({ ui, onCollect, onWrong }) {
     const wordId = hotspot.dataset.word;
     const index = Number(hotspot.dataset.index);
     event.preventDefault();
+    unlock();
+    playPeel();
 
+    const grabRect = hotspot.getBoundingClientRect();
     const hole = ui.createHole(wordId, index);
     const sticker = ui.createDragChip(wordId, index);
     ui.stickerLayer.append(sticker);
 
-    drag = { wordId, hotspot, hole, sticker, pointerId: event.pointerId };
+    // 按住的点贴在贴纸原位，避免贴纸中心瞬移到指尖（物件越大越像「弹走」）
+    const grabX = clamp01((event.clientX - grabRect.left) / Math.max(1, grabRect.width));
+    const grabY = clamp01((event.clientY - grabRect.top) / Math.max(1, grabRect.height));
+    const naturalW = sticker.offsetWidth || grabRect.width;
+    const naturalH = sticker.offsetHeight || grabRect.height;
+
+    // 小物件（厨房里的苹果、杯子）在场景里只有 30px，拎起来至少要有词槽框那么大
+    const slot = ui.slots.find(node => node.dataset.word === wordId);
+    const slotSize = slot ? slot.getBoundingClientRect().width : 0;
+    const minSide = Math.max(84, slotSize * 0.92);
+    const grow = Math.min(4, Math.max(1, minSide / Math.max(naturalW, naturalH)));
+    if (grow > 1.01) {
+      if (sticker.tagName === 'CANVAS') {
+        sticker.style.width = `${naturalW * grow}px`;
+      } else {
+        sticker.style.width = `${naturalW * grow}px`;
+        sticker.style.height = `${naturalH * grow}px`;
+      }
+    }
+
+    document.body.classList.add('is-dragging');
+    clearHintWait();
+    ui.showDragWord(wordId);
+    drag = {
+      wordId, hotspot, hole, sticker,
+      pointerId: event.pointerId,
+      tilt: 0, lastX: event.clientX,
+      grabX, grabY,
+      naturalW, naturalH,
+      width: naturalW * grow,
+      height: naturalH * grow,
+    };
     hotspot.classList.add('picked');
     move(event.clientX, event.clientY);
 
@@ -38,7 +99,18 @@ export function attachDrag({ ui, onCollect, onWrong }) {
 
   function move(x, y) {
     if (!drag) return;
-    drag.sticker.style.transform = `translate(${x}px, ${y}px) translate(-50%, -50%)`;
+    // 横向速度带一点倾斜，贴纸像被拎着走
+    const dx = x - drag.lastX;
+    drag.lastX = x;
+    drag.tilt = drag.tilt * 0.72 + Math.max(-1, Math.min(1, dx / 18)) * 4;
+    // 贴纸中心补偿按住的偏移，手指下的那一点始终不动
+    const cx = x + (0.5 - drag.grabX) * drag.width;
+    const cy = y + (0.5 - drag.grabY) * drag.height;
+    drag.sticker.style.transform = `translate(${cx}px, ${cy}px) translate(-50%, -50%) rotate(${drag.tilt.toFixed(2)}deg)`;
+  }
+
+  function clamp01(value) {
+    return Math.max(0, Math.min(1, value));
   }
 
   function onMove(event) {
@@ -48,6 +120,7 @@ export function attachDrag({ ui, onCollect, onWrong }) {
   }
 
   function cleanup() {
+    document.body.classList.remove('is-dragging');
     document.removeEventListener('pointermove', onMove);
     document.removeEventListener('pointerup', onUp);
     document.removeEventListener('pointercancel', onCancel);
@@ -64,7 +137,7 @@ export function attachDrag({ ui, onCollect, onWrong }) {
   function onUp(event) {
     if (!drag || event.pointerId !== drag.pointerId) return;
     cleanup();
-    const { wordId, hotspot, hole, sticker } = drag;
+    const { wordId, hotspot, hole, sticker, naturalW } = drag;
     drag = null;
     release(event.pointerId);
     setNear(null);
@@ -72,23 +145,34 @@ export function attachDrag({ ui, onCollect, onWrong }) {
     const slot = document.elementFromPoint(event.clientX, event.clientY)?.closest('.slot');
     if (slot && slot.dataset.word === wordId) {
       const rect = slot.getBoundingClientRect();
-      sticker.style.transition = 'transform 220ms ease, opacity 220ms ease';
-      sticker.style.transform = `translate(${rect.left + rect.width / 2}px, ${rect.top + rect.height / 2}px) translate(-50%, -50%) scale(0.6)`;
+      const endScale = Math.max(0.2, Math.min(1, (rect.width * 0.78) / sticker.offsetWidth));
+      sticker.style.transition = 'transform 260ms cubic-bezier(.2, .9, .3, 1), opacity 120ms ease 170ms';
+      sticker.style.transform = `translate(${rect.left + rect.width / 2}px, ${rect.top + rect.height / 2}px) translate(-50%, -50%) rotate(0deg) scale(${endScale})`;
       sticker.style.opacity = '0';
-      setTimeout(() => sticker.remove(), 240);
       hotspot.classList.remove('picked');
       hotspot.disabled = true;
+      hideHintAfterSpeech();
       onCollect(wordId, hotspot);
+      // 落子瞬间才响「哒」、槽位才弹一下
+      setTimeout(() => {
+        playSnap();
+        ui.popSlot?.(wordId);
+      }, 160);
+      setTimeout(() => sticker.remove(), 340);
       return;
     }
 
+    playError();
+    hideHintNow();
     const rect = hole.getBoundingClientRect();
-    sticker.style.transition = 'transform 200ms ease, opacity 200ms ease';
-    sticker.style.transform = `translate(${rect.left + rect.width / 2}px, ${rect.top + rect.height / 2}px) translate(-50%, -50%) scale(0.85)`;
+    const restoreScale = Math.max(0.2, Math.min(1, naturalW / sticker.offsetWidth));
+    sticker.style.transition = 'transform 220ms ease, opacity 220ms ease';
+    sticker.style.transform = `translate(${rect.left + rect.width / 2}px, ${rect.top + rect.height / 2}px) translate(-50%, -50%) scale(${restoreScale})`;
     sticker.style.opacity = '0';
     setTimeout(() => {
       sticker.remove();
       hole.remove();
+      hole.restore?.();
     }, 220);
     hotspot.classList.remove('picked');
     if (slot) {
@@ -107,8 +191,10 @@ export function attachDrag({ ui, onCollect, onWrong }) {
     drag = null;
     release(event.pointerId);
     setNear(null);
+    hideHintNow();
     sticker.remove();
     hole.remove();
+    hole.restore?.();
     hotspot.classList.remove('picked');
   }
 }

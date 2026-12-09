@@ -17,7 +17,8 @@ await withApp(async page => {
     if ((peeled += 1) > 40) throw new Error('实例未收敛，剥离循环失控');
     const word = await page.locator('.hotspot:not(:disabled)').first().evaluate(el => el.dataset.word);
     await drag(page, word, word);
-    await page.waitForTimeout(80);
+    // 词卡在落槽后 160ms 才弹，等它出来再判断，否则下一轮拖动会被遮罩挡住
+    await page.waitForTimeout(240);
     if (await page.locator('.review').count()) continue;
     const done = page.locator('.word-card .done');
     if (await done.count()) {
@@ -40,4 +41,4 @@ await withApp(async page => {
     `考察读音应等前一个词读完（实测只隔 ${Math.round(last.at - prev.at)}ms，会叠音）`,
   );
   console.log('audio-smoke OK');
-}, { init: FAKE_AUDIO });
+}, { init: FAKE_AUDIO, scene: 'scene-airport' });

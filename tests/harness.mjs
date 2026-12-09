@@ -34,7 +34,9 @@ export async function withApp(fn, options = {}) {
   const page = await browser.newPage({ viewport: { width: 900, height: 1200 } });
   try {
     if (options.init) await page.addInitScript(options.init);
-    await page.goto(`${url}/?debug=1`);
+    const query = new URLSearchParams({ debug: '1' });
+    if (options.scene) query.set('scene', options.scene);
+    await page.goto(`${url}/?${query}`);
     await page.waitForSelector('.stage');
     await fn(page, url);
   } finally {
