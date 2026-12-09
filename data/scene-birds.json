@@ -1,0 +1,216 @@
+{
+  "id": "birds",
+  "title": "飞鸟",
+  "image": "./assets/scenes/birds.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "eagle",
+      "zh": "老鹰",
+      "id": "eagle",
+      "sticker": "assets/stickers-l1/eagle.svg",
+      "audio": "assets/audio-l1/eagle.mp3",
+      "audioZh": "assets/audio-l1/eagle-zh.mp3",
+      "instances": [
+        {
+          "x": 0.04103,
+          "y": 0.30113,
+          "w": 0.10127,
+          "h": 0.10884,
+          "selector": "#w-eagle > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "swan",
+      "zh": "天鹅",
+      "id": "swan",
+      "sticker": "assets/stickers-l1/swan.svg",
+      "audio": "assets/audio-l1/swan.mp3",
+      "audioZh": "assets/audio-l1/swan-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2077,
+          "y": 0.30182,
+          "w": 0.10127,
+          "h": 0.10747,
+          "selector": "#w-swan > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "peacock",
+      "zh": "孔雀",
+      "id": "peacock",
+      "sticker": "assets/stickers-l1/peacock.svg",
+      "audio": "assets/audio-l1/peacock.mp3",
+      "audioZh": "assets/audio-l1/peacock-zh.mp3",
+      "instances": [
+        {
+          "x": 0.37282,
+          "y": 0.29149,
+          "w": 0.10437,
+          "h": 0.12813,
+          "selector": "#w-peacock > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "flamingo",
+      "zh": "火烈鸟",
+      "id": "flamingo",
+      "sticker": "assets/stickers-l1/flamingo.svg",
+      "audio": "assets/audio-l1/flamingo.mp3",
+      "audioZh": "assets/audio-l1/flamingo-zh.mp3",
+      "instances": [
+        {
+          "x": 0.5493,
+          "y": 0.2908,
+          "w": 0.08473,
+          "h": 0.12951,
+          "selector": "#w-flamingo > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "owl",
+      "zh": "猫头鹰",
+      "id": "owl",
+      "sticker": "assets/stickers-l1/owl.svg",
+      "audio": "assets/audio-l1/owl.mp3",
+      "audioZh": "assets/audio-l1/owl-zh.mp3",
+      "instances": [
+        {
+          "x": 0.71803,
+          "y": 0.30113,
+          "w": 0.0806,
+          "h": 0.10884,
+          "selector": "#w-owl > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "parrot",
+      "zh": "鹦鹉",
+      "id": "parrot",
+      "sticker": "assets/stickers-l1/parrot.svg",
+      "audio": "assets/audio-l1/parrot.mp3",
+      "audioZh": "assets/audio-l1/parrot-zh.mp3",
+      "instances": [
+        {
+          "x": 0.88315,
+          "y": 0.29424,
+          "w": 0.0837,
+          "h": 0.12262,
+          "selector": "#w-parrot > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "seagull",
+      "zh": "海鸥",
+      "id": "seagull",
+      "sticker": "assets/stickers-l1/seagull.svg",
+      "audio": "assets/audio-l1/seagull.mp3",
+      "audioZh": "assets/audio-l1/seagull-zh.mp3",
+      "instances": [
+        {
+          "x": 0.0442,
+          "y": 0.71387,
+          "w": 0.1116,
+          "h": 0.1056,
+          "selector": "#w-seagull > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "pigeon",
+      "zh": "鸽子",
+      "id": "pigeon",
+      "sticker": "assets/stickers-l1/pigeon.svg",
+      "audio": "assets/audio-l1/pigeon.mp3",
+      "audioZh": "assets/audio-l1/pigeon-zh.mp3",
+      "instances": [
+        {
+          "x": 0.21627,
+          "y": 0.71147,
+          "w": 0.1008,
+          "h": 0.1104,
+          "selector": "#w-pigeon > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "crow",
+      "zh": "乌鸦",
+      "id": "crow",
+      "sticker": "assets/stickers-l1/crow.svg",
+      "audio": "assets/audio-l1/crow.mp3",
+      "audioZh": "assets/audio-l1/crow-zh.mp3",
+      "instances": [
+        {
+          "x": 0.37993,
+          "y": 0.71147,
+          "w": 0.1068,
+          "h": 0.1104,
+          "selector": "#w-crow > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "sparrow",
+      "zh": "麻雀",
+      "id": "sparrow",
+      "sticker": "assets/stickers-l1/sparrow.svg",
+      "audio": "assets/audio-l1/sparrow.mp3",
+      "audioZh": "assets/audio-l1/sparrow-zh.mp3",
+      "instances": [
+        {
+          "x": 0.5574,
+          "y": 0.71947,
+          "w": 0.0852,
+          "h": 0.0944,
+          "selector": "#w-sparrow > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "woodpecker",
+      "zh": "啄木鸟",
+      "id": "woodpecker",
+      "sticker": "assets/stickers-l1/woodpecker.svg",
+      "audio": "assets/audio-l1/woodpecker.mp3",
+      "audioZh": "assets/audio-l1/woodpecker-zh.mp3",
+      "instances": [
+        {
+          "x": 0.72707,
+          "y": 0.69547,
+          "w": 0.0792,
+          "h": 0.1424,
+          "selector": "#w-woodpecker > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "penguin",
+      "zh": "企鹅",
+      "id": "penguin",
+      "sticker": "assets/stickers-l1/penguin.svg",
+      "audio": "assets/audio-l1/penguin.mp3",
+      "audioZh": "assets/audio-l1/penguin-zh.mp3",
+      "instances": [
+        {
+          "x": 0.88893,
+          "y": 0.69547,
+          "w": 0.0888,
+          "h": 0.1424,
+          "selector": "#w-penguin > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

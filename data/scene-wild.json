@@ -1,0 +1,216 @@
+{
+  "id": "wild",
+  "title": "森林",
+  "image": "./assets/scenes/wild.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "bear",
+      "zh": "熊",
+      "id": "bear",
+      "sticker": "assets/stickers-l1/bear.svg",
+      "audio": "assets/audio-l1/bear.mp3",
+      "audioZh": "assets/audio-l1/bear-zh.mp3",
+      "instances": [
+        {
+          "x": 0.078,
+          "y": 0.59056,
+          "w": 0.07733,
+          "h": 0.09667,
+          "selector": "#w-bear > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "deer",
+      "zh": "鹿",
+      "id": "deer",
+      "sticker": "assets/stickers-l1/deer.svg",
+      "audio": "assets/audio-l1/deer.mp3",
+      "audioZh": "assets/audio-l1/deer-zh.mp3",
+      "instances": [
+        {
+          "x": 0.23983,
+          "y": 0.58476,
+          "w": 0.087,
+          "h": 0.10827,
+          "selector": "#w-deer > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "zebra",
+      "zh": "斑马",
+      "id": "zebra",
+      "sticker": "assets/stickers-l1/zebra.svg",
+      "audio": "assets/audio-l1/zebra.mp3",
+      "audioZh": "assets/audio-l1/zebra-zh.mp3",
+      "instances": [
+        {
+          "x": 0.40263,
+          "y": 0.58798,
+          "w": 0.09473,
+          "h": 0.10182,
+          "selector": "#w-zebra > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "camel",
+      "zh": "骆驼",
+      "id": "camel",
+      "sticker": "assets/stickers-l1/camel.svg",
+      "audio": "assets/audio-l1/camel.mp3",
+      "audioZh": "assets/audio-l1/camel-zh.mp3",
+      "instances": [
+        {
+          "x": 0.56882,
+          "y": 0.58476,
+          "w": 0.0957,
+          "h": 0.10827,
+          "selector": "#w-camel > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "wolf",
+      "zh": "狼",
+      "id": "wolf",
+      "sticker": "assets/stickers-l1/wolf.svg",
+      "audio": "assets/audio-l1/wolf.mp3",
+      "audioZh": "assets/audio-l1/wolf-zh.mp3",
+      "instances": [
+        {
+          "x": 0.73935,
+          "y": 0.59507,
+          "w": 0.08797,
+          "h": 0.08764,
+          "selector": "#w-wolf > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "fox",
+      "zh": "狐狸",
+      "id": "fox",
+      "sticker": "assets/stickers-l1/fox.svg",
+      "audio": "assets/audio-l1/fox.mp3",
+      "audioZh": "assets/audio-l1/fox-zh.mp3",
+      "instances": [
+        {
+          "x": 0.90529,
+          "y": 0.59636,
+          "w": 0.08942,
+          "h": 0.08507,
+          "selector": "#w-fox > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "panda",
+      "zh": "熊猫",
+      "id": "panda",
+      "sticker": "assets/stickers-l1/panda.svg",
+      "audio": "assets/audio-l1/panda.mp3",
+      "audioZh": "assets/audio-l1/panda-zh.mp3",
+      "instances": [
+        {
+          "x": 0.05005,
+          "y": 0.8264,
+          "w": 0.0999,
+          "h": 0.12498,
+          "selector": "#w-panda > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "koala",
+      "zh": "考拉",
+      "id": "koala",
+      "sticker": "assets/stickers-l1/koala.svg",
+      "audio": "assets/audio-l1/koala.mp3",
+      "audioZh": "assets/audio-l1/koala-zh.mp3",
+      "instances": [
+        {
+          "x": 0.21363,
+          "y": 0.82393,
+          "w": 0.10607,
+          "h": 0.12991,
+          "selector": "#w-koala > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "squirrel",
+      "zh": "松鼠",
+      "id": "squirrel",
+      "sticker": "assets/stickers-l1/squirrel.svg",
+      "audio": "assets/audio-l1/squirrel.mp3",
+      "audioZh": "assets/audio-l1/squirrel-zh.mp3",
+      "instances": [
+        {
+          "x": 0.37907,
+          "y": 0.81982,
+          "w": 0.10853,
+          "h": 0.13813,
+          "selector": "#w-squirrel > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "tortoise",
+      "zh": "乌龟",
+      "id": "tortoise",
+      "sticker": "assets/stickers-l1/tortoise.svg",
+      "audio": "assets/audio-l1/tortoise.mp3",
+      "audioZh": "assets/audio-l1/tortoise-zh.mp3",
+      "instances": [
+        {
+          "x": 0.53957,
+          "y": 0.83216,
+          "w": 0.12087,
+          "h": 0.11347,
+          "selector": "#w-tortoise > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "lizard",
+      "zh": "蜥蜴",
+      "id": "lizard",
+      "sticker": "assets/stickers-l1/lizard.svg",
+      "audio": "assets/audio-l1/lizard.mp3",
+      "audioZh": "assets/audio-l1/lizard-zh.mp3",
+      "instances": [
+        {
+          "x": 0.7087,
+          "y": 0.84038,
+          "w": 0.11593,
+          "h": 0.09702,
+          "selector": "#w-lizard > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "snake",
+      "zh": "蛇",
+      "id": "snake",
+      "sticker": "assets/stickers-l1/snake.svg",
+      "audio": "assets/audio-l1/snake.mp3",
+      "audioZh": "assets/audio-l1/snake-zh.mp3",
+      "instances": [
+        {
+          "x": 0.87938,
+          "y": 0.82928,
+          "w": 0.10792,
+          "h": 0.11922,
+          "selector": "#w-snake > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}
