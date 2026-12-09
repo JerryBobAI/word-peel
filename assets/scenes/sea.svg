@@ -122,17 +122,23 @@
     <linearGradient id="seaGrad" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0" stop-color="#e2f5fb"/><stop offset="0.55" stop-color="#a6dcec"/><stop offset="1" stop-color="#74bcd8"/>
       </linearGradient>
-    <g id="w-whale"><use href="#sym-whale" transform="translate(110 330) rotate(0) scale(0.62) translate(-109 -67)"/></g>
-    <g id="w-shark"><use href="#sym-shark" transform="translate(310 330) rotate(0) scale(0.62) translate(-103 -59)"/></g>
-    <g id="w-dolphin"><use href="#sym-dolphin" transform="translate(510 330) rotate(0) scale(0.62) translate(-103 -63)"/></g>
-    <g id="w-jellyfish"><use href="#sym-jellyfish" transform="translate(710 330) rotate(0) scale(0.62) translate(-76 -84)"/></g>
-    <g id="w-seahorse"><use href="#sym-seahorse" transform="translate(910 330) rotate(0) scale(0.62) translate(-66 -94)"/></g>
-    <g id="w-octopus"><use href="#sym-octopus" transform="translate(1110 330) rotate(0) scale(0.62) translate(-86 -79)"/></g>
-    <g id="w-fish"><use href="#sym-fish" transform="translate(120 650) rotate(0) scale(0.74) translate(-88 -59)"/></g>
-    <g id="w-crab"><use href="#sym-crab" transform="translate(320 650) rotate(0) scale(0.74) translate(-91 -66)"/></g>
-    <g id="w-starfish"><use href="#sym-starfish" transform="translate(520 650) rotate(0) scale(0.74) translate(-81 -79)"/></g>
-    <g id="w-shell"><use href="#sym-shell" transform="translate(720 650) rotate(0) scale(0.74) translate(-81 -64)"/></g>
-    <g id="w-coral"><use href="#sym-coral" transform="translate(920 650) rotate(0) scale(0.74) translate(-81 -79)"/></g>
-    <g id="w-wave"><use href="#sym-wave" transform="translate(1120 650) rotate(0) scale(0.74) translate(-94 -54)"/></g>
+    <g id="w-whale"><use href="#sym-whale" transform="translate(130 300) rotate(0) scale(0.62) translate(-109 -67)"/></g>
+    <g id="w-shark"><use href="#sym-shark" transform="translate(350 420) rotate(0) scale(0.55) translate(-103 -59)"/></g>
+    <g id="w-dolphin"><use href="#sym-dolphin" transform="translate(560 290) rotate(0) scale(0.6) translate(-103 -63)"/></g>
+    <g id="w-jellyfish"><use href="#sym-jellyfish" transform="translate(760 400) rotate(0) scale(0.6) translate(-76 -84)"/></g>
+    <g id="w-seahorse"><use href="#sym-seahorse" transform="translate(930 300) rotate(0) scale(0.6) translate(-66 -94)"/></g>
+    <g id="w-octopus"><use href="#sym-octopus" transform="translate(1120 420) rotate(0) scale(0.55) translate(-86 -79)"/></g>
+    <g id="w-fish"><use href="#sym-fish" transform="translate(350 550) rotate(0) scale(0.5) translate(-88 -59)"/>
+      <use href="#sym-fish" transform="translate(430 610) rotate(0) scale(0.4) translate(-88 -59)"/>
+      <use href="#sym-fish" transform="translate(250 640) rotate(0) scale(0.45) translate(-88 -59)"/></g>
+    <g id="w-crab"><use href="#sym-crab" transform="translate(200 810) rotate(0) scale(0.55) translate(-91 -66)"/>
+      <use href="#sym-crab" transform="translate(1080 830) rotate(0) scale(0.4) translate(-91 -66)"/></g>
+    <g id="w-starfish"><use href="#sym-starfish" transform="translate(400 800) rotate(0) scale(0.55) translate(-81 -79)"/></g>
+    <g id="w-shell"><use href="#sym-shell" transform="translate(560 820) rotate(0) scale(0.5) translate(-81 -64)"/>
+      <use href="#sym-shell" transform="translate(650 862) rotate(0) scale(0.4) translate(-81 -64)"/></g>
+    <g id="w-coral"><use href="#sym-coral" transform="translate(800 790) rotate(0) scale(0.5) translate(-81 -79)"/>
+      <use href="#sym-coral" transform="translate(900 845) rotate(0) scale(0.4) translate(-81 -79)"/></g>
+    <g id="w-wave"><use href="#sym-wave" transform="translate(150 150) rotate(0) scale(0.7) translate(-94 -54)"/>
+      <use href="#sym-wave" transform="translate(900 180) rotate(0) scale(0.5) translate(-94 -54)"/></g>
   </g>
 </svg>
