@@ -43,7 +43,7 @@ export async function withApp(fn) {
 }
 
 export async function drag(page, wordId, slotWordId) {
-  const hotspot = page.locator(`.hotspot[data-word="${wordId}"]`).first();
+  const hotspot = page.locator(`.hotspot[data-word="${wordId}"]:not(:disabled)`).first();
   const slot = page.locator(`.slot[data-word="${slotWordId}"]`).first();
   const from = await hotspot.boundingBox();
   const to = await slot.boundingBox();

@@ -65,10 +65,6 @@ export function createUI(root, data, game, handlers) {
 
   function markCollected(wordId) {
     slots.find(slot => slot.dataset.word === wordId)?.classList.add('filled');
-    for (const hotspot of hotspots.filter(item => item.dataset.word === wordId)) {
-      hotspot.disabled = true;
-      if (!hotspot.classList.contains('picked')) hotspot.classList.add('spent');
-    }
   }
 
   function showWordCard(wordId) {
@@ -150,7 +146,7 @@ export function createUI(root, data, game, handlers) {
     for (const slot of slots) slot.classList.remove('filled');
     for (const hotspot of hotspots) {
       hotspot.disabled = false;
-      hotspot.classList.remove('spent', 'picked');
+      hotspot.classList.remove('picked');
     }
     holeLayer.innerHTML = '';
     stickerLayer.innerHTML = '';
