@@ -12,7 +12,9 @@ import { preload, playWord } from './audio.js';
 const KEY = 'scene_words_v1';
 const debug = new URLSearchParams(location.search).has('debug');
 const data = await fetch('./data/scene-airport.json').then(response => response.json());
-const game = createGame(data.words, loadSaved());
+const saved = loadSaved();
+const game = createGame(data.words, saved);
+const peels = new Map();
 let reviewLock = false;
 
 preload(data.words);
@@ -49,6 +51,7 @@ const ui = createUI(document.querySelector('#app'), data, game, {
   },
   onReset: () => {
     resetGame(game);
+    peels.clear();
     localStorage.removeItem(KEY);
     ui.renderAll();
     save();
@@ -57,20 +60,41 @@ const ui = createUI(document.querySelector('#app'), data, game, {
 
 attachDrag({
   ui,
-  onCollect: wordId => {
+  onCollect: (wordId, hotspot) => {
+    const index = Number(hotspot.dataset.index);
+    const list = peels.get(wordId) ?? [];
+    list.push(index);
+    peels.set(wordId, list);
+    ui.addPeel(wordId, index);
     if (game.collected.has(wordId)) {
       playWord(wordId);
+      save();
       return;
     }
     const result = collectWord(game, wordId);
     if (!result.ok) return;
-    ui.markCollected(wordId);
     ui.showWordCard(wordId);
   },
   onWrong: () => {},
 });
 
-for (const wordId of game.collected) ui.markCollected(wordId);
+for (const [wordId, indices] of Object.entries(saved?.peels ?? {})) {
+  for (const index of indices) {
+    const hotspot = ui.hotspots.find(
+      node => node.dataset.word === wordId && Number(node.dataset.index) === index,
+    );
+    if (!hotspot) continue;
+    hotspot.disabled = true;
+    ui.addPeel(wordId, index);
+    ui.createHole(wordId, index);
+    const list = peels.get(wordId) ?? [];
+    list.push(index);
+    peels.set(wordId, list);
+  }
+}
+for (const wordId of game.collected) {
+  if (!peels.has(wordId)) ui.markCollected(wordId);
+}
 ui.updateHud();
 if (game.phase === 'review') ui.showReview(game);
 
@@ -89,6 +113,7 @@ function save() {
   localStorage.setItem(KEY, JSON.stringify({
     sceneId: data.id,
     collected: [...game.collected],
+    peels: Object.fromEntries(peels),
     misses: game.misses,
     attempts: game.attempts,
     completedAt: game.phase === 'album' ? Date.now() : null,
