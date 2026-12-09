@@ -17,11 +17,18 @@
       "audioZh": "assets/audio-l1/menu-zh.mp3",
       "instances": [
         {
-          "x": 0.05398,
-          "y": 0.30053,
-          "w": 0.0837,
-          "h": 0.13227,
+          "x": 0.32796,
+          "y": 0.49311,
+          "w": 0.06075,
+          "h": 0.096,
           "selector": "#w-menu > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.36129,
+          "y": 0.22089,
+          "w": 0.06075,
+          "h": 0.096,
+          "selector": "#w-menu > use:nth-of-type(2)"
         }
       ]
     },
@@ -34,10 +41,10 @@
       "audioZh": "assets/audio-l1/waiter-zh.mp3",
       "instances": [
         {
-          "x": 0.2191,
-          "y": 0.30053,
-          "w": 0.0868,
-          "h": 0.13227,
+          "x": 0.92333,
+          "y": 0.55222,
+          "w": 0.07,
+          "h": 0.10667,
           "selector": "#w-waiter > use:nth-of-type(1)"
         }
       ]
@@ -51,10 +58,10 @@
       "audioZh": "assets/audio-l1/napkin-zh.mp3",
       "instances": [
         {
-          "x": 0.38577,
-          "y": 0.31362,
-          "w": 0.0868,
-          "h": 0.10609,
+          "x": 0.24833,
+          "y": 0.50389,
+          "w": 0.07,
+          "h": 0.08556,
           "selector": "#w-napkin > use:nth-of-type(1)"
         }
       ]
@@ -68,10 +75,10 @@
       "audioZh": "assets/audio-l1/tray-zh.mp3",
       "instances": [
         {
-          "x": 0.54623,
-          "y": 0.32671,
-          "w": 0.0992,
-          "h": 0.07991,
+          "x": 0.02057,
+          "y": 0.46738,
+          "w": 0.0672,
+          "h": 0.05413,
           "selector": "#w-tray > use:nth-of-type(1)"
         }
       ]
@@ -85,10 +92,10 @@
       "audioZh": "assets/audio-l1/bill-zh.mp3",
       "instances": [
         {
-          "x": 0.72323,
-          "y": 0.31224,
-          "w": 0.07853,
-          "h": 0.10884,
+          "x": 0.85483,
+          "y": 0.5105,
+          "w": 0.057,
+          "h": 0.079,
           "selector": "#w-bill > use:nth-of-type(1)"
         }
       ]
@@ -102,10 +109,10 @@
       "audioZh": "assets/audio-l1/chef-zh.mp3",
       "instances": [
         {
-          "x": 0.88473,
-          "y": 0.29916,
-          "w": 0.08887,
-          "h": 0.13502,
+          "x": 0.107,
+          "y": 0.20689,
+          "w": 0.086,
+          "h": 0.13067,
           "selector": "#w-chef > use:nth-of-type(1)"
         }
       ]
@@ -119,11 +126,18 @@
       "audioZh": "assets/audio-l1/pepper-zh.mp3",
       "instances": [
         {
-          "x": 0.05083,
-          "y": 0.74231,
-          "w": 0.09,
-          "h": 0.1376,
+          "x": 0.48542,
+          "y": 0.49333,
+          "w": 0.0625,
+          "h": 0.09556,
           "selector": "#w-pepper > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.09583,
+          "y": 0.44511,
+          "w": 0.05,
+          "h": 0.07644,
+          "selector": "#w-pepper > use:nth-of-type(2)"
         }
       ]
     },
@@ -136,10 +150,10 @@
       "audioZh": "assets/audio-l1/sauce-zh.mp3",
       "instances": [
         {
-          "x": 0.2175,
-          "y": 0.74471,
-          "w": 0.09,
-          "h": 0.1328,
+          "x": 0.55208,
+          "y": 0.49722,
+          "w": 0.0625,
+          "h": 0.09222,
           "selector": "#w-sauce > use:nth-of-type(1)"
         }
       ]
@@ -153,10 +167,10 @@
       "audioZh": "assets/audio-l1/ketchup-zh.mp3",
       "instances": [
         {
-          "x": 0.38597,
-          "y": 0.74231,
-          "w": 0.0864,
-          "h": 0.1376,
+          "x": 0.61583,
+          "y": 0.49333,
+          "w": 0.06,
+          "h": 0.09556,
           "selector": "#w-ketchup > use:nth-of-type(1)"
         }
       ]
@@ -170,10 +184,10 @@
       "audioZh": "assets/audio-l1/mustard-zh.mp3",
       "instances": [
         {
-          "x": 0.55263,
-          "y": 0.74231,
-          "w": 0.0864,
-          "h": 0.1376,
+          "x": 0.67833,
+          "y": 0.49333,
+          "w": 0.06,
+          "h": 0.09556,
           "selector": "#w-mustard > use:nth-of-type(1)"
         }
       ]
@@ -187,11 +201,18 @@
       "audioZh": "assets/audio-l1/tablecloth-zh.mp3",
       "instances": [
         {
-          "x": 0.7001,
-          "y": 0.75271,
-          "w": 0.1248,
-          "h": 0.1168,
+          "x": 0.73983,
+          "y": 0.58317,
+          "w": 0.09533,
+          "h": 0.08922,
           "selector": "#w-tablecloth > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.07333,
+          "y": 0.59278,
+          "w": 0.08667,
+          "h": 0.08111,
+          "selector": "#w-tablecloth > use:nth-of-type(2)"
         }
       ]
     },
@@ -204,11 +225,18 @@
       "audioZh": "assets/audio-l1/dessert-zh.mp3",
       "instances": [
         {
-          "x": 0.87697,
-          "y": 0.75031,
-          "w": 0.1044,
-          "h": 0.1216,
+          "x": 0.40542,
+          "y": 0.50444,
+          "w": 0.0725,
+          "h": 0.08444,
           "selector": "#w-dessert > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.15017,
+          "y": 0.454,
+          "w": 0.058,
+          "h": 0.06756,
+          "selector": "#w-dessert > use:nth-of-type(2)"
         }
       ]
     }

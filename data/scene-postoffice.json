@@ -17,11 +17,25 @@
       "audioZh": "assets/audio-l1/envelope-zh.mp3",
       "instances": [
         {
-          "x": 0.04623,
-          "y": 0.3212,
-          "w": 0.0992,
-          "h": 0.09093,
+          "x": 0.07667,
+          "y": 0.50444,
+          "w": 0.08,
+          "h": 0.07333,
           "selector": "#w-envelope > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.1171,
+          "y": 0.10547,
+          "w": 0.0608,
+          "h": 0.05573,
+          "selector": "#w-envelope > use:nth-of-type(2)"
+        },
+        {
+          "x": 0.17233,
+          "y": 0.74478,
+          "w": 0.072,
+          "h": 0.066,
+          "selector": "#w-envelope > use:nth-of-type(3)"
         }
       ]
     },
@@ -34,11 +48,18 @@
       "audioZh": "assets/audio-l1/stamp-zh.mp3",
       "instances": [
         {
-          "x": 0.22323,
-          "y": 0.31431,
-          "w": 0.07853,
-          "h": 0.10471,
+          "x": 0.26,
+          "y": 0.50222,
+          "w": 0.06333,
+          "h": 0.08444,
           "selector": "#w-stamp > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.27217,
+          "y": 0.09956,
+          "w": 0.05067,
+          "h": 0.06756,
+          "selector": "#w-stamp > use:nth-of-type(2)"
         }
       ]
     },
@@ -51,11 +72,18 @@
       "audioZh": "assets/audio-l1/package-zh.mp3",
       "instances": [
         {
-          "x": 0.38163,
-          "y": 0.31431,
-          "w": 0.09507,
-          "h": 0.10471,
+          "x": 0.4245,
+          "y": 0.48911,
+          "w": 0.08433,
+          "h": 0.09289,
           "selector": "#w-package > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.36167,
+          "y": 0.72444,
+          "w": 0.07667,
+          "h": 0.08444,
+          "selector": "#w-package > use:nth-of-type(2)"
         }
       ]
     },
@@ -68,11 +96,18 @@
       "audioZh": "assets/audio-l1/postcard-zh.mp3",
       "instances": [
         {
-          "x": 0.54365,
-          "y": 0.3212,
-          "w": 0.10437,
-          "h": 0.09093,
+          "x": 0.17042,
+          "y": 0.51222,
+          "w": 0.08417,
+          "h": 0.07333,
           "selector": "#w-postcard > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.3422,
+          "y": 0.19582,
+          "w": 0.0606,
+          "h": 0.0528,
+          "selector": "#w-postcard > use:nth-of-type(2)"
         }
       ]
     },
@@ -85,10 +120,10 @@
       "audioZh": "assets/audio-l1/mailbox-zh.mp3",
       "instances": [
         {
-          "x": 0.72323,
-          "y": 0.30742,
-          "w": 0.07853,
-          "h": 0.11849,
+          "x": 0.05683,
+          "y": 0.69189,
+          "w": 0.06967,
+          "h": 0.10511,
           "selector": "#w-mailbox > use:nth-of-type(1)"
         }
       ]
@@ -102,10 +137,10 @@
       "audioZh": "assets/audio-l1/postmark-zh.mp3",
       "instances": [
         {
-          "x": 0.88112,
-          "y": 0.31982,
-          "w": 0.0961,
-          "h": 0.09369,
+          "x": 0.71125,
+          "y": 0.51222,
+          "w": 0.0775,
+          "h": 0.07556,
           "selector": "#w-postmark > use:nth-of-type(1)"
         }
       ]
@@ -119,11 +154,18 @@
       "audioZh": "assets/audio-l1/letter-zh.mp3",
       "instances": [
         {
-          "x": 0.04423,
-          "y": 0.75431,
-          "w": 0.1032,
-          "h": 0.1136,
+          "x": 0.33917,
+          "y": 0.50611,
+          "w": 0.07167,
+          "h": 0.07889,
           "selector": "#w-letter > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.11883,
+          "y": 0.19067,
+          "w": 0.05733,
+          "h": 0.06311,
+          "selector": "#w-letter > use:nth-of-type(2)"
         }
       ]
     },
@@ -136,10 +178,10 @@
       "audioZh": "assets/audio-l1/postman-zh.mp3",
       "instances": [
         {
-          "x": 0.2139,
-          "y": 0.73751,
-          "w": 0.0972,
-          "h": 0.1472,
+          "x": 0.80454,
+          "y": 0.59933,
+          "w": 0.07425,
+          "h": 0.11244,
           "selector": "#w-postman > use:nth-of-type(1)"
         }
       ]
@@ -153,10 +195,10 @@
       "audioZh": "assets/audio-l1/address-zh.mp3",
       "instances": [
         {
-          "x": 0.37577,
-          "y": 0.75911,
-          "w": 0.1068,
-          "h": 0.104,
+          "x": 0.37958,
+          "y": 0.61944,
+          "w": 0.07417,
+          "h": 0.07222,
           "selector": "#w-address > use:nth-of-type(1)"
         }
       ]
@@ -170,10 +212,10 @@
       "audioZh": "assets/audio-l1/scale-zh.mp3",
       "instances": [
         {
-          "x": 0.54063,
-          "y": 0.75271,
-          "w": 0.1104,
-          "h": 0.1168,
+          "x": 0.5245,
+          "y": 0.49317,
+          "w": 0.08433,
+          "h": 0.08922,
           "selector": "#w-scale > use:nth-of-type(1)"
         }
       ]
@@ -187,10 +229,10 @@
       "audioZh": "assets/audio-l1/tape-zh.mp3",
       "instances": [
         {
-          "x": 0.7109,
-          "y": 0.76231,
-          "w": 0.1032,
-          "h": 0.0976,
+          "x": 0.63083,
+          "y": 0.51611,
+          "w": 0.07167,
+          "h": 0.06778,
           "selector": "#w-tape > use:nth-of-type(1)"
         }
       ]
@@ -204,10 +246,10 @@
       "audioZh": "assets/audio-l1/postoffice-zh.mp3",
       "instances": [
         {
-          "x": 0.86537,
-          "y": 0.75098,
-          "w": 0.1276,
-          "h": 0.12027,
+          "x": 0.58173,
+          "y": 0.19351,
+          "w": 0.11987,
+          "h": 0.11298,
           "selector": "#w-postoffice > use:nth-of-type(1)"
         }
       ]

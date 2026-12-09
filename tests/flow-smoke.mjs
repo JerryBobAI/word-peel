@@ -28,9 +28,10 @@ await withApp(async page => {
   }
 
   await page.locator('.album').waitFor();
-  assert.equal(await page.locator('.album-card').count(), 6);
+  const wordCount = await page.evaluate(() => window.__sceneWords.data.words.length);
+  assert.equal(await page.locator('.album-card').count(), wordCount);
   const saved = await page.evaluate(() => JSON.parse(localStorage.getItem(`word_peel_v1:${window.__sceneWords.data.id}`)));
-  assert.equal(saved.collected.length, 6);
+  assert.equal(saved.collected.length, wordCount);
   assert.equal(saved.sceneId, 'classroom');
   assert.ok(saved.completedAt);
   await page.screenshot({ path: 'artifacts/album.png', fullPage: true });
