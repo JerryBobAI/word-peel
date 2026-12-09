@@ -1,0 +1,216 @@
+{
+  "id": "bathroom",
+  "title": "浴室",
+  "image": "./assets/scenes/bathroom.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "shower",
+      "zh": "淋浴",
+      "id": "shower",
+      "sticker": "assets/stickers-l1/shower.svg",
+      "audio": "assets/audio-l1/shower.mp3",
+      "audioZh": "assets/audio-l1/shower-zh.mp3",
+      "instances": [
+        {
+          "x": 0.0514,
+          "y": 0.2908,
+          "w": 0.08887,
+          "h": 0.12951,
+          "selector": "#w-shower > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "towel",
+      "zh": "毛巾",
+      "id": "towel",
+      "sticker": "assets/stickers-l1/towel.svg",
+      "audio": "assets/audio-l1/towel.mp3",
+      "audioZh": "assets/audio-l1/towel-zh.mp3",
+      "instances": [
+        {
+          "x": 0.21652,
+          "y": 0.30113,
+          "w": 0.09197,
+          "h": 0.10884,
+          "selector": "#w-towel > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "shampoo",
+      "zh": "洗发水",
+      "id": "shampoo",
+      "sticker": "assets/stickers-l1/shampoo.svg",
+      "audio": "assets/audio-l1/shampoo.mp3",
+      "audioZh": "assets/audio-l1/shampoo-zh.mp3",
+      "instances": [
+        {
+          "x": 0.39765,
+          "y": 0.29769,
+          "w": 0.06303,
+          "h": 0.11573,
+          "selector": "#w-shampoo > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "toothpaste",
+      "zh": "牙膏",
+      "id": "toothpaste",
+      "sticker": "assets/stickers-l1/toothpaste.svg",
+      "audio": "assets/audio-l1/toothpaste.mp3",
+      "audioZh": "assets/audio-l1/toothpaste-zh.mp3",
+      "instances": [
+        {
+          "x": 0.5638,
+          "y": 0.29769,
+          "w": 0.06407,
+          "h": 0.11573,
+          "selector": "#w-toothpaste > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "toothbrush",
+      "zh": "牙刷",
+      "id": "toothbrush",
+      "sticker": "assets/stickers-l1/toothbrush.svg",
+      "audio": "assets/audio-l1/toothbrush.mp3",
+      "audioZh": "assets/audio-l1/toothbrush-zh.mp3",
+      "instances": [
+        {
+          "x": 0.72065,
+          "y": 0.31216,
+          "w": 0.0837,
+          "h": 0.0868,
+          "selector": "#w-toothbrush > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "soap",
+      "zh": "肥皂",
+      "id": "soap",
+      "sticker": "assets/stickers-l1/soap.svg",
+      "audio": "assets/audio-l1/soap.mp3",
+      "audioZh": "assets/audio-l1/soap-zh.mp3",
+      "instances": [
+        {
+          "x": 0.88628,
+          "y": 0.31836,
+          "w": 0.08577,
+          "h": 0.0744,
+          "selector": "#w-soap > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "bathtub",
+      "zh": "浴缸",
+      "id": "bathtub",
+      "sticker": "assets/stickers-l1/bathtub.svg",
+      "audio": "assets/audio-l1/bathtub.mp3",
+      "audioZh": "assets/audio-l1/bathtub-zh.mp3",
+      "instances": [
+        {
+          "x": 0.03103,
+          "y": 0.75591,
+          "w": 0.1296,
+          "h": 0.1104,
+          "selector": "#w-bathtub > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "sink",
+      "zh": "水槽",
+      "id": "sink",
+      "sticker": "assets/stickers-l1/sink.svg",
+      "audio": "assets/audio-l1/sink.mp3",
+      "audioZh": "assets/audio-l1/sink-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2067,
+          "y": 0.75191,
+          "w": 0.1116,
+          "h": 0.1184,
+          "selector": "#w-sink > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "toilet",
+      "zh": "马桶",
+      "id": "toilet",
+      "sticker": "assets/stickers-l1/toilet.svg",
+      "audio": "assets/audio-l1/toilet.mp3",
+      "audioZh": "assets/audio-l1/toilet-zh.mp3",
+      "instances": [
+        {
+          "x": 0.37757,
+          "y": 0.74391,
+          "w": 0.1032,
+          "h": 0.1344,
+          "selector": "#w-toilet > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "sponge",
+      "zh": "海绵",
+      "id": "sponge",
+      "sticker": "assets/stickers-l1/sponge.svg",
+      "audio": "assets/audio-l1/sponge.mp3",
+      "audioZh": "assets/audio-l1/sponge-zh.mp3",
+      "instances": [
+        {
+          "x": 0.54603,
+          "y": 0.76631,
+          "w": 0.0996,
+          "h": 0.0896,
+          "selector": "#w-sponge > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "faucet",
+      "zh": "水龙头",
+      "id": "faucet",
+      "sticker": "assets/stickers-l1/faucet.svg",
+      "audio": "assets/audio-l1/faucet.mp3",
+      "audioZh": "assets/audio-l1/faucet-zh.mp3",
+      "instances": [
+        {
+          "x": 0.7097,
+          "y": 0.75991,
+          "w": 0.1056,
+          "h": 0.1024,
+          "selector": "#w-faucet > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "tissue",
+      "zh": "纸巾",
+      "id": "tissue",
+      "sticker": "assets/stickers-l1/tissue.svg",
+      "audio": "assets/audio-l1/tissue.mp3",
+      "audioZh": "assets/audio-l1/tissue-zh.mp3",
+      "instances": [
+        {
+          "x": 0.88537,
+          "y": 0.75271,
+          "w": 0.0876,
+          "h": 0.1168,
+          "selector": "#w-tissue > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

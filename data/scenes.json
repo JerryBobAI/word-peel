@@ -140,6 +140,31 @@
       "id": "farmmore",
       "title": "农庄",
       "emoji": "🚜"
+    },
+    {
+      "id": "transport",
+      "title": "马路",
+      "emoji": "🚌"
+    },
+    {
+      "id": "bedroom",
+      "title": "卧室",
+      "emoji": "🛏️"
+    },
+    {
+      "id": "bathroom",
+      "title": "浴室",
+      "emoji": "🛁"
+    },
+    {
+      "id": "breakfast",
+      "title": "早餐",
+      "emoji": "🥞"
+    },
+    {
+      "id": "drinks",
+      "title": "饮料",
+      "emoji": "🥤"
     }
   ]
 }

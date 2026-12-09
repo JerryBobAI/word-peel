@@ -1,0 +1,216 @@
+{
+  "id": "drinks",
+  "title": "饮料",
+  "image": "./assets/scenes/drinks.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "water",
+      "zh": "水",
+      "id": "water",
+      "sticker": "assets/stickers-l1/water.svg",
+      "audio": "assets/audio-l1/water.mp3",
+      "audioZh": "assets/audio-l1/water-zh.mp3",
+      "instances": [
+        {
+          "x": 0.0607,
+          "y": 0.4206,
+          "w": 0.07027,
+          "h": 0.11436,
+          "selector": "#w-water > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "lemonade",
+      "zh": "柠檬水",
+      "id": "lemonade",
+      "sticker": "assets/stickers-l1/lemonade.svg",
+      "audio": "assets/audio-l1/lemonade.mp3",
+      "audioZh": "assets/audio-l1/lemonade-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2253,
+          "y": 0.41853,
+          "w": 0.0744,
+          "h": 0.11849,
+          "selector": "#w-lemonade > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "soda",
+      "zh": "汽水",
+      "id": "soda",
+      "sticker": "assets/stickers-l1/soda.svg",
+      "audio": "assets/audio-l1/soda.mp3",
+      "audioZh": "assets/audio-l1/soda-zh.mp3",
+      "instances": [
+        {
+          "x": 0.39403,
+          "y": 0.41991,
+          "w": 0.07027,
+          "h": 0.11573,
+          "selector": "#w-soda > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "milkshake",
+      "zh": "奶昔",
+      "id": "milkshake",
+      "sticker": "assets/stickers-l1/milkshake.svg",
+      "audio": "assets/audio-l1/milkshake.mp3",
+      "audioZh": "assets/audio-l1/milkshake-zh.mp3",
+      "instances": [
+        {
+          "x": 0.5576,
+          "y": 0.4144,
+          "w": 0.07647,
+          "h": 0.12676,
+          "selector": "#w-milkshake > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "hotchocolate",
+      "zh": "热可可",
+      "id": "hotchocolate",
+      "sticker": "assets/stickers-l1/hotchocolate.svg",
+      "audio": "assets/audio-l1/hotchocolate.mp3",
+      "audioZh": "assets/audio-l1/hotchocolate-zh.mp3",
+      "instances": [
+        {
+          "x": 0.72323,
+          "y": 0.42198,
+          "w": 0.07853,
+          "h": 0.1116,
+          "selector": "#w-hotchocolate > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "coconut",
+      "zh": "椰子",
+      "id": "coconut",
+      "sticker": "assets/stickers-l1/coconut.svg",
+      "audio": "assets/audio-l1/coconut.mp3",
+      "audioZh": "assets/audio-l1/coconut-zh.mp3",
+      "instances": [
+        {
+          "x": 0.8899,
+          "y": 0.42542,
+          "w": 0.07853,
+          "h": 0.10471,
+          "selector": "#w-coconut > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "bubbletea",
+      "zh": "奶茶",
+      "id": "bubbletea",
+      "sticker": "assets/stickers-l1/bubbletea.svg",
+      "audio": "assets/audio-l1/bubbletea.mp3",
+      "audioZh": "assets/audio-l1/bubbletea-zh.mp3",
+      "instances": [
+        {
+          "x": 0.05143,
+          "y": 0.69147,
+          "w": 0.0888,
+          "h": 0.1504,
+          "selector": "#w-bubbletea > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "cola",
+      "zh": "可乐",
+      "id": "cola",
+      "sticker": "assets/stickers-l1/cola.svg",
+      "audio": "assets/audio-l1/cola.mp3",
+      "audioZh": "assets/audio-l1/cola-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2217,
+          "y": 0.69947,
+          "w": 0.0816,
+          "h": 0.1344,
+          "selector": "#w-cola > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "soymilk",
+      "zh": "豆浆",
+      "id": "soymilk",
+      "sticker": "assets/stickers-l1/soymilk.svg",
+      "audio": "assets/audio-l1/soymilk.mp3",
+      "audioZh": "assets/audio-l1/soymilk-zh.mp3",
+      "instances": [
+        {
+          "x": 0.38657,
+          "y": 0.69547,
+          "w": 0.0852,
+          "h": 0.1424,
+          "selector": "#w-soymilk > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "cider",
+      "zh": "苹果汁",
+      "id": "cider",
+      "sticker": "assets/stickers-l1/cider.svg",
+      "audio": "assets/audio-l1/cider.mp3",
+      "audioZh": "assets/audio-l1/cider-zh.mp3",
+      "instances": [
+        {
+          "x": 0.55263,
+          "y": 0.69787,
+          "w": 0.0864,
+          "h": 0.1376,
+          "selector": "#w-cider > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "smoothie",
+      "zh": "果昔",
+      "id": "smoothie",
+      "sticker": "assets/stickers-l1/smoothie.svg",
+      "audio": "assets/audio-l1/smoothie.mp3",
+      "audioZh": "assets/audio-l1/smoothie-zh.mp3",
+      "instances": [
+        {
+          "x": 0.7187,
+          "y": 0.69387,
+          "w": 0.0876,
+          "h": 0.1456,
+          "selector": "#w-smoothie > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "straw",
+      "zh": "吸管",
+      "id": "straw",
+      "sticker": "assets/stickers-l1/straw.svg",
+      "audio": "assets/audio-l1/straw.mp3",
+      "audioZh": "assets/audio-l1/straw-zh.mp3",
+      "instances": [
+        {
+          "x": 0.89137,
+          "y": 0.70827,
+          "w": 0.0756,
+          "h": 0.1168,
+          "selector": "#w-straw > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

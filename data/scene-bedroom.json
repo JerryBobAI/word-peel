@@ -1,0 +1,216 @@
+{
+  "id": "bedroom",
+  "title": "卧室",
+  "image": "./assets/scenes/bedroom.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "curtain",
+      "zh": "窗帘",
+      "id": "curtain",
+      "sticker": "assets/stickers-l1/curtain.svg",
+      "audio": "assets/audio-l1/curtain.mp3",
+      "audioZh": "assets/audio-l1/curtain-zh.mp3",
+      "instances": [
+        {
+          "x": 0.04778,
+          "y": 0.33938,
+          "w": 0.0961,
+          "h": 0.12124,
+          "selector": "#w-curtain > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "calendar",
+      "zh": "日历",
+      "id": "calendar",
+      "sticker": "assets/stickers-l1/calendar.svg",
+      "audio": "assets/audio-l1/calendar.mp3",
+      "audioZh": "assets/audio-l1/calendar-zh.mp3",
+      "instances": [
+        {
+          "x": 0.22323,
+          "y": 0.29769,
+          "w": 0.07853,
+          "h": 0.11573,
+          "selector": "#w-calendar > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "hanger",
+      "zh": "衣架",
+      "id": "hanger",
+      "sticker": "assets/stickers-l1/hanger.svg",
+      "audio": "assets/audio-l1/hanger.mp3",
+      "audioZh": "assets/audio-l1/hanger-zh.mp3",
+      "instances": [
+        {
+          "x": 0.38628,
+          "y": 0.31836,
+          "w": 0.08577,
+          "h": 0.0744,
+          "selector": "#w-hanger > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "pajamas",
+      "zh": "睡衣",
+      "id": "pajamas",
+      "sticker": "assets/stickers-l1/pajamas.svg",
+      "audio": "assets/audio-l1/pajamas.mp3",
+      "audioZh": "assets/audio-l1/pajamas-zh.mp3",
+      "instances": [
+        {
+          "x": 0.5483,
+          "y": 0.29769,
+          "w": 0.09507,
+          "h": 0.11573,
+          "selector": "#w-pajamas > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "shelf",
+      "zh": "架子",
+      "id": "shelf",
+      "sticker": "assets/stickers-l1/shelf.svg",
+      "audio": "assets/audio-l1/shelf.mp3",
+      "audioZh": "assets/audio-l1/shelf-zh.mp3",
+      "instances": [
+        {
+          "x": 0.70928,
+          "y": 0.30527,
+          "w": 0.10643,
+          "h": 0.10058,
+          "selector": "#w-shelf > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "alarm",
+      "zh": "闹钟",
+      "id": "alarm",
+      "sticker": "assets/stickers-l1/alarm.svg",
+      "audio": "assets/audio-l1/alarm.mp3",
+      "audioZh": "assets/audio-l1/alarm-zh.mp3",
+      "instances": [
+        {
+          "x": 0.88887,
+          "y": 0.30802,
+          "w": 0.0806,
+          "h": 0.09507,
+          "selector": "#w-alarm > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "rug",
+      "zh": "地毯",
+      "id": "rug",
+      "sticker": "assets/stickers-l1/rug.svg",
+      "audio": "assets/audio-l1/rug.mp3",
+      "audioZh": "assets/audio-l1/rug-zh.mp3",
+      "instances": [
+        {
+          "x": 0.03403,
+          "y": 0.77182,
+          "w": 0.1236,
+          "h": 0.1008,
+          "selector": "#w-rug > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "slippers",
+      "zh": "拖鞋",
+      "id": "slippers",
+      "sticker": "assets/stickers-l1/slippers.svg",
+      "audio": "assets/audio-l1/slippers.mp3",
+      "audioZh": "assets/audio-l1/slippers-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2067,
+          "y": 0.77902,
+          "w": 0.1116,
+          "h": 0.0864,
+          "selector": "#w-slippers > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "stool",
+      "zh": "凳子",
+      "id": "stool",
+      "sticker": "assets/stickers-l1/stool.svg",
+      "audio": "assets/audio-l1/stool.mp3",
+      "audioZh": "assets/audio-l1/stool-zh.mp3",
+      "instances": [
+        {
+          "x": 0.38237,
+          "y": 0.76382,
+          "w": 0.0936,
+          "h": 0.1168,
+          "selector": "#w-stool > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "drawer",
+      "zh": "抽屉",
+      "id": "drawer",
+      "sticker": "assets/stickers-l1/drawer.svg",
+      "audio": "assets/audio-l1/drawer.mp3",
+      "audioZh": "assets/audio-l1/drawer-zh.mp3",
+      "instances": [
+        {
+          "x": 0.53703,
+          "y": 0.76382,
+          "w": 0.1176,
+          "h": 0.1168,
+          "selector": "#w-drawer > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "blanket",
+      "zh": "毯子",
+      "id": "blanket",
+      "sticker": "assets/stickers-l1/blanket.svg",
+      "audio": "assets/audio-l1/blanket.mp3",
+      "audioZh": "assets/audio-l1/blanket-zh.mp3",
+      "instances": [
+        {
+          "x": 0.7049,
+          "y": 0.76782,
+          "w": 0.1152,
+          "h": 0.1088,
+          "selector": "#w-blanket > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "comb",
+      "zh": "梳子",
+      "id": "comb",
+      "sticker": "assets/stickers-l1/comb.svg",
+      "audio": "assets/audio-l1/comb.mp3",
+      "audioZh": "assets/audio-l1/comb-zh.mp3",
+      "instances": [
+        {
+          "x": 0.88237,
+          "y": 0.77662,
+          "w": 0.0936,
+          "h": 0.0912,
+          "selector": "#w-comb > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}
