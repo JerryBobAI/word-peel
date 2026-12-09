@@ -683,33 +683,42 @@ export const BACKGROUNDS = {
     return {
       defs: base.defs,
       body: base.body + `
-        <g stroke="${C.greenDark}" stroke-width="5" stroke-linecap="round" opacity="0.55">
-          ${Array.from({ length: 14 }, (_, i) => {
-            const x = i * 88 + 30;
-            return `<path d="M${x} 900 Q${x + 6} 848 ${x + 2} 796 M${x + 14} 900 Q${x + 22} 836 ${x + 26} 786 M${x - 8} 900 Q${x - 4} 858 ${x - 10} 816"/>`;
-          }).join('')}
+        <g>${cloudArt(300, 130, 0.8)}${cloudArt(760, 180, 0.6)}</g>
+        ${fenceArt(656)}
+        <!-- 菜畦 -->
+        <g stroke="${C.brownDark}" stroke-width="3">
+          <rect x="552" y="788" width="292" height="112" rx="12" fill="#b78a5c"/>
+          <rect x="848" y="840" width="320" height="60" rx="12" fill="#b78a5c"/>
         </g>
-        <path d="M0 600 L1200 600" stroke="${C.brownDark}" stroke-width="4" opacity="0.3" stroke-dasharray="16 20"/>`,
+        <g stroke="#9c7146" stroke-width="3" opacity="0.7">
+          <path d="M568 812 L828 812 M568 842 L828 842 M568 872 L828 872"/>
+          <path d="M864 858 L1154 858 M864 882 L1154 882"/>
+        </g>
+        ${grassTufts([[120, 720], [400, 700], [540, 760], [1050, 720], [1130, 760], [700, 760]])}`,
     };
   },
 
-  weather: () => ({
-    defs: `<defs><linearGradient id="wxSky" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="${C.blueSoft}"/><stop offset="1" stop-color="#eaf6fb"/>
-      </linearGradient></defs>`,
-    body: `<rect width="1200" height="900" fill="url(#wxSky)"/>
-      <path d="M0 700 Q300 620 600 690 Q900 760 1200 680 L1200 900 L0 900 Z" fill="#b9dfae"/>
-      <circle cx="600" cy="380" r="240" fill="${C.white}" opacity="0.25"/>
-      <circle cx="600" cy="380" r="160" fill="${C.white}" opacity="0.25"/>`,
-  }),
+  weather: () => {
+    const base = outdoorBase({ horizon: 620, ground: '#b9dfae', sun: false });
+    return {
+      defs: base.defs,
+      body: base.body + `
+        <ellipse cx="940" cy="782" rx="126" ry="24" fill="#9fd3ea" opacity="0.85"/>
+        <ellipse cx="1080" cy="848" rx="86" ry="22" fill="#ffffff" opacity="0.9"/>
+        ${grassTufts([[90, 700], [330, 760], [520, 780], [760, 700], [1000, 640], [620, 860]])}`,
+    };
+  },
 
   seasons: () => ({
     defs: '',
     body: `
       <rect width="600" height="450" fill="#d7efc9"/>
       <rect x="600" width="600" height="450" fill="#cde9f6"/>
+      <rect x="600" y="330" width="600" height="120" fill="#f6e3b8"/>
+      <path d="M600 332 Q750 318 900 334 T1200 326" fill="none" stroke="#bfe0ef" stroke-width="5"/>
       <rect y="450" width="600" height="450" fill="#fbe3c4"/>
       <rect x="600" y="450" width="600" height="450" fill="#eef6fa"/>
+      <ellipse cx="920" cy="882" rx="270" ry="42" fill="#ffffff" opacity="0.9"/>
       <g fill="${C.green}" opacity="0.5"><circle cx="90" cy="90" r="46"/><circle cx="500" cy="380" r="30"/></g>
       <circle cx="1080" cy="100" r="44" fill="${C.yellow}" opacity="0.8"/>
       <g fill="${C.orange}" opacity="0.5"><ellipse cx="120" cy="610" rx="34" ry="22" transform="rotate(-20 120 610)"/><ellipse cx="420" cy="800" rx="26" ry="16" transform="rotate(30 420 800)"/></g>
