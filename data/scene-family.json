@@ -143,6 +143,74 @@
           "selector": "#w-aunt > use:nth-of-type(1)"
         }
       ]
+    },
+    {
+      "en": "sofa",
+      "zh": "沙发",
+      "id": "sofa",
+      "sticker": "assets/stickers-l1/sofa.svg",
+      "audio": "assets/audio-l1/sofa.mp3",
+      "audioZh": "assets/audio-l1/sofa-zh.mp3",
+      "instances": [
+        {
+          "x": 0.6675,
+          "y": 0.53111,
+          "w": 0.165,
+          "h": 0.14667,
+          "selector": "#w-sofa > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "tv",
+      "zh": "电视",
+      "id": "tv",
+      "sticker": "assets/stickers-l1/tv.svg",
+      "audio": "assets/audio-l1/tv.mp3",
+      "audioZh": "assets/audio-l1/tv-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45667,
+          "y": 0.25922,
+          "w": 0.15333,
+          "h": 0.14822,
+          "selector": "#w-tv > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "lamp",
+      "zh": "灯",
+      "id": "lamp",
+      "sticker": "assets/stickers-l1/lamp.svg",
+      "audio": "assets/audio-l1/lamp.mp3",
+      "audioZh": "assets/audio-l1/lamp-zh.mp3",
+      "instances": [
+        {
+          "x": 0.86667,
+          "y": 0.5,
+          "w": 0.08333,
+          "h": 0.17778,
+          "selector": "#w-lamp > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "picture",
+      "zh": "画",
+      "id": "picture",
+      "sticker": "assets/stickers-l1/picture.svg",
+      "audio": "assets/audio-l1/picture.mp3",
+      "audioZh": "assets/audio-l1/picture-zh.mp3",
+      "instances": [
+        {
+          "x": 0.29683,
+          "y": 0.23022,
+          "w": 0.10633,
+          "h": 0.11733,
+          "selector": "#w-picture > use:nth-of-type(1)"
+        }
+      ]
     }
   ]
 }

@@ -137,6 +137,74 @@
           "selector": "#w-kid > use:nth-of-type(2)"
         }
       ]
+    },
+    {
+      "en": "tree",
+      "zh": "树",
+      "id": "tree",
+      "sticker": "assets/stickers-l1/tree.svg",
+      "audio": "assets/audio-l1/tree.mp3",
+      "audioZh": "assets/audio-l1/tree-zh.mp3",
+      "instances": [
+        {
+          "x": 0.44167,
+          "y": 0.47889,
+          "w": 0.15,
+          "h": 0.25333,
+          "selector": "#w-tree > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "flower",
+      "zh": "花",
+      "id": "flower",
+      "sticker": "assets/stickers-l1/flower.svg",
+      "audio": "assets/audio-l1/flower.mp3",
+      "audioZh": "assets/audio-l1/flower-zh.mp3",
+      "instances": [
+        {
+          "x": 0.67917,
+          "y": 0.59167,
+          "w": 0.075,
+          "h": 0.15,
+          "selector": "#w-flower > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "bench",
+      "zh": "长椅",
+      "id": "bench",
+      "sticker": "assets/stickers-l1/bench.svg",
+      "audio": "assets/audio-l1/bench.mp3",
+      "audioZh": "assets/audio-l1/bench-zh.mp3",
+      "instances": [
+        {
+          "x": 0.29542,
+          "y": 0.62278,
+          "w": 0.1425,
+          "h": 0.11,
+          "selector": "#w-bench > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "flag",
+      "zh": "旗子",
+      "id": "flag",
+      "sticker": "assets/stickers-l1/flag.svg",
+      "audio": "assets/audio-l1/flag.mp3",
+      "audioZh": "assets/audio-l1/flag-zh.mp3",
+      "instances": [
+        {
+          "x": 0.57083,
+          "y": 0.12778,
+          "w": 0.09167,
+          "h": 0.21111,
+          "selector": "#w-flag > use:nth-of-type(1)"
+        }
+      ]
     }
   ]
 }

@@ -91,7 +91,14 @@ export const PEOPLE = {
     extra: `<rect x="52" y="86" width="24" height="16" rx="2.5" fill="${C.bluePale}" stroke="${ink}" stroke-width="2.4" transform="rotate(-8 64 94)"/>`,
   }),
   pupil: man({ shirt: C.yellow, pants: C.teal, style: 'bob' }),
-  kid: man({ shirt: C.lilac, pants: C.blue, style: 'pony' }),
+  kid: man({
+    shirt: C.orange,
+    pants: C.greenDark,
+    style: 'short',
+    extra: `<path d="M26 18 Q45 4 64 18 L66 23 L24 23 Z" fill="${C.red}" stroke="${ink}" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M24 22 Q12 23 9 29 Q17 33 26 28 Z" fill="${C.red}" stroke="${ink}" stroke-width="2.4" stroke-linejoin="round"/>
+      <circle cx="45" cy="10" r="3.4" fill="${C.yellow}" stroke="${ink}" stroke-width="1.8"/>`,
+  }),
   cousin: man({ shirt: C.orange, pants: C.greenDark, style: 'short', dress: true }),
   children: {
     w: 250,
@@ -157,6 +164,32 @@ export const PEOPLE = {
       <path d="M28 16 Q32 2 45 2 Q58 2 62 16 Z" fill="${C.sand}" stroke="${ink}" stroke-width="2.6"/>
       <path d="M82 44 L82 160 M74 44 L90 44 M74 52 L90 52 M74 60 L90 60" stroke="${C.brownDark}" stroke-width="3" stroke-linecap="round"/>`,
   }),
+  teacher: man({
+    shirt: C.teal,
+    pants: '#56606a',
+    style: 'bun',
+    extra: `<rect x="52" y="84" width="26" height="20" rx="2.6" fill="${C.yellow}" stroke="${ink}" stroke-width="2.4" transform="rotate(-10 65 94)"/>
+      <path d="M58 88 L58 100 M64 88 L64 100 M70 88 L70 100" stroke="${C.brownDark}" stroke-width="1.6"/>`,
+  }),
+  police: man({
+    shirt: '#44536b',
+    pants: '#3f4a55',
+    style: 'short',
+    extra: `<path d="M30 14 Q45 4 60 14 L60 20 Q45 14 30 20 Z" fill="#44536b" stroke="${ink}" stroke-width="2.4"/>
+      <rect x="36" y="8" width="18" height="8" rx="3" fill="#44536b" stroke="${ink}" stroke-width="2.2"/>
+      <circle cx="45" cy="12" r="3" fill="${C.yellow}" stroke="${ink}" stroke-width="1.6"/>
+      <rect x="36" y="72" width="18" height="12" rx="2" fill="${C.yellow}" stroke="${ink}" stroke-width="2"/>`,
+  }),
+  singer: man({
+    shirt: C.purple,
+    pants: '#3f4a55',
+    style: 'short',
+    extra: `<g transform="translate(70 112)">
+        <rect x="0" y="-2" width="10" height="22" rx="4" transform="rotate(-18 5 9)" fill="${C.greyDark}" stroke="${ink}" stroke-width="2.2"/>
+        <circle cx="3" cy="22" r="8" fill="${C.inkSoft}" stroke="${ink}" stroke-width="2.4"/>
+      </g>
+      <path d="M84 8 L84 32 M84 8 L94 4 L94 14 L84 18" fill="none" stroke="${C.greenDark}" stroke-width="3" stroke-linecap="round"/>`,
+  }),
 };
 
 // —— 身体部件 ——
@@ -204,5 +237,45 @@ export const BODY = {
     art: `<circle cx="30" cy="22" r="18" fill="#dff1fa" fill-opacity="0.7" stroke="${ink}" stroke-width="4"/>
       <circle cx="70" cy="22" r="18" fill="#dff1fa" fill-opacity="0.7" stroke="${ink}" stroke-width="4"/>
       <path d="M48 22 L52 22" stroke="${ink}" stroke-width="4"/>`,
+  },
+  eye: {
+    w: 120,
+    h: 80,
+    art: `
+      <path d="M8 40 Q60 2 112 40 Q60 78 8 40 Z" fill="${C.white}" stroke="${ink}" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="60" cy="40" r="20" fill="${C.blue}" stroke="${ink}" stroke-width="3"/>
+      <circle cx="60" cy="40" r="10" fill="${ink}"/>
+      <circle cx="54" cy="33" r="4" fill="${C.white}"/>
+      <path d="M22 24 Q38 12 56 10 M98 24 Q82 12 64 10" fill="none" stroke="${ink}" stroke-width="3" stroke-linecap="round"/>`,
+  },
+  ear: {
+    w: 90,
+    h: 120,
+    art: `
+      <path d="M34 114 Q20 98 20 64 Q20 12 52 12 Q82 12 82 50 Q82 76 64 86 Q52 92 50 104 Q48 116 38 116 Q32 116 34 106 Z" fill="${C.skin}" stroke="${ink}" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M50 26 Q34 30 34 52 Q34 70 48 76" fill="none" stroke="${C.skinDark}" stroke-width="4" stroke-linecap="round"/>
+      <path d="M58 40 Q52 46 52 56 Q52 64 60 66" fill="none" stroke="${C.skinDark}" stroke-width="3.4" stroke-linecap="round"/>`,
+  },
+  hand: {
+    w: 120,
+    h: 120,
+    art: `
+      <rect x="30" y="42" width="56" height="54" rx="14" fill="${C.skin}" stroke="${ink}" stroke-width="3.6"/>
+      <rect x="32" y="14" width="11" height="36" rx="5.5" fill="${C.skin}" stroke="${ink}" stroke-width="3"/>
+      <rect x="47" y="8" width="11" height="42" rx="5.5" fill="${C.skin}" stroke="${ink}" stroke-width="3"/>
+      <rect x="62" y="10" width="11" height="40" rx="5.5" fill="${C.skin}" stroke="${ink}" stroke-width="3"/>
+      <rect x="77" y="18" width="11" height="32" rx="5.5" fill="${C.skin}" stroke="${ink}" stroke-width="3"/>
+      <rect x="18" y="58" width="12" height="30" rx="6" fill="${C.skin}" stroke="${ink}" stroke-width="3" transform="rotate(-35 24 73)"/>
+      <rect x="42" y="96" width="34" height="18" rx="7" fill="${C.skin}" stroke="${ink}" stroke-width="3.4"/>
+      <path d="M44 84 Q58 90 72 84" fill="none" stroke="${C.skinDark}" stroke-width="2.8" stroke-linecap="round"/>`,
+  },
+  foot: {
+    w: 140,
+    h: 80,
+    art: `
+      <rect x="22" y="4" width="30" height="26" rx="9" fill="${C.skin}" stroke="${ink}" stroke-width="3.2"/>
+      <path d="M14 42 Q14 26 34 26 Q48 26 56 36 L116 36 Q134 36 134 46 Q134 56 118 56 L30 56 Q14 56 14 44 Z" fill="${C.skin}" stroke="${ink}" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M96 40 L96 54 M108 40 L108 54 M120 40 L120 54" stroke="${C.skinDark}" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M20 30 Q24 36 30 38" fill="none" stroke="${C.skinDark}" stroke-width="2.4" stroke-linecap="round"/>`,
   },
 };

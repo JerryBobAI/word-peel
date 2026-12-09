@@ -17,18 +17,11 @@
       "audioZh": "assets/audio-l1/doctor-zh.mp3",
       "instances": [
         {
-          "x": 0.09021,
-          "y": 0.73583,
-          "w": 0.08625,
-          "h": 0.21722,
+          "x": 0.04813,
+          "y": 0.75639,
+          "w": 0.07875,
+          "h": 0.19833,
           "selector": "#w-doctor > use:nth-of-type(1)"
-        },
-        {
-          "x": 0.75417,
-          "y": 0.77222,
-          "w": 0.075,
-          "h": 0.18889,
-          "selector": "#w-doctor > use:nth-of-type(2)"
         }
       ]
     },
@@ -41,11 +34,28 @@
       "audioZh": "assets/audio-l1/nurse-zh.mp3",
       "instances": [
         {
-          "x": 0.24133,
-          "y": 0.73867,
-          "w": 0.084,
-          "h": 0.21156,
+          "x": 0.1625,
+          "y": 0.76111,
+          "w": 0.075,
+          "h": 0.18889,
           "selector": "#w-nurse > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "teacher",
+      "zh": "老师",
+      "id": "teacher",
+      "sticker": "assets/stickers-l1/teacher.svg",
+      "audio": "assets/audio-l1/teacher.mp3",
+      "audioZh": "assets/audio-l1/teacher-zh.mp3",
+      "instances": [
+        {
+          "x": 0.275,
+          "y": 0.76111,
+          "w": 0.075,
+          "h": 0.18889,
+          "selector": "#w-teacher > use:nth-of-type(1)"
         }
       ]
     },
@@ -58,11 +68,28 @@
       "audioZh": "assets/audio-l1/cook-zh.mp3",
       "instances": [
         {
-          "x": 0.39021,
-          "y": 0.73583,
-          "w": 0.08625,
-          "h": 0.21722,
+          "x": 0.38562,
+          "y": 0.75639,
+          "w": 0.07875,
+          "h": 0.19833,
           "selector": "#w-cook > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "police",
+      "zh": "警察",
+      "id": "police",
+      "sticker": "assets/stickers-l1/police.svg",
+      "audio": "assets/audio-l1/police.mp3",
+      "audioZh": "assets/audio-l1/police-zh.mp3",
+      "instances": [
+        {
+          "x": 0.5,
+          "y": 0.76111,
+          "w": 0.075,
+          "h": 0.18889,
+          "selector": "#w-police > use:nth-of-type(1)"
         }
       ]
     },
@@ -75,11 +102,28 @@
       "audioZh": "assets/audio-l1/driver-zh.mp3",
       "instances": [
         {
-          "x": 0.533,
-          "y": 0.74978,
-          "w": 0.084,
-          "h": 0.21156,
+          "x": 0.6125,
+          "y": 0.77222,
+          "w": 0.075,
+          "h": 0.18889,
           "selector": "#w-driver > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "singer",
+      "zh": "歌手",
+      "id": "singer",
+      "sticker": "assets/stickers-l1/singer.svg",
+      "audio": "assets/audio-l1/singer.mp3",
+      "audioZh": "assets/audio-l1/singer-zh.mp3",
+      "instances": [
+        {
+          "x": 0.725,
+          "y": 0.76111,
+          "w": 0.075,
+          "h": 0.18889,
+          "selector": "#w-singer > use:nth-of-type(1)"
         }
       ]
     },
@@ -92,10 +136,10 @@
       "audioZh": "assets/audio-l1/farmer-zh.mp3",
       "instances": [
         {
-          "x": 0.65042,
-          "y": 0.76278,
-          "w": 0.0825,
-          "h": 0.20778,
+          "x": 0.83562,
+          "y": 0.7675,
+          "w": 0.07875,
+          "h": 0.19833,
           "selector": "#w-farmer > use:nth-of-type(1)"
         }
       ]
@@ -109,11 +153,28 @@
       "audioZh": "assets/audio-l1/aunt-zh.mp3",
       "instances": [
         {
-          "x": 0.87542,
-          "y": 0.76278,
-          "w": 0.0825,
-          "h": 0.20778,
+          "x": 0.92271,
+          "y": 0.76583,
+          "w": 0.07125,
+          "h": 0.17944,
           "selector": "#w-aunt > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "hospital",
+      "zh": "医院",
+      "id": "hospital",
+      "sticker": "assets/stickers-l1/hospital.svg",
+      "audio": "assets/audio-l1/hospital.mp3",
+      "audioZh": "assets/audio-l1/hospital-zh.mp3",
+      "instances": [
+        {
+          "x": 0.37958,
+          "y": 0.49111,
+          "w": 0.17417,
+          "h": 0.19556,
+          "selector": "#w-hospital > use:nth-of-type(1)"
         }
       ]
     }
