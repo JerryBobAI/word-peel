@@ -10,20 +10,27 @@ export async function createUI(root, data, game, handlers, registry) {
     <section class="game">
       <p class="brand"><b>Word Peel</b> 单词贴贴 <span class="tagline">撕下 · 贴上 · 记住</span></p>
       <nav class="scene-bar" aria-label="选择场景"></nav>
-      <header class="hud">
-        <div class="hud-meter">
-          <span class="counter"></span>
-          <span class="bar"><i></i></span>
-        </div>
-        <button class="reset album-open" type="button" hidden>单词册</button>
-        <button class="reset" type="button">重来</button>
-      </header>
       <div class="stage" style="--w:${data.imageSize[0]};--h:${data.imageSize[1]}">
         ${data.svgScene ? '' : `<img class="scene" src="${data.image}" alt="${data.title}" draggable="false">`}
         <div class="hotspots"></div>
         <div class="holes"></div>
         <div class="sticker-layer"></div>
+        <div class="stage-tools">
+          <button class="tool album-open" type="button" aria-label="单词册" title="单词册" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            </svg>
+          </button>
+          <button class="tool reset-tool" type="button" aria-label="重来" title="重来">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="1 4 1 10 7 10"/>
+              <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/>
+            </svg>
+          </button>
+        </div>
       </div>
+      <span class="counter sr-only" aria-live="polite"></span>
       <div class="slots"></div>
       <div class="drag-word" aria-live="polite">
         <img alt="" draggable="false">
@@ -41,7 +48,6 @@ export async function createUI(root, data, game, handlers, registry) {
   const dragWord = $('.drag-word', root);
   const overlay = $('.overlay', root);
   const counter = $('.counter', root);
-  const progressFill = $('.bar i', root);
   const albumOpen = $('.album-open', root);
   const sceneBar = $('.scene-bar', root);
 
@@ -257,9 +263,9 @@ export async function createUI(root, data, game, handlers, registry) {
     slotByWord.set(word.id, slot);
   }
 
+  // 进度条与计数行已去掉：只在隐形的 aria-live 里保留进度文本，供读屏与测试读取
   function updateHud() {
     counter.textContent = `已撕下 ${game.peeledCount} / ${game.totalInstances} 个单词`;
-    progressFill.style.width = `${(game.peeledCount / game.totalInstances) * 100}%`;
     albumOpen.hidden = game.phase !== 'album';
   }
 
@@ -275,6 +281,12 @@ export async function createUI(root, data, game, handlers, registry) {
     $('b', dragWord).textContent = word.en;
     $('small', dragWord).textContent = word.zh;
     dragWord.classList.add('show');
+    // 短视口下朗读行落在首屏之外：拎起贴纸时先把它滚进视野，
+    // 改成 fixed 会盖住底框，滚动后玩家仍按可见的槽位放手
+    const rect = dragWord.getBoundingClientRect();
+    if (rect.bottom > window.innerHeight) {
+      window.scrollBy({ top: rect.bottom - window.innerHeight + 12, behavior: 'auto' });
+    }
   }
 
   function hideDragWord() {
@@ -365,6 +377,7 @@ export async function createUI(root, data, game, handlers, registry) {
   }
 
   let wordCardKeys = null;
+  let confirmKeys = null;
 
   function clearOverlay() {
     overlay.hidden = true;
@@ -373,6 +386,39 @@ export async function createUI(root, data, game, handlers, registry) {
       window.removeEventListener('keydown', wordCardKeys);
       wordCardKeys = null;
     }
+    if (confirmKeys) {
+      window.removeEventListener('keydown', confirmKeys);
+      confirmKeys = null;
+    }
+  }
+
+  // 「重来」先弹确认框：误触不会清掉已贴好的进度
+  function showResetConfirm() {
+    overlay.hidden = false;
+    overlay.innerHTML = `
+      <div class="confirm" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+        <p class="confirm-title" id="confirm-title">重新开始？</p>
+        <p class="confirm-note">已经贴进框里的单词会清空</p>
+        <div class="confirm-actions">
+          <button class="cancel" type="button">再玩一会</button>
+          <button class="ok" type="button">重来</button>
+        </div>
+      </div>`;
+    $('.cancel', overlay).addEventListener('click', () => {
+      playTap();
+      clearOverlay();
+    });
+    $('.ok', overlay).addEventListener('click', () => {
+      playTap();
+      clearOverlay();
+      handlers.onReset();
+    });
+    confirmKeys = event => {
+      if (event.key !== 'Escape') return;
+      event.preventDefault();
+      clearOverlay();
+    };
+    window.addEventListener('keydown', confirmKeys);
   }
 
   function showWordCard(wordId) {
@@ -519,10 +565,9 @@ export async function createUI(root, data, game, handlers, registry) {
     showAlbum(game);
   });
 
-  // 「重来」要与「单词册」按钮区分开，避免 querySelector 选中第一个 .reset
-  $('.reset:not(.album-open)', root).addEventListener('click', () => {
+  $('.reset-tool', root).addEventListener('click', () => {
     playTap();
-    handlers.onReset();
+    showResetConfirm();
   });
   updateHud();
 
