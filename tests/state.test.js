@@ -4,6 +4,7 @@ import {
   createGame,
   collectWord,
   finishNaming,
+  registerPeel,
   answerReview,
   resetGame,
   buildReviewQueue,
@@ -15,6 +16,7 @@ const words = ['airplane', 'helicopter', 'suitcase', 'truck', 'bus', 'tower']
 function readyReview(rng = () => 0.5) {
   const state = createGame(words);
   for (const word of words) {
+    registerPeel(state);
     collectWord(state, word.id);
     finishNaming(state, rng);
   }
@@ -96,4 +98,44 @@ test('已收满的存档恢复后进入 review', () => {
   const state = createGame(words, { collected: words.map(w => w.id), misses: {} });
   assert.equal(state.phase, 'review');
   assert.ok(state.review.current.target);
+});
+
+test('每种实例没剥完不算收集完成', () => {
+  const scene = [
+    { id: 'a', instances: [{}, {}] },
+    { id: 'b', instances: [{}] },
+  ];
+  const state = createGame(scene);
+  registerPeel(state);
+  collectWord(state, 'a');
+  finishNaming(state);
+  assert.equal(state.phase, 'explore', 'a 只剥了一个实例不应完成');
+  assert.equal(state.peeledCount, 1);
+  assert.equal(state.totalInstances, 3);
+
+  registerPeel(state);
+  assert.equal(state.phase, 'explore', 'a 剥完但 b 还没剥，不应进入 review');
+
+  registerPeel(state);
+  collectWord(state, 'b');
+  finishNaming(state);
+  assert.equal(state.phase, 'review', '所有实例剥完才进入 review');
+});
+
+test('最后一处重复剥取也能触发 review', () => {
+  const scene = [
+    { id: 'a', instances: [{}, {}] },
+    { id: 'b', instances: [{}] },
+  ];
+  const state = createGame(scene);
+  registerPeel(state);
+  collectWord(state, 'a');
+  finishNaming(state);
+  registerPeel(state);
+  collectWord(state, 'b');
+  finishNaming(state);
+  assert.equal(state.phase, 'explore', 'a 的第二处还没剥');
+  const result = registerPeel(state);
+  assert.equal(result.reviewStarted, true);
+  assert.equal(state.phase, 'review');
 });

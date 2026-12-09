@@ -74,7 +74,8 @@ await withApp(async page => {
   assert.equal(await page.locator('.slot.filled').count(), 0, '放错不应填充');
 
   await drag(page, 'airplane', 'airplane');
-  assert.equal(await page.locator('.slot.filled[data-word="airplane"]').count(), 1, '放对应填充');
+  assert.equal(await page.locator('.slot.has-stack[data-word="airplane"]').count(), 1, '放对应出现贴纸层');
+  assert.equal(await page.locator('.slot.filled[data-word="airplane"]').count(), 0, '还有同词实例时底框不算收集完成');
   assert.equal(await page.locator('.slot-sticker').count(), 1, '放对后槽内应有一张贴纸');
   assert.equal(await page.locator('.slot-badge').first().textContent(), '1', '角标应显示已抠次数 1');
   assert.equal(await page.locator('.hole').count(), 1, '放对应保留空洞');
@@ -86,12 +87,12 @@ await withApp(async page => {
   // 重复抠：放对已收集的词只重播读音，不再弹词卡，计数不变
   await page.locator('.word-card .done').click();
   await page.locator('.word-card').waitFor({ state: 'detached' });
-  assert.match(await page.locator('.counter').textContent(), /1\s*\/\s*6/);
+  assert.match(await page.locator('.counter').textContent(), /1\s*\/\s*20/, '进度按实例计');
   await drag(page, 'airplane', 'airplane');
   await page.waitForTimeout(350);
   assert.equal(await page.locator('.word-card').count(), 0, '重复抠词不应再弹词卡');
   assert.equal(await page.locator('.hole').count(), 2, '每抠一处各留一个空洞');
-  assert.match(await page.locator('.counter').textContent(), /1\s*\/\s*6/, '同词重复抠不增加计数');
+  assert.match(await page.locator('.counter').textContent(), /2\s*\/\s*20/, '进度按实例累加');
   const remainingAfter = await page.locator('.hotspot[data-word="airplane"]:not(:disabled)').count();
   assert.equal(remainingAfter, airplaneTotal - 2, '每次只禁用被抠的那一处');
   assert.equal(await page.locator('.slot-sticker').count(), 2, '重复抠应再叠一张贴纸');
