@@ -83,43 +83,58 @@
   </defs>
   <g clip-path="url(#frame)">
     
-    <rect width="1200" height="380" fill="#e3f0e7"/>
-    <rect y="380" width="1200" height="520" fill="#d9c8a4"/>
-    <rect y="364" width="1200" height="16" fill="#c8b38a"/>
+    <rect width="1200" height="680" fill="#e3f0e7"/>
+    <rect y="680" width="1200" height="220" fill="#d9c8a4"/>
+    <rect y="664" width="1200" height="16" fill="#c8b38a"/>
     
-    <path d="M0 410 Q600 370 1200 410" fill="none" stroke="#c8b38a" stroke-width="4" opacity="0.5"/>
+    <path d="M0 710 Q600 670 1200 710" fill="none" stroke="#c8b38a" stroke-width="4" opacity="0.5"/>
     <defs>
       <linearGradient id="glass-drinks" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0" stop-color="#a9dcf2"/>
         <stop offset="1" stop-color="#d9f1fb"/>
       </linearGradient>
     </defs>
-    <rect x="56" y="64" width="210" height="166" rx="10" fill="#ffffff" stroke="#3f4a52" stroke-width="4"/>
-    <rect x="66" y="74" width="190" height="146" rx="4" fill="url(#glass-drinks)"/>
-    <circle cx="202.79999999999998" cy="114.88" r="17.52" fill="#f7c948"/>
-    <path d="M161 74 L161 220 M66 147 L256 147" stroke="#ffffff" stroke-width="6"/>
+    <rect x="50" y="54" width="240" height="180" rx="10" fill="#ffffff" stroke="#3f4a52" stroke-width="4"/>
+    <rect x="60" y="64" width="220" height="160" rx="4" fill="url(#glass-drinks)"/>
+    <circle cx="218.4" cy="108.80000000000001" r="19.2" fill="#f7c948"/>
+    <path d="M170 64 L170 224 M60 144 L280 144" stroke="#ffffff" stroke-width="6"/>
     <path d="M0 0" />
-      <rect x="860" y="70" width="250" height="170" rx="10" fill="#4b5d52" stroke="#3f4a52" stroke-width="4"/>
-      <g stroke="#fbf6ea" stroke-width="4" opacity="0.7">
-        <path d="M896 106 L1074 106 M896 132 L1050 132 M896 158 L1074 158 M896 184 L1000 184"/>
+      <!-- 吊灯 -->
+      <path d="M760 0 L760 70" stroke="#8a9aa0" stroke-width="4"/>
+      <path d="M722 70 Q760 108 798 70 Z" fill="#fbf6ea" stroke="#3f4a52" stroke-width="3.2"/>
+      <circle cx="760" cy="78" r="8" fill="#f7c948" opacity="0.8"/>
+
+      <!-- 后吧台置物架 -->
+      <rect x="40" y="368" width="1080" height="16" rx="6" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.2"/>
+      <path d="M70 384 L70 402 L94 384 M1050 384 L1050 402 L1026 384" fill="#8a6b4f" stroke="#3f4a52" stroke-width="2.6"/>
+      <path d="M40 350 L1120 350" stroke="#8a6b4f" stroke-width="3" opacity="0.25"/>
+
+      <!-- 前吧台 -->
+      <rect y="680" width="1200" height="220" fill="#d8b07c"/>
+      <rect y="680" width="1200" height="18" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.4"/>
+      <g stroke="#8a6b4f" stroke-width="2.6" opacity="0.26">
+        <path d="M170 710 L170 900"/><path d="M340 710 L340 900"/><path d="M510 710 L510 900"/><path d="M680 710 L680 900"/><path d="M850 710 L850 900"/><path d="M1020 710 L1020 900"/><path d="M1190 710 L1190 900"/>
       </g>
-      <rect y="380" width="1200" height="520" fill="#dcc39c"/>
-      <g stroke="#8a6b4f" stroke-width="3" opacity="0.22">
-        <path d="M0 436 L1200 436"/><path d="M0 498 L1200 498"/><path d="M0 560 L1200 560"/><path d="M0 622 L1200 622"/><path d="M0 684 L1200 684"/><path d="M0 746 L1200 746"/><path d="M0 808 L1200 808"/><path d="M0 870 L1200 870"/>
-      </g>
-      <rect y="368" width="1200" height="18" fill="#c47a4e" stroke="#3f4a52" stroke-width="3"/>
+
+      <!-- 吸管杯 -->
+      <path d="M1064 640 L1116 640 L1112 684 Q1110 692 1102 692 L1078 692 Q1070 692 1068 684 Z" fill="#ffffff" opacity="0.35" stroke="#8a9aa0" stroke-width="3"/>
     
-    <g id="w-water"><use href="#sym-water" transform="translate(115 430) rotate(0) scale(0.62) translate(-68 -83)"/></g>
-    <g id="w-lemonade"><use href="#sym-lemonade" transform="translate(315 430) rotate(0) scale(0.62) translate(-72 -86)"/></g>
-    <g id="w-soda"><use href="#sym-soda" transform="translate(515 430) rotate(0) scale(0.62) translate(-68 -84)"/></g>
-    <g id="w-milkshake"><use href="#sym-milkshake" transform="translate(715 430) rotate(0) scale(0.62) translate(-74 -92)"/></g>
-    <g id="w-hotchocolate"><use href="#sym-hotchocolate" transform="translate(915 430) rotate(0) scale(0.62) translate(-76 -81)"/></g>
-    <g id="w-coconut"><use href="#sym-coconut" transform="translate(1115 430) rotate(0) scale(0.62) translate(-76 -76)"/></g>
-    <g id="w-bubbletea"><use href="#sym-bubbletea" transform="translate(115 690) rotate(0) scale(0.72) translate(-74 -94)"/></g>
-    <g id="w-cola"><use href="#sym-cola" transform="translate(315 690) rotate(0) scale(0.72) translate(-68 -84)"/></g>
-    <g id="w-soymilk"><use href="#sym-soymilk" transform="translate(515 690) rotate(0) scale(0.72) translate(-71 -89)"/></g>
-    <g id="w-cider"><use href="#sym-cider" transform="translate(715 690) rotate(0) scale(0.72) translate(-72 -86)"/></g>
-    <g id="w-smoothie"><use href="#sym-smoothie" transform="translate(915 690) rotate(0) scale(0.72) translate(-73 -91)"/></g>
-    <g id="w-straw"><use href="#sym-straw" transform="translate(1115 690) rotate(0) scale(0.72) translate(-63 -73)"/></g>
+    <g id="w-water"><use href="#sym-water" transform="translate(120 638) rotate(0) scale(0.5) translate(-68 -83)"/>
+      <use href="#sym-water" transform="translate(740 328) rotate(0) scale(0.5) translate(-68 -83)"/></g>
+    <g id="w-lemonade"><use href="#sym-lemonade" transform="translate(270 632) rotate(0) scale(0.55) translate(-72 -86)"/>
+      <use href="#sym-lemonade" transform="translate(860 327) rotate(0) scale(0.5) translate(-72 -86)"/></g>
+    <g id="w-soda"><use href="#sym-soda" transform="translate(380 326) rotate(0) scale(0.5) translate(-68 -84)"/>
+      <use href="#sym-soda" transform="translate(500 326) rotate(0) scale(0.5) translate(-68 -84)"/></g>
+    <g id="w-milkshake"><use href="#sym-milkshake" transform="translate(420 629) rotate(0) scale(0.55) translate(-74 -92)"/></g>
+    <g id="w-hotchocolate"><use href="#sym-hotchocolate" transform="translate(560 635) rotate(0) scale(0.55) translate(-76 -81)"/></g>
+    <g id="w-coconut"><use href="#sym-coconut" transform="translate(980 638) rotate(0) scale(0.55) translate(-76 -76)"/></g>
+    <g id="w-bubbletea"><use href="#sym-bubbletea" transform="translate(700 629) rotate(0) scale(0.55) translate(-74 -94)"/></g>
+    <g id="w-cola"><use href="#sym-cola" transform="translate(250 326) rotate(0) scale(0.5) translate(-68 -84)"/>
+      <use href="#sym-cola" transform="translate(980 326) rotate(0) scale(0.5) translate(-68 -84)"/></g>
+    <g id="w-soymilk"><use href="#sym-soymilk" transform="translate(120 325) rotate(0) scale(0.5) translate(-71 -89)"/></g>
+    <g id="w-cider"><use href="#sym-cider" transform="translate(620 327) rotate(0) scale(0.5) translate(-72 -86)"/></g>
+    <g id="w-smoothie"><use href="#sym-smoothie" transform="translate(840 630) rotate(0) scale(0.55) translate(-73 -91)"/></g>
+    <g id="w-straw"><use href="#sym-straw" transform="translate(1090 651) rotate(0) scale(0.4) translate(-63 -73)"/>
+      <use href="#sym-straw" transform="translate(1040 344) rotate(0) scale(0.35) translate(-63 -73)"/></g>
   </g>
 </svg>

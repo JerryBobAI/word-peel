@@ -84,28 +84,56 @@
   </defs>
   <g clip-path="url(#frame)">
     
-    <rect width="1200" height="620" fill="#e8f4f3"/>
-    <rect y="620" width="1200" height="280" fill="#dbe7e6"/>
-    <rect y="604" width="1200" height="16" fill="#c4d5d4"/>
+    <rect width="1200" height="640" fill="#e8f4f3"/>
+    <rect y="640" width="1200" height="260" fill="#dbe7e6"/>
+    <rect y="624" width="1200" height="16" fill="#c4d5d4"/>
     
-    <path d="M0 650 Q600 610 1200 650" fill="none" stroke="#c4d5d4" stroke-width="4" opacity="0.5"/>
-      <g stroke="#3f4a52" stroke-width="2.2" opacity="0.14">
-        <path d="M0 0 L0 604"/><path d="M150 0 L150 604"/><path d="M300 0 L300 604"/><path d="M450 0 L450 604"/><path d="M600 0 L600 604"/><path d="M750 0 L750 604"/><path d="M900 0 L900 604"/><path d="M1050 0 L1050 604"/><path d="M1200 0 L1200 604"/>
+    <path d="M0 670 Q600 630 1200 670" fill="none" stroke="#c4d5d4" stroke-width="4" opacity="0.5"/>
+      <g stroke="#3f4a52" stroke-width="2.2" opacity="0.12">
+        <path d="M0 0 L0 632"/><path d="M150 0 L150 632"/><path d="M300 0 L300 632"/><path d="M450 0 L450 632"/><path d="M600 0 L600 632"/><path d="M750 0 L750 632"/><path d="M900 0 L900 632"/><path d="M1050 0 L1050 632"/><path d="M1200 0 L1200 632"/>
         <path d="M0 110 L1200 110"/><path d="M0 230 L1200 230"/><path d="M0 350 L1200 350"/><path d="M0 470 L1200 470"/><path d="M0 590 L1200 590"/>
       </g>
-      <ellipse cx="600" cy="816" rx="360" ry="58" fill="#cfe7dd" opacity="0.5"/>
+
+      <!-- 淋浴隔断 -->
+      <rect x="34" y="140" width="192" height="492" rx="8" fill="#d9f1fb" opacity="0.28" stroke="#3f4a52" stroke-width="3.4"/>
+      <path d="M226 140 L226 632" stroke="#8a9aa0" stroke-width="4" opacity="0.4"/>
+      <ellipse cx="130" cy="636" rx="86" ry="18" fill="#b9c4cc" opacity="0.28"/>
+      <path d="M60 610 L200 610" stroke="#8a9aa0" stroke-width="3" opacity="0.35"/>
+
+      <!-- 毛巾杆 -->
+      <path d="M466 252 L700 252" stroke="#8a9aa0" stroke-width="7" stroke-linecap="round"/>
+      <path d="M480 252 L480 236 M686 252 L686 236" stroke="#8a9aa0" stroke-width="5" stroke-linecap="round"/>
+
+      <!-- 浴品墙架 -->
+      <rect x="240" y="400" width="230" height="14" rx="6" fill="#c47a4e" stroke="#3f4a52" stroke-width="3"/>
+      <path d="M262 414 L262 432 L284 414 M446 414 L446 432 L424 414" fill="#8a6b4f" stroke="#3f4a52" stroke-width="2.6"/>
+
+      <!-- 洗手台 -->
+      <rect x="680" y="480" width="360" height="18" rx="4" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4"/>
+      <rect x="690" y="498" width="340" height="142" fill="#fbf6ea" stroke="#3f4a52" stroke-width="3.2"/>
+      <path d="M860 498 L860 640" stroke="#3f4a52" stroke-width="2.6" opacity="0.4"/>
+      <circle cx="770" cy="530" r="4" fill="#8a9aa0"/><circle cx="950" cy="530" r="4" fill="#8a9aa0"/>
+      <rect x="680" y="392" width="360" height="10" rx="3" fill="#d9f1fb" opacity="0.8"/>
+      <path d="M560 632 L560 680 M1100 632 L1100 680" stroke="#8a9aa0" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+
+      <!-- 浴凳 -->
+      <ellipse cx="470" cy="690" rx="48" ry="12" fill="#c47a4e" stroke="#3f4a52" stroke-width="3"/>
+      <path d="M438 698 L430 726 M502 698 L510 726" stroke="#8a6b4f" stroke-width="6" stroke-linecap="round"/>
     
-    <g id="w-shower"><use href="#sym-shower" transform="translate(115 320) rotate(0) scale(0.62) translate(-86 -94)"/></g>
-    <g id="w-towel"><use href="#sym-towel" transform="translate(315 320) rotate(0) scale(0.62) translate(-89 -79)"/></g>
-    <g id="w-shampoo"><use href="#sym-shampoo" transform="translate(515 320) rotate(0) scale(0.62) translate(-61 -84)"/></g>
-    <g id="w-toothpaste"><use href="#sym-toothpaste" transform="translate(715 320) rotate(0) scale(0.62) translate(-62 -84)"/></g>
-    <g id="w-toothbrush"><use href="#sym-toothbrush" transform="translate(915 320) rotate(0) scale(0.62) translate(-81 -63)"/></g>
-    <g id="w-soap"><use href="#sym-soap" transform="translate(1115 320) rotate(0) scale(0.62) translate(-83 -54)"/></g>
-    <g id="w-bathtub"><use href="#sym-bathtub" transform="translate(115 730) rotate(0) scale(0.72) translate(-108 -69)"/></g>
-    <g id="w-sink"><use href="#sym-sink" transform="translate(315 730) rotate(0) scale(0.72) translate(-93 -74)"/></g>
-    <g id="w-toilet"><use href="#sym-toilet" transform="translate(515 730) rotate(0) scale(0.72) translate(-86 -84)"/></g>
-    <g id="w-sponge"><use href="#sym-sponge" transform="translate(715 730) rotate(0) scale(0.72) translate(-83 -56)"/></g>
-    <g id="w-faucet"><use href="#sym-faucet" transform="translate(915 730) rotate(0) scale(0.72) translate(-88 -64)"/></g>
-    <g id="w-tissue"><use href="#sym-tissue" transform="translate(1115 730) rotate(0) scale(0.72) translate(-73 -73)"/></g>
+    <g id="w-shower"><use href="#sym-shower" transform="translate(120 250) rotate(0) scale(0.6) translate(-86 -94)"/></g>
+    <g id="w-towel"><use href="#sym-towel" transform="translate(500 310) rotate(0) scale(0.55) translate(-89 -79)"/>
+      <use href="#sym-towel" transform="translate(620 310) rotate(0) scale(0.55) translate(-89 -79)"/></g>
+    <g id="w-shampoo"><use href="#sym-shampoo" transform="translate(285 365) rotate(0) scale(0.42) translate(-61 -84)"/>
+      <use href="#sym-shampoo" transform="translate(355 365) rotate(0) scale(0.42) translate(-61 -84)"/></g>
+    <g id="w-toothpaste"><use href="#sym-toothpaste" transform="translate(730 445) rotate(0) scale(0.4) translate(-62 -84)"/></g>
+    <g id="w-toothbrush"><use href="#sym-toothbrush" transform="translate(960 450) rotate(0) scale(0.42) translate(-81 -63)"/></g>
+    <g id="w-soap"><use href="#sym-soap" transform="translate(420 375) rotate(0) scale(0.38) translate(-83 -54)"/>
+      <use href="#sym-soap" transform="translate(150 692) rotate(0) scale(0.3) translate(-83 -54)"/></g>
+    <g id="w-bathtub"><use href="#sym-bathtub" transform="translate(300 650) rotate(0) scale(0.65) translate(-108 -69)"/></g>
+    <g id="w-sink"><use href="#sym-sink" transform="translate(860 440) rotate(0) scale(0.55) translate(-93 -74)"/></g>
+    <g id="w-toilet"><use href="#sym-toilet" transform="translate(1100 650) rotate(0) scale(0.6) translate(-86 -84)"/></g>
+    <g id="w-sponge"><use href="#sym-sponge" transform="translate(470 665) rotate(0) scale(0.42) translate(-83 -56)"/></g>
+    <g id="w-faucet"><use href="#sym-faucet" transform="translate(860 360) rotate(0) scale(0.5) translate(-88 -64)"/></g>
+    <g id="w-tissue"><use href="#sym-tissue" transform="translate(1050 570) rotate(0) scale(0.4) translate(-73 -73)"/></g>
   </g>
 </svg>

@@ -584,48 +584,118 @@ export const BACKGROUNDS = {
 
   bedroom: id => ({
     defs: '',
-    body: roomBase({ wall: '#f6eef7', floor: '#dcbf9c', base: '#c8a67d', y: 600 }) + windowArt({ x: 76, y: 92, w: 220, h: 170, id }) + `
-      <rect x="880" y="96" width="200" height="140" rx="12" fill="${C.cream}" stroke="${ink}" stroke-width="4"/>
-      <rect x="896" y="112" width="168" height="108" rx="6" fill="${C.bluePale}" opacity="0.8"/>
-      <circle cx="948" cy="166" r="22" fill="${C.yellow}"/>
-      <path d="M990 214 L1020 160 L1050 214 Z" fill="${C.green}" opacity="0.8"/>`,
+    body: roomBase({ wall: '#f6eef7', floor: '#dcbf9c', base: '#c8a67d', y: 600 }) + windowArt({ x: 60, y: 90, w: 270, h: 190, id }) + `
+      <!-- 床 -->
+      <rect x="640" y="318" width="500" height="120" rx="16" fill="${C.wood}" stroke="${ink}" stroke-width="3.4"/>
+      <rect x="654" y="410" width="472" height="112" rx="20" fill="${C.white}" stroke="${ink}" stroke-width="3.4"/>
+      <rect x="680" y="380" width="120" height="52" rx="16" fill="${C.bluePale}" stroke="${ink}" stroke-width="3"/>
+      <path d="M654 508 L1126 508" stroke="${C.grey}" stroke-width="3" opacity="0.5"/>
+      <rect x="640" y="514" width="500" height="58" rx="8" fill="${C.wood}" stroke="${ink}" stroke-width="3.4"/>
+      <path d="M676 572 L676 606 M1104 572 L1104 606" stroke="${C.brownDark}" stroke-width="9" stroke-linecap="round"/>
+
+      <!-- 床头柜 -->
+      <rect x="540" y="480" width="110" height="120" rx="6" fill="${C.cream}" stroke="${ink}" stroke-width="3.2"/>
+      <path d="M540 514 L650 514" stroke="${ink}" stroke-width="2.6" opacity="0.6"/>
+      <circle cx="595" cy="497" r="4" fill="${C.greyDark}"/>
+      <path d="M560 600 L560 614 M630 600 L630 614" stroke="${C.greyDark}" stroke-width="5" stroke-linecap="round"/>
+
+      <!-- 衣架挂钩 -->
+      <path d="M610 246 L610 264" stroke="${C.greyDark}" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="610" cy="244" r="5" fill="${C.greyDark}"/>`,
   }),
 
   bathroom: () => ({
     defs: '',
-    body: roomBase({ wall: '#e8f4f3', floor: '#dbe7e6', base: '#c4d5d4', y: 620 }) + `
-      <g stroke="${ink}" stroke-width="2.2" opacity="0.14">
-        ${Array.from({ length: 9 }, (_, i) => `<path d="M${i * 150} 0 L${i * 150} 604"/>`).join('')}
+    body: roomBase({ wall: '#e8f4f3', floor: '#dbe7e6', base: '#c4d5d4', y: 640 }) + `
+      <g stroke="${ink}" stroke-width="2.2" opacity="0.12">
+        ${Array.from({ length: 9 }, (_, i) => `<path d="M${i * 150} 0 L${i * 150} 632"/>`).join('')}
         ${Array.from({ length: 5 }, (_, i) => `<path d="M0 ${110 + i * 120} L1200 ${110 + i * 120}"/>`).join('')}
       </g>
-      <ellipse cx="600" cy="816" rx="360" ry="58" fill="${C.mint}" opacity="0.5"/>`,
+
+      <!-- 淋浴隔断 -->
+      <rect x="34" y="140" width="192" height="492" rx="8" fill="${C.bluePale}" opacity="0.28" stroke="${ink}" stroke-width="3.4"/>
+      <path d="M226 140 L226 632" stroke="${C.greyDark}" stroke-width="4" opacity="0.4"/>
+      <ellipse cx="130" cy="636" rx="86" ry="18" fill="${C.grey}" opacity="0.28"/>
+      <path d="M60 610 L200 610" stroke="${C.greyDark}" stroke-width="3" opacity="0.35"/>
+
+      <!-- 毛巾杆 -->
+      <path d="M466 252 L700 252" stroke="${C.greyDark}" stroke-width="7" stroke-linecap="round"/>
+      <path d="M480 252 L480 236 M686 252 L686 236" stroke="${C.greyDark}" stroke-width="5" stroke-linecap="round"/>
+
+      <!-- 浴品墙架 -->
+      <rect x="240" y="400" width="230" height="14" rx="6" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>
+      <path d="M262 414 L262 432 L284 414 M446 414 L446 432 L424 414" fill="${C.brownDark}" stroke="${ink}" stroke-width="2.6"/>
+
+      <!-- 洗手台 -->
+      <rect x="680" y="480" width="360" height="18" rx="4" fill="${C.white}" stroke="${ink}" stroke-width="3.4"/>
+      <rect x="690" y="498" width="340" height="142" fill="${C.cream}" stroke="${ink}" stroke-width="3.2"/>
+      <path d="M860 498 L860 640" stroke="${ink}" stroke-width="2.6" opacity="0.4"/>
+      <circle cx="770" cy="530" r="4" fill="${C.greyDark}"/><circle cx="950" cy="530" r="4" fill="${C.greyDark}"/>
+      <rect x="680" y="392" width="360" height="10" rx="3" fill="${C.bluePale}" opacity="0.8"/>
+      <path d="M560 632 L560 680 M1100 632 L1100 680" stroke="${C.greyDark}" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+
+      <!-- 浴凳 -->
+      <ellipse cx="470" cy="690" rx="48" ry="12" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>
+      <path d="M438 698 L430 726 M502 698 L510 726" stroke="${C.brownDark}" stroke-width="6" stroke-linecap="round"/>`,
   }),
 
   breakfast: id => ({
     defs: '',
-    body: roomBase({ wall: '#fdf2dd', floor: '#e9cfa9', base: '#d6b587', y: 380 }) + windowArt({ x: 70, y: 76, w: 200, h: 148, id }) + `
-      <rect x="960" y="86" width="170" height="120" rx="10" fill="${C.cream}" stroke="${ink}" stroke-width="3.4" opacity="0.9"/>
-      <path d="M984 168 L1010 122 L1036 168 Z" fill="${C.green}" opacity="0.7"/>
-      <path d="M1046 172 Q1068 128 1096 168" fill="none" stroke="${C.orange}" stroke-width="5" opacity="0.7"/>
-      <rect y="380" width="1200" height="520" fill="#e9cfa9"/>
-      <g stroke="${C.brownDark}" stroke-width="3" opacity="0.22">
-        ${Array.from({ length: 8 }, (_, i) => `<path d="M0 ${436 + i * 62} L1200 ${436 + i * 62}"/>`).join('')}
+    body: roomBase({ wall: '#fdf2dd', floor: '#e9cfa9', base: '#d6b587', y: 300 }) + windowArt({ x: 60, y: 64, w: 250, h: 176, id }) + `
+      <!-- 墙面置物架 -->
+      <rect x="900" y="188" width="240" height="14" rx="6" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>
+      <path d="M922 202 L922 220 L944 202 M1118 202 L1118 220 L1096 202" fill="${C.brownDark}" stroke="${ink}" stroke-width="2.6"/>
+      <rect x="946" y="132" width="34" height="56" rx="5" fill="${C.orange}" stroke="${ink}" stroke-width="2.8"/>
+      <rect x="994" y="142" width="30" height="46" rx="5" fill="${C.redSoft}" stroke="${ink}" stroke-width="2.8"/>
+      <path d="M1046 188 L1046 160 Q1046 146 1062 146 Q1078 146 1078 160 L1078 188" fill="${C.teal}" stroke="${ink}" stroke-width="3"/>
+      <circle cx="1122" cy="160" r="26" fill="${C.green}" opacity="0.65"/>
+      <path d="M1098 188 L1146 188" stroke="${C.brownDark}" stroke-width="8" stroke-linecap="round"/>
+
+      <!-- 早餐桌面 -->
+      <rect y="300" width="1200" height="600" fill="#e6c291"/>
+      <path d="M0 300 L1200 300" stroke="${C.brownDark}" stroke-width="5" opacity="0.5"/>
+      <g stroke="${C.brownDark}" stroke-width="3" opacity="0.2">
+        ${Array.from({ length: 7 }, (_, i) => `<path d="M0 ${392 + i * 78} L1200 ${392 + i * 78}"/>`).join('')}
       </g>
-      <rect y="368" width="1200" height="18" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>`,
+
+      <!-- 桌旗与餐垫 -->
+      <rect x="70" y="470" width="1060" height="146" rx="10" fill="${C.cream}" opacity="0.6"/>
+      <g stroke="${C.redSoft}" stroke-width="4" opacity="0.35">
+        <path d="M84 500 L1116 500 M84 586 L1116 586"/>
+      </g>
+      <g fill="${C.white}" stroke="${C.grey}" stroke-width="2.4" opacity="0.55">
+        <ellipse cx="150" cy="696" rx="58" ry="17"/><ellipse cx="330" cy="696" rx="62" ry="18"/>
+        <ellipse cx="500" cy="696" rx="56" ry="17"/><ellipse cx="670" cy="696" rx="60" ry="18"/>
+        <ellipse cx="840" cy="696" rx="58" ry="17"/><ellipse cx="1000" cy="696" rx="56" ry="17"/>
+      </g>
+
+      <!-- 杯子 -->
+      <g><rect x="1040" y="424" width="54" height="44" rx="8" fill="${C.white}" stroke="${ink}" stroke-width="2.8"/>
+        <path d="M1094 436 Q1112 436 1112 446 Q1112 456 1094 456" fill="none" stroke="${ink}" stroke-width="2.8"/></g>`,
   }),
 
   drinks: id => ({
     defs: '',
-    body: roomBase({ wall: '#e3f0e7', floor: '#d9c8a4', base: '#c8b38a', y: 380 }) + windowArt({ x: 66, y: 74, w: 190, h: 146, id }) + `
-      <rect x="860" y="70" width="250" height="170" rx="10" fill="#4b5d52" stroke="${ink}" stroke-width="4"/>
-      <g stroke="${C.cream}" stroke-width="4" opacity="0.7">
-        <path d="M896 106 L1074 106 M896 132 L1050 132 M896 158 L1074 158 M896 184 L1000 184"/>
+    body: roomBase({ wall: '#e3f0e7', floor: '#d9c8a4', base: '#c8b38a', y: 680 }) + windowArt({ x: 60, y: 64, w: 220, h: 160, id }) + `
+      <!-- 吊灯 -->
+      <path d="M760 0 L760 70" stroke="${C.greyDark}" stroke-width="4"/>
+      <path d="M722 70 Q760 108 798 70 Z" fill="${C.cream}" stroke="${ink}" stroke-width="3.2"/>
+      <circle cx="760" cy="78" r="8" fill="${C.yellow}" opacity="0.8"/>
+
+      <!-- 后吧台置物架 -->
+      <rect x="40" y="368" width="1080" height="16" rx="6" fill="${C.wood}" stroke="${ink}" stroke-width="3.2"/>
+      <path d="M70 384 L70 402 L94 384 M1050 384 L1050 402 L1026 384" fill="${C.brownDark}" stroke="${ink}" stroke-width="2.6"/>
+      <path d="M40 350 L1120 350" stroke="${C.brownDark}" stroke-width="3" opacity="0.25"/>
+
+      <!-- 前吧台 -->
+      <rect y="680" width="1200" height="220" fill="#d8b07c"/>
+      <rect y="680" width="1200" height="18" fill="${C.wood}" stroke="${ink}" stroke-width="3.4"/>
+      <g stroke="${C.brownDark}" stroke-width="2.6" opacity="0.26">
+        ${Array.from({ length: 7 }, (_, i) => `<path d="M${170 + i * 170} 710 L${170 + i * 170} 900"/>`).join('')}
       </g>
-      <rect y="380" width="1200" height="520" fill="#dcc39c"/>
-      <g stroke="${C.brownDark}" stroke-width="3" opacity="0.22">
-        ${Array.from({ length: 8 }, (_, i) => `<path d="M0 ${436 + i * 62} L1200 ${436 + i * 62}"/>`).join('')}
-      </g>
-      <rect y="368" width="1200" height="18" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>`,
+
+      <!-- 吸管杯 -->
+      <path d="M1064 640 L1116 640 L1112 684 Q1110 692 1102 692 L1078 692 Q1070 692 1068 684 Z" fill="${C.white}" opacity="0.35" stroke="${C.greyDark}" stroke-width="3"/>`,
   }),
 
   school: () => {
