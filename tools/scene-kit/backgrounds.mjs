@@ -117,6 +117,21 @@ function streetLamp(x, y) {
   </g>`;
 }
 
+function cardShelf(y, x1 = 60, x2 = 1140) {
+  return `<g>
+    <rect x="${x1}" y="${y}" width="${x2 - x1}" height="14" rx="5" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>
+    <path d="M${x1 + 30} ${y + 14} L${x1 + 12} ${y + 46} M${x2 - 30} ${y + 14} L${x2 - 12} ${y + 46}" stroke="${C.brownDark}" stroke-width="5"/>
+  </g>`;
+}
+
+function floorLedge(y, x1 = 60, x2 = 1140) {
+  return `<g>
+    <rect x="${x1}" y="${y}" width="${x2 - x1}" height="16" rx="5" fill="${C.wood}" stroke="${ink}" stroke-width="3.2"/>
+    <rect x="${x1 + 14}" y="${y + 16}" width="${x2 - x1 - 28}" height="72" fill="#e7c9a1" stroke="${ink}" stroke-width="3"/>
+    <path d="M${x1 + 30} ${y + 88} L${x1 + 30} ${y + 108} M${x2 - 30} ${y + 88} L${x2 - 30} ${y + 108}" stroke="${C.brownDark}" stroke-width="5"/>
+  </g>`;
+}
+
 export const BACKGROUNDS = {
   classroom: id => ({
     defs: '',
@@ -731,24 +746,26 @@ export const BACKGROUNDS = {
     body: roomBase({ wall: '#eaf3ea', floor: '#e0c49c', base: '#c9a97e', y: 600 })
       + `<path d="M0 40 Q600 92 1200 40" fill="none" stroke="${C.inkSoft}" stroke-width="3" opacity="0.45"/>
       ${Array.from({ length: 11 }, (_, i) => `<path d="M${i * 110 + 30} 46 L${i * 110 + 70} 46 L${i * 110 + 50} 96 Z" fill="${i % 2 ? C.red : C.yellow}" opacity="0.8"/>`).join('')}
-      <ellipse cx="600" cy="770" rx="450" ry="94" fill="${C.mint}" stroke="${ink}" stroke-width="3" opacity="0.9"/>`,
+      <ellipse cx="600" cy="770" rx="450" ry="94" fill="${C.mint}" stroke="${ink}" stroke-width="3" opacity="0.9"/>
+      ${cardShelf(409)}
+      ${floorLedge(749)}`,
   }),
 
   colors: () => ({
     defs: '',
     body: roomBase({ wall: '#f7efe4', floor: '#e6cba4', base: '#c9a97e', y: 600 })
-      + `<path d="M120 566 Q600 376 1080 566" fill="none" stroke="${C.blueSoft}" stroke-width="28" opacity="0.5"/>
-      <path d="M200 566 Q600 424 1000 566" fill="none" stroke="${C.mint}" stroke-width="22" opacity="0.6"/>
-      <g opacity="0.28">
+      + cardShelf(409)
+      + floorLedge(749)
+      + `<g opacity="0.28">
         <path d="M150 140 Q170 128 178 146 Q196 152 188 172 Q196 190 176 192 Q162 206 148 194 Q128 196 126 176 Q112 164 122 150 Q124 134 142 138 Q144 132 150 140 Z" fill="${C.red}"/>
         <path d="M1040 120 Q1060 108 1068 126 Q1086 132 1078 152 Q1086 170 1066 172 Q1052 186 1038 174 Q1018 176 1016 156 Q1002 144 1012 130 Q1014 114 1032 118 Q1034 112 1040 120 Z" fill="${C.blue}"/>
-        <path d="M600 760 Q620 748 628 766 Q646 772 638 792 Q646 810 626 812 Q612 826 598 814 Q578 816 576 796 Q562 784 572 770 Q574 754 592 758 Q594 752 600 760 Z" fill="${C.yellow}"/>
       </g>`,
   }),
 
   shapes: () => ({
     defs: '',
     body: roomBase({ wall: '#e8f1fa', floor: '#dfc49e', base: '#c9a97e', y: 600 })
+      + cardShelf(409)
       + `<rect x="90" y="644" width="1020" height="208" rx="26" fill="${C.bluePale}" stroke="${ink}" stroke-width="3"/>
       <g stroke="${C.white}" stroke-width="4" opacity="0.9">
         <path d="M90 716 L1110 716 M90 788 L1110 788 M264 644 L264 852 M438 644 L438 852 M612 644 L612 852 M786 644 L786 852 M960 644 L960 852"/>
@@ -760,6 +777,8 @@ export const BACKGROUNDS = {
   feelings: () => ({
     defs: '',
     body: roomBase({ wall: '#f8f1e6', floor: '#e2c7a0', base: '#c9a97e', y: 600 })
+      + cardShelf(409)
+      + floorLedge(749)
       + `<rect x="930" y="110" width="190" height="270" rx="95" fill="${C.bluePale}" stroke="${ink}" stroke-width="4"/>
       <path d="M962 150 Q1000 132 1038 148" fill="none" stroke="${C.white}" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
       <ellipse cx="600" cy="780" rx="430" ry="86" fill="${C.redSoft}" opacity="0.35"/>

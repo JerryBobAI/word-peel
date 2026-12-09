@@ -20,7 +20,10 @@
     <rect y="600" width="1200" height="300" fill="#dfc49e"/>
     <rect y="584" width="1200" height="16" fill="#c9a97e"/>
     
-    <path d="M0 630 Q600 590 1200 630" fill="none" stroke="#c9a97e" stroke-width="4" opacity="0.5"/><rect x="90" y="644" width="1020" height="208" rx="26" fill="#d9f1fb" stroke="#3f4a52" stroke-width="3"/>
+    <path d="M0 630 Q600 590 1200 630" fill="none" stroke="#c9a97e" stroke-width="4" opacity="0.5"/><g>
+    <rect x="60" y="409" width="1080" height="14" rx="5" fill="#c47a4e" stroke="#3f4a52" stroke-width="3"/>
+    <path d="M90 423 L72 455 M1110 423 L1128 455" stroke="#8a6b4f" stroke-width="5"/>
+  </g><rect x="90" y="644" width="1020" height="208" rx="26" fill="#d9f1fb" stroke="#3f4a52" stroke-width="3"/>
       <g stroke="#ffffff" stroke-width="4" opacity="0.9">
         <path d="M90 716 L1110 716 M90 788 L1110 788 M264 644 L264 852 M438 644 L438 852 M612 644 L612 852 M786 644 L786 852 M960 644 L960 852"/>
       </g>
