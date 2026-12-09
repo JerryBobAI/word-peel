@@ -58,7 +58,14 @@
     <rect y="600" width="1200" height="300" fill="#e2c7a0"/>
     <rect y="584" width="1200" height="16" fill="#c9a97e"/>
     
-    <path d="M0 630 Q600 590 1200 630" fill="none" stroke="#c9a97e" stroke-width="4" opacity="0.5"/><rect x="930" y="110" width="190" height="270" rx="95" fill="#d9f1fb" stroke="#3f4a52" stroke-width="4"/>
+    <path d="M0 630 Q600 590 1200 630" fill="none" stroke="#c9a97e" stroke-width="4" opacity="0.5"/><g>
+    <rect x="60" y="409" width="1080" height="14" rx="5" fill="#c47a4e" stroke="#3f4a52" stroke-width="3"/>
+    <path d="M90 423 L72 455 M1110 423 L1128 455" stroke="#8a6b4f" stroke-width="5"/>
+  </g><g>
+    <rect x="60" y="749" width="1080" height="16" rx="5" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.2"/>
+    <rect x="74" y="765" width="1052" height="72" fill="#e7c9a1" stroke="#3f4a52" stroke-width="3"/>
+    <path d="M90 837 L90 857 M1110 837 L1110 857" stroke="#8a6b4f" stroke-width="5"/>
+  </g><rect x="930" y="110" width="190" height="270" rx="95" fill="#d9f1fb" stroke="#3f4a52" stroke-width="4"/>
       <path d="M962 150 Q1000 132 1038 148" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
       <ellipse cx="600" cy="780" rx="430" ry="86" fill="#f19a94" opacity="0.35"/>
       <ellipse cx="600" cy="780" rx="360" ry="62" fill="#fbf6ea" opacity="0.7"/>

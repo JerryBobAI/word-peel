@@ -39,12 +39,16 @@
     <rect y="600" width="1200" height="300" fill="#e6cba4"/>
     <rect y="584" width="1200" height="16" fill="#c9a97e"/>
     
-    <path d="M0 630 Q600 590 1200 630" fill="none" stroke="#c9a97e" stroke-width="4" opacity="0.5"/><path d="M120 566 Q600 376 1080 566" fill="none" stroke="#a9dcf2" stroke-width="28" opacity="0.5"/>
-      <path d="M200 566 Q600 424 1000 566" fill="none" stroke="#cfe7dd" stroke-width="22" opacity="0.6"/>
-      <g opacity="0.28">
+    <path d="M0 630 Q600 590 1200 630" fill="none" stroke="#c9a97e" stroke-width="4" opacity="0.5"/><g>
+    <rect x="60" y="409" width="1080" height="14" rx="5" fill="#c47a4e" stroke="#3f4a52" stroke-width="3"/>
+    <path d="M90 423 L72 455 M1110 423 L1128 455" stroke="#8a6b4f" stroke-width="5"/>
+  </g><g>
+    <rect x="60" y="749" width="1080" height="16" rx="5" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.2"/>
+    <rect x="74" y="765" width="1052" height="72" fill="#e7c9a1" stroke="#3f4a52" stroke-width="3"/>
+    <path d="M90 837 L90 857 M1110 837 L1110 857" stroke="#8a6b4f" stroke-width="5"/>
+  </g><g opacity="0.28">
         <path d="M150 140 Q170 128 178 146 Q196 152 188 172 Q196 190 176 192 Q162 206 148 194 Q128 196 126 176 Q112 164 122 150 Q124 134 142 138 Q144 132 150 140 Z" fill="#e8574f"/>
         <path d="M1040 120 Q1060 108 1068 126 Q1086 132 1078 152 Q1086 170 1066 172 Q1052 186 1038 174 Q1018 176 1016 156 Q1002 144 1012 130 Q1014 114 1032 118 Q1034 112 1040 120 Z" fill="#5f9fd6"/>
-        <path d="M600 760 Q620 748 628 766 Q646 772 638 792 Q646 810 626 812 Q612 826 598 814 Q578 816 576 796 Q562 784 572 770 Q574 754 592 758 Q594 752 600 760 Z" fill="#f7c948"/>
       </g>
     
     <g id="w-red"><use href="#sym-red" transform="translate(150 360) rotate(0) scale(0.7) translate(-75 -75)"/></g>
