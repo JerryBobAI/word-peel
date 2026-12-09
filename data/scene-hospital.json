@@ -17,11 +17,18 @@
       "audioZh": "assets/audio-l1/medicine-zh.mp3",
       "instances": [
         {
-          "x": 0.05553,
-          "y": 0.3088,
-          "w": 0.0806,
-          "h": 0.11573,
+          "x": 0.1775,
+          "y": 0.26667,
+          "w": 0.065,
+          "h": 0.09333,
           "selector": "#w-medicine > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.15083,
+          "y": 0.53111,
+          "w": 0.065,
+          "h": 0.09333,
+          "selector": "#w-medicine > use:nth-of-type(2)"
         }
       ]
     },
@@ -34,11 +41,18 @@
       "audioZh": "assets/audio-l1/pill-zh.mp3",
       "instances": [
         {
-          "x": 0.22013,
-          "y": 0.32671,
-          "w": 0.08473,
-          "h": 0.07991,
+          "x": 0.06417,
+          "y": 0.11333,
+          "w": 0.06833,
+          "h": 0.06444,
           "selector": "#w-pill > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.17583,
+          "y": 0.11333,
+          "w": 0.06833,
+          "h": 0.06444,
+          "selector": "#w-pill > use:nth-of-type(2)"
         }
       ]
     },
@@ -51,10 +65,10 @@
       "audioZh": "assets/audio-l1/syringe-zh.mp3",
       "instances": [
         {
-          "x": 0.38112,
-          "y": 0.32809,
-          "w": 0.0961,
-          "h": 0.07716,
+          "x": 0.77461,
+          "y": 0.51035,
+          "w": 0.07412,
+          "h": 0.06374,
           "selector": "#w-syringe > use:nth-of-type(1)"
         }
       ]
@@ -68,11 +82,18 @@
       "audioZh": "assets/audio-l1/bandage-zh.mp3",
       "instances": [
         {
-          "x": 0.54882,
-          "y": 0.33084,
-          "w": 0.09403,
-          "h": 0.07164,
+          "x": 0.42205,
+          "y": 0.50746,
+          "w": 0.08924,
+          "h": 0.07842,
           "selector": "#w-bandage > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.059,
+          "y": 0.29654,
+          "w": 0.07867,
+          "h": 0.06469,
+          "selector": "#w-bandage > use:nth-of-type(2)"
         }
       ]
     },
@@ -85,11 +106,18 @@
       "audioZh": "assets/audio-l1/stethoscope-zh.mp3",
       "instances": [
         {
-          "x": 0.71807,
-          "y": 0.30742,
-          "w": 0.08887,
-          "h": 0.11849,
+          "x": 0.28975,
+          "y": 0.14189,
+          "w": 0.07883,
+          "h": 0.10511,
           "selector": "#w-stethoscope > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.6575,
+          "y": 0.48222,
+          "w": 0.085,
+          "h": 0.11333,
+          "selector": "#w-stethoscope > use:nth-of-type(2)"
         }
       ]
     },
@@ -102,11 +130,18 @@
       "audioZh": "assets/audio-l1/thermometer-zh.mp3",
       "instances": [
         {
-          "x": 0.89093,
-          "y": 0.31018,
-          "w": 0.07647,
-          "h": 0.11298,
+          "x": 0.74633,
+          "y": 0.12311,
+          "w": 0.074,
+          "h": 0.10933,
           "selector": "#w-thermometer > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.74942,
+          "y": 0.261,
+          "w": 0.06783,
+          "h": 0.10022,
+          "selector": "#w-thermometer > use:nth-of-type(2)"
         }
       ]
     },
@@ -119,11 +154,18 @@
       "audioZh": "assets/audio-l1/mask-zh.mp3",
       "instances": [
         {
-          "x": 0.04423,
-          "y": 0.76631,
-          "w": 0.1032,
-          "h": 0.0896,
+          "x": 0.08558,
+          "y": 0.438,
+          "w": 0.07883,
+          "h": 0.06844,
           "selector": "#w-mask > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.37308,
+          "y": 0.19356,
+          "w": 0.07883,
+          "h": 0.06844,
+          "selector": "#w-mask > use:nth-of-type(2)"
         }
       ]
     },
@@ -136,10 +178,10 @@
       "audioZh": "assets/audio-l1/wheelchair-zh.mp3",
       "instances": [
         {
-          "x": 0.2073,
-          "y": 0.73831,
-          "w": 0.1104,
-          "h": 0.1456,
+          "x": 0.8494,
+          "y": 0.71104,
+          "w": 0.1012,
+          "h": 0.13347,
           "selector": "#w-wheelchair > use:nth-of-type(1)"
         }
       ]
@@ -153,10 +195,10 @@
       "audioZh": "assets/audio-l1/crutch-zh.mp3",
       "instances": [
         {
-          "x": 0.38357,
-          "y": 0.73671,
-          "w": 0.0912,
-          "h": 0.1488,
+          "x": 0.89068,
+          "y": 0.5386,
+          "w": 0.0853,
+          "h": 0.13391,
           "selector": "#w-crutch > use:nth-of-type(1)"
         }
       ]
@@ -170,10 +212,10 @@
       "audioZh": "assets/audio-l1/xray-zh.mp3",
       "instances": [
         {
-          "x": 0.54663,
-          "y": 0.73751,
-          "w": 0.0984,
-          "h": 0.1472,
+          "x": 0.5493,
+          "y": 0.16996,
+          "w": 0.08473,
+          "h": 0.12676,
           "selector": "#w-xray > use:nth-of-type(1)"
         }
       ]
@@ -187,10 +229,10 @@
       "audioZh": "assets/audio-l1/cast-zh.mp3",
       "instances": [
         {
-          "x": 0.7121,
-          "y": 0.74871,
-          "w": 0.1008,
-          "h": 0.1248,
+          "x": 0.5646,
+          "y": 0.46965,
+          "w": 0.08746,
+          "h": 0.10959,
           "selector": "#w-cast > use:nth-of-type(1)"
         }
       ]
@@ -204,10 +246,10 @@
       "audioZh": "assets/audio-l1/firstaid-zh.mp3",
       "instances": [
         {
-          "x": 0.87457,
-          "y": 0.75031,
-          "w": 0.1092,
-          "h": 0.1216,
+          "x": 0.74958,
+          "y": 0.41333,
+          "w": 0.07583,
+          "h": 0.08444,
           "selector": "#w-firstaid > use:nth-of-type(1)"
         }
       ]
