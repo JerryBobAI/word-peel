@@ -99,8 +99,9 @@ explore（全部 6 词收集完成）
 ### 贴纸与剪影
 
 - 6 类物件各一张透明 PNG 贴纸；同类多实例共用同一张贴纸。
-- 贴纸需要轻微白边或描边，保证落在底图上仍可辨认。
-- 底框剪影由贴纸 alpha 通道生成单色剪影，不单独绘制。
+- 贴纸来源优先用参考图底部那排图标（白底、干净、与场景同画风）：按固定框裁切后，从四角洪泛去白底，保留被描边包围的内部白色区域。
+- 贴纸用 CSS `drop-shadow` 做轻微白边，保证落在底图上仍可辨认。
+- 底框与空洞的剪影直接用同一张贴纸加 CSS `filter: brightness(0) opacity(.35)`，不单独生成剪影文件。
 
 ### 空洞
 
@@ -158,7 +159,8 @@ explore（全部 6 词收集完成）
 
 约定：
 
-- `instances` 必须列出该词在场景中的**所有可点实例**（含重复物件），不是只列代表实例。
+- `imageSize` 填裁切后场景图的实际像素尺寸；示例中的 1080×1440 是参考原图尺寸，裁切后更小。
+- `instances` 列出该词所有**可点**实例；同类至少 2 个，不要求覆盖图中每一个重复物。
 - 坐标与尺寸均为 0-1 归一化，相对场景图；换分辨率不改数据。
 - `rot` 为物件在场景中的轻微旋转角，仅影响高亮与空洞剪影。
 - 底框顺序 = `words` 数组顺序；review 选项从已收集词中抽取。
@@ -190,7 +192,8 @@ scene-words/
   assets/stickers/*.png
   assets/audio/*.mp3
   assets/fonts/
-  tools/prepare_assets.py   裁图、抠图、剪影、切音频
+  tools/hotspots.json       像素坐标标注（相对裁切后场景），构建时归一化
+  tools/prepare_assets.py   裁图、图标去白底、切音频、生成 data/scene-airport.json
   tools/check_assets.mjs    校验每词都有贴纸/音频/坐标
   serve.mjs                 静态服务，支持 Range
   docs/2026-12-09-scene-words-design.md
