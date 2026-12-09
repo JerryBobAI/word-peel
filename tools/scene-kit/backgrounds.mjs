@@ -229,41 +229,68 @@ export const BACKGROUNDS = {
          <rect x="288" y="340" width="24" height="20" rx="4" fill="${C.wood}" stroke="${ink}" stroke-width="2.6"/>`,
   }),
 
-  body: id => ({
-    defs: '',
-    body: roomBase({ wall: '#eef7f2', floor: '#d8e6df', base: '#bfd6cb', y: 620 })
-      // 墙面毛毡板：身体拼图的工作台
-      + `<g>
-           <rect x="300" y="100" width="600" height="460" rx="10" fill="#e2c9a2" stroke="${ink}" stroke-width="4"/>
-           <rect x="316" y="116" width="568" height="428" rx="6" fill="#dcece3"/>
-           <path d="M316 520 L884 520" stroke="${C.greyDark}" stroke-width="3" opacity="0.3"/>
-         </g>`
-      // 右侧穿衣镜
-      + `<g>
-           <rect x="962" y="140" width="176" height="292" rx="24" fill="#eef7f3" stroke="${C.greyDark}" stroke-width="6"/>
-           <path d="M992 176 L1042 366" stroke="${C.white}" stroke-width="14" opacity="0.55" stroke-linecap="round"/>
-           <path d="M1024 178 L1062 322" stroke="${C.white}" stroke-width="7" opacity="0.45" stroke-linecap="round"/>
-           <path d="M1050 432 L1050 466" stroke="${C.greyDark}" stroke-width="9" opacity="0.4"/>
-         </g>`
-      // 右侧长凳
-      + `<g>
-           <rect x="930" y="520" width="232" height="14" rx="6" fill="${C.wood}" stroke="${ink}" stroke-width="3.2"/>
-           <rect x="946" y="534" width="14" height="74" fill="${C.brownDark}"/>
-           <rect x="1132" y="534" width="14" height="74" fill="${C.brownDark}"/>
-           <rect x="946" y="568" width="200" height="10" rx="4" fill="${C.wood}" opacity="0.9"/>
-         </g>`
-      // 左侧矮柜
-      + `<g>
-           <rect x="60" y="520" width="210" height="14" rx="6" fill="${C.wood}" stroke="${ink}" stroke-width="3.2"/>
-           <rect x="72" y="534" width="186" height="74" rx="6" fill="#e7c9a1" stroke="${ink}" stroke-width="3.2"/>
-           <path d="M165 538 L165 604" stroke="${C.brownDark}" stroke-width="2.6"/>
-           <rect x="84" y="556" width="64" height="34" rx="5" fill="${C.blueSoft}" opacity="0.8"/>
-           <rect x="180" y="556" width="64" height="34" rx="5" fill="${C.redSoft}" opacity="0.8"/>
-         </g>`
-      // 地垫
-      + `<ellipse cx="600" cy="790" rx="460" ry="100" fill="#dcebe3" opacity="0.9"/>
-         <ellipse cx="600" cy="790" rx="400" ry="78" fill="none" stroke="${C.white}" stroke-width="6" stroke-dasharray="26 18" opacity="0.8"/>`,
-  }),
+  body: id => {
+    const paw = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})" fill="#c3d8cd">
+        <ellipse cx="0" cy="8" rx="15" ry="12"/>
+        <circle cx="-16" cy="-7" r="6"/><circle cx="-5" cy="-14" r="6.5"/>
+        <circle cx="7" cy="-14" r="6.5"/><circle cx="17" cy="-6" r="6"/>
+      </g>`;
+    return {
+      defs: '',
+      body: roomBase({ wall: '#f6edda', floor: '#e3c9a4', base: '#cfae82', y: 620 })
+        // 墙面工作板：毛绒玩偶的拼装图板
+        + `<g>
+             <rect x="300" y="100" width="600" height="460" rx="10" fill="#e2c9a2" stroke="${ink}" stroke-width="4"/>
+             <rect x="316" y="116" width="568" height="428" rx="6" fill="#faf3e1"/>
+             <rect x="330" y="130" width="540" height="400" rx="5" fill="none" stroke="${C.greyDark}" stroke-width="2.4" stroke-dasharray="10 8" opacity="0.28"/>
+           </g>`
+        // 拼装引导虚线：耳朵→头、胳膊→身体、腿→身体
+        + `<g stroke="${C.greyDark}" stroke-width="2.6" stroke-dasharray="7 7" opacity="0.4" fill="none">
+             <path d="M536 208 L558 216"/>
+             <path d="M664 208 L642 216"/>
+             <path d="M544 336 L558 336"/>
+             <path d="M656 336 L642 336"/>
+             <path d="M540 424 L572 398"/>
+             <path d="M660 424 L628 398"/>
+           </g>`
+        // 零件托盘（左下：爪垫；右下：纽扣眼睛）
+        + `<g fill="none" stroke="${C.greyDark}" stroke-width="2.6" stroke-dasharray="8 7" opacity="0.35">
+             <rect x="332" y="428" width="160" height="112" rx="14"/>
+             <rect x="712" y="466" width="92" height="58" rx="12"/>
+           </g>`
+        // 针线小物
+        + `<g>
+             <rect x="508" y="518" width="34" height="20" rx="5" fill="${C.redSoft}" stroke="${ink}" stroke-width="2.6"/>
+             <path d="M508 524 L542 524 M508 532 L542 532" stroke="${C.white}" stroke-width="2.6" opacity="0.7"/>
+             <path d="M552 536 Q600 510 646 534" fill="none" stroke="${C.greyDark}" stroke-width="2.2" stroke-dasharray="4 4"/>
+           </g>`
+        // 右侧穿衣镜（试戴帽子眼镜用）
+        + `<g>
+             <rect x="962" y="140" width="176" height="292" rx="24" fill="#eef7f3" stroke="${C.greyDark}" stroke-width="6"/>
+             <path d="M992 176 L1042 366" stroke="${C.white}" stroke-width="14" opacity="0.55" stroke-linecap="round"/>
+             <path d="M1024 178 L1062 322" stroke="${C.white}" stroke-width="7" opacity="0.45" stroke-linecap="round"/>
+             <path d="M1050 432 L1050 466" stroke="${C.greyDark}" stroke-width="9" opacity="0.4"/>
+           </g>`
+        // 右侧长凳
+        + `<g>
+             <rect x="930" y="520" width="232" height="14" rx="6" fill="${C.wood}" stroke="${ink}" stroke-width="3.2"/>
+             <rect x="946" y="534" width="14" height="74" fill="${C.brownDark}"/>
+             <rect x="1132" y="534" width="14" height="74" fill="${C.brownDark}"/>
+             <rect x="946" y="568" width="200" height="10" rx="4" fill="${C.wood}" opacity="0.9"/>
+           </g>`
+        // 左侧矮柜
+        + `<g>
+             <rect x="60" y="520" width="210" height="14" rx="6" fill="${C.wood}" stroke="${ink}" stroke-width="3.2"/>
+             <rect x="72" y="534" width="186" height="74" rx="6" fill="#e7c9a1" stroke="${ink}" stroke-width="3.2"/>
+             <path d="M165 538 L165 604" stroke="${C.brownDark}" stroke-width="2.6"/>
+             <rect x="84" y="556" width="64" height="34" rx="5" fill="${C.blueSoft}" opacity="0.8"/>
+             <rect x="180" y="556" width="64" height="34" rx="5" fill="${C.redSoft}" opacity="0.8"/>
+           </g>`
+        // 爪印地垫
+        + `<ellipse cx="600" cy="790" rx="460" ry="100" fill="#e2ede6" opacity="0.9"/>
+           ${paw(420, 782, 0.9)}${paw(600, 768, 1.05)}${paw(770, 792, 0.85)}${paw(520, 832, 0.7)}${paw(688, 836, 0.75)}`,
+    };
+  },
 
   jobs: () => {
     const base = outdoorBase({ horizon: 620, ground: '#cfd8a8' });

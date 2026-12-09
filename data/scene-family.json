@@ -17,10 +17,10 @@
       "audioZh": "assets/audio-l1/father-zh.mp3",
       "instances": [
         {
-          "x": 0.06625,
-          "y": 0.74278,
-          "w": 0.0675,
-          "h": 0.17,
+          "x": 0.0625,
+          "y": 0.73333,
+          "w": 0.075,
+          "h": 0.18889,
           "selector": "#w-father > use:nth-of-type(1)"
         }
       ]
@@ -34,10 +34,10 @@
       "audioZh": "assets/audio-l1/mother-zh.mp3",
       "instances": [
         {
-          "x": 0.16625,
-          "y": 0.74278,
-          "w": 0.0675,
-          "h": 0.17,
+          "x": 0.16437,
+          "y": 0.73806,
+          "w": 0.07125,
+          "h": 0.17944,
           "selector": "#w-mother > use:nth-of-type(1)"
         }
       ]
@@ -85,10 +85,10 @@
       "audioZh": "assets/audio-l1/parents-zh.mp3",
       "instances": [
         {
-          "x": 0.44104,
-          "y": 0.7475,
-          "w": 0.13458,
-          "h": 0.16056,
+          "x": 0.43708,
+          "y": 0.74278,
+          "w": 0.1425,
+          "h": 0.17,
           "selector": "#w-parents > use:nth-of-type(1)"
         }
       ]
@@ -102,10 +102,10 @@
       "audioZh": "assets/audio-l1/cousin-zh.mp3",
       "instances": [
         {
-          "x": 0.70521,
-          "y": 0.76806,
-          "w": 0.05625,
-          "h": 0.14167,
+          "x": 0.70667,
+          "y": 0.77667,
+          "w": 0.05333,
+          "h": 0.12444,
           "selector": "#w-cousin > use:nth-of-type(1)"
         }
       ]
@@ -119,10 +119,10 @@
       "audioZh": "assets/audio-l1/uncle-zh.mp3",
       "instances": [
         {
-          "x": 0.80333,
-          "y": 0.75778,
-          "w": 0.06,
-          "h": 0.15111,
+          "x": 0.79583,
+          "y": 0.73889,
+          "w": 0.075,
+          "h": 0.18889,
           "selector": "#w-uncle > use:nth-of-type(1)"
         }
       ]
@@ -136,10 +136,10 @@
       "audioZh": "assets/audio-l1/aunt-zh.mp3",
       "instances": [
         {
-          "x": 0.60333,
-          "y": 0.75778,
-          "w": 0.06,
-          "h": 0.15111,
+          "x": 0.59958,
+          "y": 0.74833,
+          "w": 0.0675,
+          "h": 0.17,
           "selector": "#w-aunt > use:nth-of-type(1)"
         }
       ]
