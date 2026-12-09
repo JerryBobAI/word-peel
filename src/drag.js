@@ -14,21 +14,14 @@ export function attachDrag({ ui, onCollect, onWrong }) {
     const hotspot = event.target.closest('.hotspot');
     if (!hotspot || hotspot.disabled) return;
     const wordId = hotspot.dataset.word;
+    const index = Number(hotspot.dataset.index);
     event.preventDefault();
 
-    const orient = `${hotspot.dataset.flip === '1' ? ' scaleX(-1)' : ''}${
-      hotspot.dataset.rot ? ` rotate(${hotspot.dataset.rot}deg)` : ''
-    }`;
-    const hole = ui.createHole(wordId, Number(hotspot.dataset.index));
-
-    const sticker = document.createElement('img');
-    sticker.className = 'drag-sticker';
-    sticker.src = hotspot.dataset.sticker;
-    sticker.alt = '';
-    sticker.draggable = false;
+    const hole = ui.createHole(wordId, index);
+    const sticker = ui.createDragChip(wordId, index);
     ui.stickerLayer.append(sticker);
 
-    drag = { wordId, hotspot, hole, sticker, orient, pointerId: event.pointerId };
+    drag = { wordId, hotspot, hole, sticker, pointerId: event.pointerId };
     hotspot.classList.add('picked');
     move(event.clientX, event.clientY);
 
@@ -45,7 +38,7 @@ export function attachDrag({ ui, onCollect, onWrong }) {
 
   function move(x, y) {
     if (!drag) return;
-    drag.sticker.style.transform = `translate(${x}px, ${y}px) translate(-50%, -50%)${drag.orient}`;
+    drag.sticker.style.transform = `translate(${x}px, ${y}px) translate(-50%, -50%)`;
   }
 
   function onMove(event) {
@@ -71,7 +64,7 @@ export function attachDrag({ ui, onCollect, onWrong }) {
   function onUp(event) {
     if (!drag || event.pointerId !== drag.pointerId) return;
     cleanup();
-    const { wordId, hotspot, hole, sticker, orient } = drag;
+    const { wordId, hotspot, hole, sticker } = drag;
     drag = null;
     release(event.pointerId);
     setNear(null);
@@ -80,7 +73,7 @@ export function attachDrag({ ui, onCollect, onWrong }) {
     if (slot && slot.dataset.word === wordId) {
       const rect = slot.getBoundingClientRect();
       sticker.style.transition = 'transform 220ms ease, opacity 220ms ease';
-      sticker.style.transform = `translate(${rect.left + rect.width / 2}px, ${rect.top + rect.height / 2}px) translate(-50%, -50%) scale(0.6)${orient}`;
+      sticker.style.transform = `translate(${rect.left + rect.width / 2}px, ${rect.top + rect.height / 2}px) translate(-50%, -50%) scale(0.6)`;
       sticker.style.opacity = '0';
       setTimeout(() => sticker.remove(), 240);
       hotspot.classList.remove('picked');
@@ -91,7 +84,7 @@ export function attachDrag({ ui, onCollect, onWrong }) {
 
     const rect = hole.getBoundingClientRect();
     sticker.style.transition = 'transform 200ms ease, opacity 200ms ease';
-    sticker.style.transform = `translate(${rect.left + rect.width / 2}px, ${rect.top + rect.height / 2}px) translate(-50%, -50%) scale(0.85)${orient}`;
+    sticker.style.transform = `translate(${rect.left + rect.width / 2}px, ${rect.top + rect.height / 2}px) translate(-50%, -50%) scale(0.85)`;
     sticker.style.opacity = '0';
     setTimeout(() => {
       sticker.remove();
