@@ -1,23 +1,35 @@
 import { playWord, playWordAfterCurrent } from './audio.js';
+import { playTap } from './sfx.js';
 
 const $ = (selector, root = document) => root.querySelector(selector);
 
-export function createUI(root, data, game, handlers) {
+export async function createUI(root, data, game, handlers, registry) {
   const wordById = new Map(data.words.map(word => [word.id, word]));
 
   root.innerHTML = `
     <section class="game">
+      <p class="brand"><b>Word Peel</b> 单词贴贴 <span class="tagline">撕下 · 贴上 · 记住</span></p>
+      <nav class="scene-bar" aria-label="选择场景"></nav>
       <header class="hud">
-        <span class="counter"></span>
+        <div class="hud-meter">
+          <span class="counter"></span>
+          <span class="bar"><i></i></span>
+        </div>
+        <button class="reset album-open" type="button" hidden>单词册</button>
         <button class="reset" type="button">重来</button>
       </header>
       <div class="stage" style="--w:${data.imageSize[0]};--h:${data.imageSize[1]}">
-        <img class="scene" src="${data.image}" alt="${data.title}" draggable="false">
+        ${data.svgScene ? '' : `<img class="scene" src="${data.image}" alt="${data.title}" draggable="false">`}
         <div class="hotspots"></div>
         <div class="holes"></div>
         <div class="sticker-layer"></div>
       </div>
       <div class="slots"></div>
+      <div class="drag-word" aria-live="polite">
+        <img alt="" draggable="false">
+        <b></b>
+        <small></small>
+      </div>
       <div class="overlay" hidden></div>
     </section>`;
 
@@ -26,8 +38,34 @@ export function createUI(root, data, game, handlers) {
   const holeLayer = $('.holes', root);
   const stickerLayer = $('.sticker-layer', root);
   const slotsEl = $('.slots', root);
+  const dragWord = $('.drag-word', root);
   const overlay = $('.overlay', root);
   const counter = $('.counter', root);
+  const progressFill = $('.bar i', root);
+  const albumOpen = $('.album-open', root);
+  const sceneBar = $('.scene-bar', root);
+
+  // 标题下的横滑场景栏：点击换场景（整页重载，进度按场景存在 localStorage）
+  if (registry?.scenes?.length) {
+    const shared = new URLSearchParams();
+    if (new URLSearchParams(location.search).has('debug')) shared.set('debug', '1');
+    for (const item of registry.scenes) {
+      const query = new URLSearchParams(shared);
+      query.set('scene', item.id);
+      const chip = document.createElement('a');
+      chip.className = item.id === data.id ? 'scene-chip active' : 'scene-chip';
+      chip.href = `?${query}`;
+      chip.textContent = `${item.emoji} ${item.title}`;
+      if (item.id === data.id) chip.setAttribute('aria-current', 'page');
+      sceneBar.append(chip);
+    }
+    const active = $('.scene-chip.active', root);
+    if (active) {
+      const barRect = sceneBar.getBoundingClientRect();
+      const chipRect = active.getBoundingClientRect();
+      sceneBar.scrollLeft += chipRect.left - barRect.left - (barRect.width - chipRect.width) / 2;
+    }
+  }
 
   const hotspots = [];
   const slots = [];
@@ -73,6 +111,116 @@ export function createUI(root, data, game, handlers) {
     else paintQueue.add(job);
   }
 
+  // —— SVG 场景：物件级抠图（沿轮廓整只抠下 + 白描边） ——
+  let sceneEl = null;
+  const hiddenEls = new Set();
+  const svgStickers = new Map();
+
+  function hideSceneEl(el) {
+    if (!el) return;
+    el.style.visibility = 'hidden';
+    hiddenEls.add(el);
+  }
+
+  function showSceneEl(el) {
+    if (!el) return;
+    el.style.visibility = '';
+    hiddenEls.delete(el);
+  }
+
+  function copyCanvas(source) {
+    const canvas = document.createElement('canvas');
+    canvas.width = source.width;
+    canvas.height = source.height;
+    canvas.getContext('2d').drawImage(source, 0, 0);
+    return canvas;
+  }
+
+  async function renderObjectCanvas(el, maxDim = 480) {
+    if (!sceneEl) return null;
+    const rootRect = sceneEl.getBoundingClientRect();
+    const vb = sceneEl.viewBox.baseVal;
+    if (!rootRect.width || !vb.width || !el) return null;
+    const scale = rootRect.width / vb.width;
+    const r = el.getBoundingClientRect();
+    if (r.width < 2 || r.height < 2) return null;
+    const pad = 5;
+    const x0 = vb.x + (r.left - rootRect.left) / scale - pad;
+    const y0 = vb.y + (r.top - rootRect.top) / scale - pad;
+    const w = r.width / scale + pad * 2;
+    const h = r.height / scale + pad * 2;
+
+    // 克隆整张 SVG，只保留目标元素及其祖先链与 defs，再裁到物件 bbox
+    el.setAttribute('data-pick', '');
+    const clone = sceneEl.cloneNode(true);
+    el.removeAttribute('data-pick');
+    const marked = clone.querySelector('[data-pick]');
+    if (!marked) return null;
+    marked.removeAttribute('data-pick');
+    let node = marked;
+    while (node && node !== clone) {
+      const parent = node.parentNode;
+      for (const sib of [...parent.children]) {
+        if (sib === node) continue;
+        const tag = sib.tagName.toLowerCase();
+        if (tag === 'defs' || tag === 'title' || tag === 'desc') continue;
+        sib.remove();
+      }
+      node = parent;
+    }
+    clone.setAttribute('viewBox', `${x0} ${y0} ${w} ${h}`);
+    // 根节点的 width/height 会让栅格化后的 img 保持整图比例，再被 drawImage 拉进裁片画布 = 非等比拉伸
+    clone.removeAttribute('width');
+    clone.removeAttribute('height');
+
+    const img = new Image();
+    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(clone));
+    await img.decode();
+
+    const px = Math.min(maxDim / w, maxDim / h, 6);
+    const cw = Math.round(w * px);
+    const ch = Math.round(h * px);
+    const outline = Math.max(4, Math.round(Math.min(cw, ch) * 0.05));
+
+    // 白描边：物件染白后向四周错位铺底，再盖上原物件
+    const tint = document.createElement('canvas');
+    tint.width = cw;
+    tint.height = ch;
+    const tctx = tint.getContext('2d');
+    tctx.drawImage(img, 0, 0, cw, ch);
+    tctx.globalCompositeOperation = 'source-in';
+    tctx.fillStyle = '#fff';
+    tctx.fillRect(0, 0, cw, ch);
+
+    const canvas = document.createElement('canvas');
+    canvas.width = cw + outline * 2;
+    canvas.height = ch + outline * 2;
+    const ctx = canvas.getContext('2d');
+    for (let i = 0; i < 32; i++) {
+      const angle = (i / 32) * Math.PI * 2;
+      ctx.drawImage(tint, outline + Math.cos(angle) * outline, outline + Math.sin(angle) * outline);
+    }
+    ctx.drawImage(img, outline, outline, cw, ch);
+    return canvas;
+  }
+
+  async function prepareSvgScene() {
+    const holder = document.createElement('div');
+    holder.className = 'scene-svg';
+    holder.innerHTML = await fetch(data.image).then(response => response.text());
+    stage.prepend(holder);
+    sceneEl = holder.querySelector('svg');
+    for (const word of data.words) {
+      for (let index = 0; index < word.instances.length; index += 1) {
+        const el = sceneEl.querySelector(word.instances[index].selector);
+        const canvas = await renderObjectCanvas(el);
+        if (canvas) svgStickers.set(`${word.id}:${index}`, canvas);
+      }
+    }
+  }
+
+  if (data.svgScene) await prepareSvgScene();
+
   for (const word of data.words) {
     word.instances.forEach((instance, index) => {
       const button = document.createElement('button');
@@ -98,17 +246,47 @@ export function createUI(root, data, game, handlers) {
       <img class="slot-base" src="${word.sticker}" alt="" draggable="false">
       <span class="slot-stack"></span>
       <span class="slot-badge" hidden></span>`;
+    slot.addEventListener('click', () => {
+      playTap();
+      if (!slot.classList.contains('filled')) return;
+      popSlot(word.id);
+      playWord(word.id);
+    });
     slotsEl.append(slot);
     slots.push(slot);
     slotByWord.set(word.id, slot);
   }
 
   function updateHud() {
-    counter.textContent = `${game.peeledCount} / ${game.totalInstances}`;
+    counter.textContent = `已撕下 ${game.peeledCount} / ${game.totalInstances} 个单词`;
+    progressFill.style.width = `${(game.peeledCount / game.totalInstances) * 100}%`;
+    albumOpen.hidden = game.phase !== 'album';
   }
 
   function markCollected(wordId) {
     slotByWord.get(wordId)?.classList.add('filled');
+  }
+
+  // 拖动时底部只显示当前词的一行提示：图标 + 英文 + 中文
+  function showDragWord(wordId) {
+    const word = wordById.get(wordId);
+    if (!word) return;
+    $('img', dragWord).src = word.sticker;
+    $('b', dragWord).textContent = word.en;
+    $('small', dragWord).textContent = word.zh;
+    dragWord.classList.add('show');
+  }
+
+  function hideDragWord() {
+    dragWord.classList.remove('show');
+  }
+
+  function popSlot(wordId) {
+    const slot = slotByWord.get(wordId);
+    if (!slot) return;
+    slot.classList.remove('pop');
+    void slot.offsetWidth;
+    slot.classList.add('pop');
   }
 
   const STACK_ANGLES = [0, -6, 5, -9, 8, -4, 10, -7];
@@ -117,18 +295,35 @@ export function createUI(root, data, game, handlers) {
 
   function createHole(wordId, index) {
     const instance = wordById.get(wordId).instances[index];
-    const { chip, canvas } = createChip('hole');
-    paintCrop(canvas, instance);
+    const chip = document.createElement('span');
+    chip.className = 'chip hole';
     chip.style.left = `calc(${instance.x * 100}% - ${CHIP_PAD}px)`;
     chip.style.top = `calc(${instance.y * 100}% - ${CHIP_PAD}px)`;
     chip.style.width = `${instance.w * 100}%`;
     chip.style.height = `${instance.h * 100}%`;
+    if (data.svgScene) {
+      const el = sceneEl?.querySelector(instance.selector);
+      hideSceneEl(el);
+      chip.classList.add('hole-svg');
+      chip.restore = () => showSceneEl(el);
+    } else {
+      const canvas = document.createElement('canvas');
+      chip.append(canvas);
+      paintCrop(canvas, instance);
+    }
     holeLayer.append(chip);
     return chip;
   }
 
   function createDragChip(wordId, index) {
     const instance = wordById.get(wordId).instances[index];
+    const source = svgStickers.get(`${wordId}:${index}`);
+    if (data.svgScene && source) {
+      const canvas = copyCanvas(source);
+      canvas.className = 'drag-sticker object-sticker';
+      canvas.style.width = `${instance.w * stage.clientWidth}px`;
+      return canvas;
+    }
     const { chip, canvas } = createChip('drag-sticker');
     paintCrop(canvas, instance);
     chip.style.width = `${instance.w * stage.clientWidth}px`;
@@ -144,9 +339,16 @@ export function createUI(root, data, game, handlers) {
     const stack = slot.querySelector('.slot-stack');
     const badge = slot.querySelector('.slot-badge');
     const count = stack.children.length;
-    const sticker = document.createElement('canvas');
-    sticker.className = 'slot-sticker';
-    paintCrop(sticker, instance);
+    const source = svgStickers.get(`${wordId}:${index}`);
+    let sticker;
+    if (data.svgScene && source) {
+      sticker = copyCanvas(source);
+      sticker.className = 'slot-sticker object-sticker';
+    } else {
+      sticker = document.createElement('canvas');
+      sticker.className = 'slot-sticker';
+      paintCrop(sticker, instance);
+    }
     const [dx, dy] = STACK_OFFSETS[count % STACK_OFFSETS.length];
     const angle = STACK_ANGLES[count % STACK_ANGLES.length];
     const scale = Math.max(0.86, 1 - count * 0.04);
@@ -154,10 +356,23 @@ export function createUI(root, data, game, handlers) {
     sticker.style.zIndex = String(count + 1);
     stack.append(sticker);
     slot.classList.add('has-stack');
-    if (count + 1 >= word.instances.length) slot.classList.add('filled');
+    if (count + 1 >= word.instances.length) {
+      slot.classList.add('filled', 'complete');
+    }
     badge.textContent = String(count + 1);
     badge.hidden = false;
     return count + 1;
+  }
+
+  let wordCardKeys = null;
+
+  function clearOverlay() {
+    overlay.hidden = true;
+    overlay.innerHTML = '';
+    if (wordCardKeys) {
+      window.removeEventListener('keydown', wordCardKeys);
+      wordCardKeys = null;
+    }
   }
 
   function showWordCard(wordId) {
@@ -173,14 +388,23 @@ export function createUI(root, data, game, handlers) {
           <button class="done" type="button">我读好了</button>
         </div>
       </div>`;
-    $('.replay', overlay).addEventListener('click', () => playWord(wordId));
-    $('.done', overlay).addEventListener('click', () => handlers.onDone(wordId));
+    $('.replay', overlay).addEventListener('click', () => {
+      playTap();
+      playWord(wordId);
+    });
+    $('.done', overlay).addEventListener('click', () => {
+      playTap();
+      handlers.onDone(wordId);
+    });
+    // 空格等同学完：家长不必挪鼠标
+    wordCardKeys = event => {
+      if (event.code !== 'Space' && event.key !== ' ') return;
+      event.preventDefault();
+      clearOverlay();
+      handlers.onDone(wordId);
+    };
+    window.addEventListener('keydown', wordCardKeys);
     playWord(wordId);
-  }
-
-  function clearOverlay() {
-    overlay.hidden = true;
-    overlay.innerHTML = '';
   }
 
   function showReview(state) {
@@ -198,11 +422,14 @@ export function createUI(root, data, game, handlers) {
             </button>`).join('')}
         </div>
       </div>`;
-    $('.replay', overlay).addEventListener('click', () => playWord(current.target));
+    $('.replay', overlay).addEventListener('click', () => {
+      playTap();
+      playWord(current.target, { zh: false });
+    });
     for (const button of overlay.querySelectorAll('.choice')) {
       button.addEventListener('click', () => handlers.onChoice(button.dataset.word));
     }
-    playWordAfterCurrent(current.target);
+    playWordAfterCurrent(current.target, { zh: false });
   }
 
   function shakeChoice(wordId) {
@@ -213,11 +440,29 @@ export function createUI(root, data, game, handlers) {
     button.classList.add('shake');
   }
 
+  function flashChoice(wordId) {
+    const button = overlay.querySelector(`.choice[data-word="${wordId}"]`);
+    if (!button) return;
+    button.classList.add('correct');
+  }
+
   function showAlbum(state) {
     overlay.hidden = false;
+    const colors = ['#ff7a59', '#f7c948', '#7cc47f', '#5f9fd6', '#f19a94', '#cfe7dd'];
+    const confetti = Array.from({ length: 54 }, (_, index) => {
+      const left = (index * 37 + 11) % 100;
+      const delay = ((index * 53) % 900) / 1000;
+      const duration = 2.2 + ((index * 29) % 120) / 100;
+      const spin = 360 + ((index * 71) % 540);
+      const color = colors[index % colors.length];
+      return `<span style="left:${left}%;background:${color};--delay:${delay}s;--dur:${duration}s;--spin:${spin}deg"></span>`;
+    }).join('');
     overlay.innerHTML = `
+      <div class="confetti" aria-hidden="true">${confetti}</div>
+      <div class="cheer" aria-hidden="true">单词册集齐啦！</div>
       <div class="album" role="dialog" aria-modal="true">
-        <h2>全部收集完成</h2>
+        <button class="album-close" type="button" aria-label="关闭单词册">×</button>
+        <h2>我的单词册</h2>
         <div class="album-grid">
           ${state.words.map(word => `
             <button class="album-card" type="button" data-word="${word.id}">
@@ -229,15 +474,30 @@ export function createUI(root, data, game, handlers) {
         <button class="again" type="button">再玩一次</button>
       </div>`;
     for (const button of overlay.querySelectorAll('.album-card')) {
-      button.addEventListener('click', () => playWord(button.dataset.word));
+      button.addEventListener('click', () => {
+        playTap();
+        button.classList.remove('press');
+        void button.offsetWidth;
+        button.classList.add('press');
+        playWord(button.dataset.word);
+      });
+      button.addEventListener('animationend', () => button.classList.remove('press'));
     }
-    $('.again', overlay).addEventListener('click', () => handlers.onReset());
+    $('.album-close', overlay).addEventListener('click', () => {
+      playTap();
+      clearOverlay();
+      updateHud();
+    });
+    $('.again', overlay).addEventListener('click', () => {
+      playTap();
+      handlers.onReset();
+    });
   }
 
   function renderAll() {
     clearOverlay();
     for (const slot of slots) {
-      slot.classList.remove('filled', 'has-stack');
+      slot.classList.remove('filled', 'has-stack', 'complete', 'pop');
       slot.querySelector('.slot-stack').innerHTML = '';
       const badge = slot.querySelector('.slot-badge');
       badge.hidden = true;
@@ -247,12 +507,23 @@ export function createUI(root, data, game, handlers) {
       hotspot.disabled = false;
       hotspot.classList.remove('picked');
     }
+    for (const el of hiddenEls) el.style.visibility = '';
+    hiddenEls.clear();
     holeLayer.innerHTML = '';
     stickerLayer.innerHTML = '';
     updateHud();
   }
 
-  $('.reset', root).addEventListener('click', () => handlers.onReset());
+  albumOpen.addEventListener('click', () => {
+    playTap();
+    showAlbum(game);
+  });
+
+  // 「重来」要与「单词册」按钮区分开，避免 querySelector 选中第一个 .reset
+  $('.reset:not(.album-open)', root).addEventListener('click', () => {
+    playTap();
+    handlers.onReset();
+  });
   updateHud();
 
   return {
@@ -265,6 +536,9 @@ export function createUI(root, data, game, handlers) {
     slots,
     updateHud,
     markCollected,
+    showDragWord,
+    hideDragWord,
+    popSlot,
     addPeel,
     createHole,
     createDragChip,
@@ -272,6 +546,7 @@ export function createUI(root, data, game, handlers) {
     clearOverlay,
     showReview,
     shakeChoice,
+    flashChoice,
     showAlbum,
     renderAll,
   };
