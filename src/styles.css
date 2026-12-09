@@ -126,6 +126,12 @@ body {
   border-radius: 16px;
   background: var(--paper);
   cursor: pointer;
+  transition: transform 160ms ease, border-color 160ms ease;
+}
+
+.slot.near {
+  transform: scale(1.05);
+  border-color: var(--accent);
 }
 
 .slot img {

@@ -63,12 +63,12 @@ attachDrag({
     if (!result.ok) return;
     ui.markCollected(wordId);
     ui.showWordCard(wordId);
-    save();
   },
   onWrong: () => {},
 });
 
 for (const wordId of game.collected) ui.markCollected(wordId);
+ui.updateHud();
 if (game.phase === 'review') ui.showReview(game);
 
 document.body.classList.toggle('debug', debug);

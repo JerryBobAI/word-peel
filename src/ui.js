@@ -69,7 +69,6 @@ export function createUI(root, data, game, handlers) {
       hotspot.disabled = true;
       if (!hotspot.classList.contains('picked')) hotspot.classList.add('spent');
     }
-    updateHud();
   }
 
   function showWordCard(wordId) {

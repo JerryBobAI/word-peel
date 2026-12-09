@@ -1,5 +1,13 @@
 export function attachDrag({ ui, game, onCollect, onWrong }) {
   let drag = null;
+  let nearSlot = null;
+
+  function setNear(slot) {
+    if (nearSlot === slot) return;
+    if (nearSlot) nearSlot.classList.remove('near');
+    nearSlot = slot && !slot.classList.contains('filled') ? slot : null;
+    if (nearSlot) nearSlot.classList.add('near');
+  }
 
   ui.stage.addEventListener('pointerdown', event => {
     if (drag) return;
@@ -50,6 +58,7 @@ export function attachDrag({ ui, game, onCollect, onWrong }) {
   function onMove(event) {
     if (!drag || event.pointerId !== drag.pointerId) return;
     move(event.clientX, event.clientY);
+    setNear(document.elementFromPoint(event.clientX, event.clientY)?.closest('.slot') ?? null);
   }
 
   function cleanup() {
@@ -72,6 +81,7 @@ export function attachDrag({ ui, game, onCollect, onWrong }) {
     const { wordId, hotspot, hole, sticker } = drag;
     drag = null;
     release(event.pointerId);
+    setNear(null);
 
     const slot = document.elementFromPoint(event.clientX, event.clientY)?.closest('.slot');
     if (slot && slot.dataset.word === wordId) {
@@ -85,8 +95,14 @@ export function attachDrag({ ui, game, onCollect, onWrong }) {
       return;
     }
 
-    sticker.remove();
-    hole.remove();
+    const rect = hole.getBoundingClientRect();
+    sticker.style.transition = 'transform 200ms ease, opacity 200ms ease';
+    sticker.style.transform = `translate(${rect.left + rect.width / 2}px, ${rect.top + rect.height / 2}px) translate(-50%, -50%) scale(0.85)`;
+    sticker.style.opacity = '0';
+    setTimeout(() => {
+      sticker.remove();
+      hole.remove();
+    }, 220);
     hotspot.classList.remove('picked');
     if (slot) {
       slot.classList.remove('shake');
@@ -103,6 +119,7 @@ export function attachDrag({ ui, game, onCollect, onWrong }) {
     const { hotspot, hole, sticker } = drag;
     drag = null;
     release(event.pointerId);
+    setNear(null);
     sticker.remove();
     hole.remove();
     hotspot.classList.remove('picked');

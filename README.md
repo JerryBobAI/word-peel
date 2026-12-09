@@ -12,6 +12,7 @@ node tests/render-smoke.mjs
 node tests/drag-smoke.mjs
 node tests/naming-smoke.mjs
 node tests/flow-smoke.mjs
+node tests/restore-smoke.mjs
 ```
 
 打开 `http://127.0.0.1:<port>/?debug=1` 可看到全部热点框，并把状态挂到 `window.__sceneWords` 供调试。
