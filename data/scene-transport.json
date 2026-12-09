@@ -1,0 +1,216 @@
+{
+  "id": "transport",
+  "title": "马路",
+  "image": "./assets/scenes/transport.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "bike",
+      "zh": "自行车",
+      "id": "bike",
+      "sticker": "assets/stickers-l1/bike.svg",
+      "audio": "assets/audio-l1/bike.mp3",
+      "audioZh": "assets/audio-l1/bike-zh.mp3",
+      "instances": [
+        {
+          "x": 0.04283,
+          "y": 0.63044,
+          "w": 0.106,
+          "h": 0.09467,
+          "selector": "#w-bike > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "boat",
+      "zh": "小船",
+      "id": "boat",
+      "sticker": "assets/stickers-l1/boat.svg",
+      "audio": "assets/audio-l1/boat.mp3",
+      "audioZh": "assets/audio-l1/boat-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2135,
+          "y": 0.63511,
+          "w": 0.098,
+          "h": 0.08533,
+          "selector": "#w-boat > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "ship",
+      "zh": "轮船",
+      "id": "ship",
+      "sticker": "assets/stickers-l1/ship.svg",
+      "audio": "assets/audio-l1/ship.mp3",
+      "audioZh": "assets/audio-l1/ship-zh.mp3",
+      "instances": [
+        {
+          "x": 0.37367,
+          "y": 0.63044,
+          "w": 0.111,
+          "h": 0.09467,
+          "selector": "#w-ship > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "motorcycle",
+      "zh": "摩托车",
+      "id": "motorcycle",
+      "sticker": "assets/stickers-l1/motorcycle.svg",
+      "audio": "assets/audio-l1/motorcycle.mp3",
+      "audioZh": "assets/audio-l1/motorcycle-zh.mp3",
+      "instances": [
+        {
+          "x": 0.54433,
+          "y": 0.63378,
+          "w": 0.103,
+          "h": 0.088,
+          "selector": "#w-motorcycle > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "subway",
+      "zh": "地铁",
+      "id": "subway",
+      "sticker": "assets/stickers-l1/subway.svg",
+      "audio": "assets/audio-l1/subway.mp3",
+      "audioZh": "assets/audio-l1/subway-zh.mp3",
+      "instances": [
+        {
+          "x": 0.708,
+          "y": 0.62911,
+          "w": 0.109,
+          "h": 0.09733,
+          "selector": "#w-subway > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "van",
+      "zh": "面包车",
+      "id": "van",
+      "sticker": "assets/stickers-l1/van.svg",
+      "audio": "assets/audio-l1/van.mp3",
+      "audioZh": "assets/audio-l1/van-zh.mp3",
+      "instances": [
+        {
+          "x": 0.87717,
+          "y": 0.63511,
+          "w": 0.104,
+          "h": 0.08533,
+          "selector": "#w-van > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "jeep",
+      "zh": "吉普车",
+      "id": "jeep",
+      "sticker": "assets/stickers-l1/jeep.svg",
+      "audio": "assets/audio-l1/jeep.mp3",
+      "audioZh": "assets/audio-l1/jeep-zh.mp3",
+      "instances": [
+        {
+          "x": 0.03403,
+          "y": 0.82818,
+          "w": 0.1236,
+          "h": 0.0992,
+          "selector": "#w-jeep > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "ambulance",
+      "zh": "救护车",
+      "id": "ambulance",
+      "sticker": "assets/stickers-l1/ambulance.svg",
+      "audio": "assets/audio-l1/ambulance.mp3",
+      "audioZh": "assets/audio-l1/ambulance-zh.mp3",
+      "instances": [
+        {
+          "x": 0.1977,
+          "y": 0.82338,
+          "w": 0.1296,
+          "h": 0.1088,
+          "selector": "#w-ambulance > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "firetruck",
+      "zh": "消防车",
+      "id": "firetruck",
+      "sticker": "assets/stickers-l1/firetruck.svg",
+      "audio": "assets/audio-l1/firetruck.mp3",
+      "audioZh": "assets/audio-l1/firetruck-zh.mp3",
+      "instances": [
+        {
+          "x": 0.36077,
+          "y": 0.81858,
+          "w": 0.1368,
+          "h": 0.1184,
+          "selector": "#w-firetruck > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "scooter",
+      "zh": "滑板车",
+      "id": "scooter",
+      "sticker": "assets/stickers-l1/scooter.svg",
+      "audio": "assets/audio-l1/scooter.mp3",
+      "audioZh": "assets/audio-l1/scooter-zh.mp3",
+      "instances": [
+        {
+          "x": 0.54723,
+          "y": 0.82258,
+          "w": 0.0972,
+          "h": 0.1104,
+          "selector": "#w-scooter > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "tram",
+      "zh": "有轨电车",
+      "id": "tram",
+      "sticker": "assets/stickers-l1/tram.svg",
+      "audio": "assets/audio-l1/tram.mp3",
+      "audioZh": "assets/audio-l1/tram-zh.mp3",
+      "instances": [
+        {
+          "x": 0.6941,
+          "y": 0.81698,
+          "w": 0.1368,
+          "h": 0.1216,
+          "selector": "#w-tram > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "sled",
+      "zh": "雪橇",
+      "id": "sled",
+      "sticker": "assets/stickers-l1/sled.svg",
+      "audio": "assets/audio-l1/sled.mp3",
+      "audioZh": "assets/audio-l1/sled-zh.mp3",
+      "instances": [
+        {
+          "x": 0.87277,
+          "y": 0.83298,
+          "w": 0.1128,
+          "h": 0.0896,
+          "selector": "#w-sled > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

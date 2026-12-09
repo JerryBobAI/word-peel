@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <title>马路 · 单词贴贴</title>
+  <defs>
+    <clipPath id="frame"><rect x="2" y="2" width="1196" height="896" rx="32"/></clipPath>
+    <g id="sym-bike">
+      <circle cx="52" cy="106" r="30" fill="none" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="160" cy="106" r="30" fill="none" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="52" cy="106" r="6" fill="#8a9aa0" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="160" cy="106" r="6" fill="#8a9aa0" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M52 106 L84 52 L130 52 M84 52 L110 106 L52 106 M110 106 L130 52 M130 52 L160 106" fill="none"  stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke="#4fb3a5"/>
+      <path d="M72 44 L96 44" fill="none"  stroke-width="8" stroke-linejoin="round" stroke-linecap="round" stroke="#3f4a52"/>
+      <path d="M130 52 L124 36 L140 36" fill="none" stroke="#3f4a52" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="100" cy="106" r="8" fill="#e2b02f" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-boat">
+      <path d="M100 92 L100 14" fill="none" stroke="#3f4a52" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M104 18 L104 86 L162 86 Z" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M96 30 L96 86 L58 86 Z" fill="#fbf6ea" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M22 92 L176 92 L152 118 L46 118 Z" fill="#e8574f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M44 100 L154 100" stroke="#fbf6ea" stroke-width="4" opacity="0.8"/></g>
+    <g id="sym-ship">
+      <path d="M14 84 L206 84 L182 126 L38 126 Z" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M14 84 L206 84 L198 96 L22 96 Z" fill="#fbf6ea"/>
+      <rect x="56" y="42" width="88" height="42" rx="5" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="76" cy="63" r="6" fill="#d9f1fb" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="100" cy="63" r="6" fill="#d9f1fb" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="124" cy="63" r="6" fill="#d9f1fb" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="146" y="18" width="26" height="24" rx="4" fill="#e8574f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="146" y="18" width="26" height="7" fill="#3e4a54"/>
+      <circle cx="160" cy="10" r="5" fill="#b9c4cc" opacity="0.6"/></g>
+    <g id="sym-motorcycle">
+      <circle cx="46" cy="104" r="28" fill="none" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="166" cy="104" r="28" fill="none" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="46" cy="104" r="6" fill="#8a9aa0" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="166" cy="104" r="6" fill="#8a9aa0" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M46 104 L86 68 L126 68 L166 104 M86 68 L118 104 L166 104" fill="none"  stroke-width="10" stroke-linejoin="round" stroke-linecap="round" stroke="#3f4a52"/>
+      <ellipse cx="106" cy="62" rx="30" ry="14" fill="#e8574f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="104" cy="90" r="13" fill="#8a9aa0" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M120 50 L152 50 Q162 50 162 60" fill="none"  stroke-width="10" stroke-linejoin="round" stroke-linecap="round" stroke="#3f4a52"/>
+      <path d="M166 104 L144 64" fill="none" stroke="#3f4a52" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M140 60 L152 42 L168 42" fill="none" stroke="#3f4a52" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M62 98 L112 102" fill="none"  stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke="#8a9aa0"/></g>
+    <g id="sym-subway">
+      <rect x="26" y="26" width="166" height="88" rx="18" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="42" y="40" width="58" height="34" rx="6" fill="#d9f1fb" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="112" y="40" width="30" height="62" fill="#a9dcf2" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="152" y="40" width="26" height="34" rx="5" fill="#d9f1fb" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="38" cy="96" r="5" fill="#f7c948" stroke="#3f4a52" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="180" cy="96" r="5" fill="#f7c948" stroke="#3f4a52" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M18 128 L200 128" stroke="#8a9aa0" stroke-width="6" stroke-linecap="round"/>
+      <path d="M26 114 L26 128 M192 114 L192 128" fill="none" stroke="#3f4a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-van">
+      <path d="M20 104 L20 62 Q20 44 40 44 L128 44 L128 104 Z" fill="#a9dcf2" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M128 44 L160 44 Q184 44 188 70 L188 104 L128 104 Z" fill="#a9dcf2" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="136" y="52" width="34" height="24" rx="4" fill="#d9f1fb" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M36 60 L120 60" stroke="#ffffff" stroke-width="4" opacity="0.8"/>
+      <circle cx="62" cy="104" r="16" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="62" cy="104" r="6" fill="#b9c4cc"/>
+      <circle cx="156" cy="104" r="16" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="156" cy="104" r="6" fill="#b9c4cc"/></g>
+    <g id="sym-jeep">
+      <path d="M18 100 L18 66 Q18 52 34 52 L88 52 L98 38 L152 38 Q166 38 170 54 L186 58 Q194 62 194 76 L194 100 Z" fill="#6f8f5f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="102" y="44" width="36" height="24" rx="3" fill="#d9f1fb" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M52 52 L52 96 M88 52 L88 96" stroke="#3f4a52" stroke-width="4" opacity="0.5"/>
+      <circle cx="56" cy="100" r="18" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="56" cy="100" r="7" fill="#b9c4cc"/>
+      <circle cx="158" cy="100" r="18" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="158" cy="100" r="7" fill="#b9c4cc"/>
+      <circle cx="26" cy="76" r="11" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="26" cy="76" r="4.4" fill="#b9c4cc"/></g>
+    <g id="sym-ambulance">
+      <path d="M18 106 L18 62 Q18 48 36 48 L134 48 L134 106 Z" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M134 48 L162 48 Q186 48 190 74 L190 106 L134 106 Z" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="140" y="56" width="34" height="24" rx="4" fill="#d9f1fb" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M24 84 L188 84" stroke="#e8574f" stroke-width="8" opacity="0.9"/>
+      <path d="M62 62 L62 80 M54 71 L70 71" stroke="#e8574f" stroke-width="7" stroke-linecap="round"/>
+      <rect x="72" y="36" width="36" height="10" rx="4" fill="#e8574f" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="60" cy="106" r="17" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="60" cy="106" r="6" fill="#b9c4cc"/>
+      <circle cx="158" cy="106" r="17" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="158" cy="106" r="6" fill="#b9c4cc"/></g>
+    <g id="sym-firetruck">
+      <path d="M18 112 L18 56 Q18 44 32 44 L124 44 L124 112 Z" fill="#e8574f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M124 56 L160 56 Q188 56 192 84 L192 112 L124 112 Z" fill="#e8574f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="132" y="64" width="36" height="24" rx="4" fill="#d9f1fb" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M30 92 L186 92" stroke="#fbf6ea" stroke-width="5" opacity="0.85"/>
+      <path d="M60 50 L156 22" stroke="#8a9aa0" stroke-width="7" stroke-linecap="round"/>
+      <path d="M60 50 L156 22" stroke="#b9c4cc" stroke-width="3" stroke-dasharray="8 7"/>
+      <rect x="74" y="32" width="34" height="9" rx="4" fill="#f7c948" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="58" cy="112" r="18" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="58" cy="112" r="7" fill="#b9c4cc"/>
+      <circle cx="160" cy="112" r="18" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="160" cy="112" r="7" fill="#b9c4cc"/></g>
+    <g id="sym-scooter">
+      <circle cx="40" cy="108" r="15" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="126" cy="108" r="15" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="40" cy="108" r="4.4" fill="#8a9aa0"/>
+      <circle cx="126" cy="108" r="4.4" fill="#8a9aa0"/>
+      <rect x="26" y="98" width="86" height="9" rx="4" fill="#4fb3a5" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M118 108 L128 32" fill="none" stroke="#4fb3a5" stroke-width="9" stroke-linecap="round"/>
+      <path d="M112 32 L146 32" fill="none" stroke="#4fb3a5" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="114" cy="32" r="5" fill="#3f4a52"/>
+      <circle cx="144" cy="32" r="5" fill="#3f4a52"/></g>
+    <g id="sym-tram">
+      <path d="M100 44 L112 20 L138 20 L150 44" fill="none" stroke="#3f4a52" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="24" y="44" width="180" height="78" rx="16" fill="#f7c948" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="40" y="56" width="40" height="28" rx="4" fill="#d9f1fb" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="94" y="56" width="40" height="28" rx="4" fill="#d9f1fb" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="148" y="56" width="40" height="28" rx="4" fill="#d9f1fb" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="40" cy="106" r="5" fill="#ffffff" opacity="0.9"/>
+      <circle cx="188" cy="106" r="5" fill="#ffffff" opacity="0.9"/>
+      <circle cx="62" cy="130" r="10" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="166" cy="130" r="10" fill="#3e4a54" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M16 144 L212 144" stroke="#8a9aa0" stroke-width="5" stroke-linecap="round"/></g>
+    <g id="sym-sled">
+      <path d="M18 92 L158 92 Q182 92 182 70" fill="none" stroke="#8a9aa0" stroke-width="7" stroke-linecap="round"/>
+      <path d="M18 108 L158 108 Q192 108 192 78" fill="none" stroke="#8a9aa0" stroke-width="7" stroke-linecap="round"/>
+      <rect x="42" y="62" width="116" height="14" rx="5" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M54 76 L48 92 M92 76 L92 92 M130 76 L136 92" fill="none" stroke="#8a6b4f" stroke-width="5"/>
+      <path d="M52 69 L148 69" stroke="#3f4a52" stroke-width="2.2" opacity="0.35"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    
+      <rect width="1200" height="900" fill="url(#bgSky)"/>
+      
+      
+      <path d="M0 560 Q300 530 600 560 T1200 560 L1200 900 L0 900 Z" fill="#cdd6c9"/>
+        <g stroke="#3f4a52" stroke-width="2.6">
+          <rect x="30" y="352" width="130" height="208" fill="#cdd9e2"/>
+          <rect x="176" y="292" width="104" height="268" fill="#bacbd8"/>
+          <rect x="296" y="392" width="120" height="168" fill="#d6e0e6"/>
+          <rect x="432" y="326" width="112" height="234" fill="#c2d1db"/>
+          <rect x="560" y="282" width="96" height="278" fill="#b4c7d4"/>
+          <rect x="672" y="368" width="128" height="192" fill="#cedae2"/>
+          <rect x="816" y="300" width="106" height="260" fill="#bccdd9"/>
+          <rect x="938" y="356" width="118" height="204" fill="#d2dce3"/>
+          <rect x="1072" y="316" width="98" height="244" fill="#c0d0da"/>
+        </g>
+        <g fill="#d9f1fb" opacity="0.75">
+          <rect x="48" y="330" width="26" height="34" rx="3"/><rect x="176" y="374" width="26" height="34" rx="3"/><rect x="304" y="418" width="26" height="34" rx="3"/><rect x="432" y="330" width="26" height="34" rx="3"/><rect x="560" y="374" width="26" height="34" rx="3"/><rect x="688" y="418" width="26" height="34" rx="3"/><rect x="816" y="330" width="26" height="34" rx="3"/><rect x="944" y="374" width="26" height="34" rx="3"/><rect x="1072" y="418" width="26" height="34" rx="3"/>
+        </g>
+        <rect y="560" width="1200" height="26" fill="#e3ddce"/>
+        <rect y="586" width="1200" height="314" fill="#8f9aa0"/>
+        <path d="M0 586 L1200 586" stroke="#ffffff" stroke-width="5" opacity="0.55"/>
+        <g stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity="0.75">
+          <path d="M60 696 L160 696"/><path d="M260 696 L360 696"/><path d="M460 696 L560 696"/><path d="M660 696 L760 696"/><path d="M860 696 L960 696"/><path d="M1060 696 L1160 696"/>
+        </g>
+        <g stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity="0.55">
+          <path d="M180 862 L280 862"/><path d="M380 862 L480 862"/><path d="M580 862 L680 862"/><path d="M780 862 L880 862"/><path d="M980 862 L1080 862"/>
+        </g>
+    
+      <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#d3e8f6"/><stop offset="1" stop-color="#eef6fb"/>
+      </linearGradient>
+    
+    <g id="w-bike"><use href="#sym-bike" transform="translate(115 610) rotate(0) scale(0.6) translate(-106 -71)"/></g>
+    <g id="w-boat"><use href="#sym-boat" transform="translate(315 610) rotate(0) scale(0.6) translate(-98 -64)"/></g>
+    <g id="w-ship"><use href="#sym-ship" transform="translate(515 610) rotate(0) scale(0.6) translate(-111 -71)"/></g>
+    <g id="w-motorcycle"><use href="#sym-motorcycle" transform="translate(715 610) rotate(0) scale(0.6) translate(-103 -66)"/></g>
+    <g id="w-subway"><use href="#sym-subway" transform="translate(915 610) rotate(0) scale(0.6) translate(-109 -73)"/></g>
+    <g id="w-van"><use href="#sym-van" transform="translate(1115 610) rotate(0) scale(0.6) translate(-104 -64)"/></g>
+    <g id="w-jeep"><use href="#sym-jeep" transform="translate(115 790) rotate(0) scale(0.72) translate(-103 -62)"/></g>
+    <g id="w-ambulance"><use href="#sym-ambulance" transform="translate(315 790) rotate(0) scale(0.72) translate(-108 -68)"/></g>
+    <g id="w-firetruck"><use href="#sym-firetruck" transform="translate(515 790) rotate(0) scale(0.72) translate(-114 -74)"/></g>
+    <g id="w-scooter"><use href="#sym-scooter" transform="translate(715 790) rotate(0) scale(0.72) translate(-81 -69)"/></g>
+    <g id="w-tram"><use href="#sym-tram" transform="translate(915 790) rotate(0) scale(0.72) translate(-114 -76)"/></g>
+    <g id="w-sled"><use href="#sym-sled" transform="translate(1115 790) rotate(0) scale(0.72) translate(-94 -56)"/></g>
+  </g>
+</svg>

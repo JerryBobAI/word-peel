@@ -547,4 +547,84 @@ export const BACKGROUNDS = {
         <g fill="${C.white}" opacity="0.55"><ellipse cx="940" cy="190" rx="60" ry="20"/><ellipse cx="992" cy="180" rx="44" ry="16"/></g>`,
     };
   },
+
+  transport: () => {
+    const base = outdoorBase({ skyTop: '#d3e8f6', skyBottom: '#eef6fb', horizon: 560, ground: '#cdd6c9', hill: false, sun: false });
+    return {
+      defs: base.defs,
+      body: base.body + `
+        <g stroke="${ink}" stroke-width="2.6">
+          <rect x="30" y="352" width="130" height="208" fill="#cdd9e2"/>
+          <rect x="176" y="292" width="104" height="268" fill="#bacbd8"/>
+          <rect x="296" y="392" width="120" height="168" fill="#d6e0e6"/>
+          <rect x="432" y="326" width="112" height="234" fill="#c2d1db"/>
+          <rect x="560" y="282" width="96" height="278" fill="#b4c7d4"/>
+          <rect x="672" y="368" width="128" height="192" fill="#cedae2"/>
+          <rect x="816" y="300" width="106" height="260" fill="#bccdd9"/>
+          <rect x="938" y="356" width="118" height="204" fill="#d2dce3"/>
+          <rect x="1072" y="316" width="98" height="244" fill="#c0d0da"/>
+        </g>
+        <g fill="${C.bluePale}" opacity="0.75">
+          ${Array.from({ length: 9 }, (_, i) => {
+            const x = 30 + i * 128 + 18;
+            return `<rect x="${x}" y="${330 + (i % 3) * 44}" width="26" height="34" rx="3"/>`;
+          }).join('')}
+        </g>
+        <rect y="560" width="1200" height="26" fill="#e3ddce"/>
+        <rect y="586" width="1200" height="314" fill="#8f9aa0"/>
+        <path d="M0 586 L1200 586" stroke="${C.white}" stroke-width="5" opacity="0.55"/>
+        <g stroke="${C.white}" stroke-width="9" stroke-linecap="round" opacity="0.75">
+          ${Array.from({ length: 6 }, (_, i) => `<path d="M${60 + i * 200} 696 L${160 + i * 200} 696"/>`).join('')}
+        </g>
+        <g stroke="${C.white}" stroke-width="9" stroke-linecap="round" opacity="0.55">
+          ${Array.from({ length: 5 }, (_, i) => `<path d="M${180 + i * 200} 862 L${280 + i * 200} 862"/>`).join('')}
+        </g>`,
+    };
+  },
+
+  bedroom: id => ({
+    defs: '',
+    body: roomBase({ wall: '#f6eef7', floor: '#dcbf9c', base: '#c8a67d', y: 600 }) + windowArt({ x: 76, y: 92, w: 220, h: 170, id }) + `
+      <rect x="880" y="96" width="200" height="140" rx="12" fill="${C.cream}" stroke="${ink}" stroke-width="4"/>
+      <rect x="896" y="112" width="168" height="108" rx="6" fill="${C.bluePale}" opacity="0.8"/>
+      <circle cx="948" cy="166" r="22" fill="${C.yellow}"/>
+      <path d="M990 214 L1020 160 L1050 214 Z" fill="${C.green}" opacity="0.8"/>`,
+  }),
+
+  bathroom: () => ({
+    defs: '',
+    body: roomBase({ wall: '#e8f4f3', floor: '#dbe7e6', base: '#c4d5d4', y: 620 }) + `
+      <g stroke="${ink}" stroke-width="2.2" opacity="0.14">
+        ${Array.from({ length: 9 }, (_, i) => `<path d="M${i * 150} 0 L${i * 150} 604"/>`).join('')}
+        ${Array.from({ length: 5 }, (_, i) => `<path d="M0 ${110 + i * 120} L1200 ${110 + i * 120}"/>`).join('')}
+      </g>
+      <ellipse cx="600" cy="816" rx="360" ry="58" fill="${C.mint}" opacity="0.5"/>`,
+  }),
+
+  breakfast: id => ({
+    defs: '',
+    body: roomBase({ wall: '#fdf2dd', floor: '#e9cfa9', base: '#d6b587', y: 380 }) + windowArt({ x: 70, y: 76, w: 200, h: 148, id }) + `
+      <rect x="960" y="86" width="170" height="120" rx="10" fill="${C.cream}" stroke="${ink}" stroke-width="3.4" opacity="0.9"/>
+      <path d="M984 168 L1010 122 L1036 168 Z" fill="${C.green}" opacity="0.7"/>
+      <path d="M1046 172 Q1068 128 1096 168" fill="none" stroke="${C.orange}" stroke-width="5" opacity="0.7"/>
+      <rect y="380" width="1200" height="520" fill="#e9cfa9"/>
+      <g stroke="${C.brownDark}" stroke-width="3" opacity="0.22">
+        ${Array.from({ length: 8 }, (_, i) => `<path d="M0 ${436 + i * 62} L1200 ${436 + i * 62}"/>`).join('')}
+      </g>
+      <rect y="368" width="1200" height="18" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>`,
+  }),
+
+  drinks: id => ({
+    defs: '',
+    body: roomBase({ wall: '#e3f0e7', floor: '#d9c8a4', base: '#c8b38a', y: 380 }) + windowArt({ x: 66, y: 74, w: 190, h: 146, id }) + `
+      <rect x="860" y="70" width="250" height="170" rx="10" fill="#4b5d52" stroke="${ink}" stroke-width="4"/>
+      <g stroke="${C.cream}" stroke-width="4" opacity="0.7">
+        <path d="M896 106 L1074 106 M896 132 L1050 132 M896 158 L1074 158 M896 184 L1000 184"/>
+      </g>
+      <rect y="380" width="1200" height="520" fill="#dcc39c"/>
+      <g stroke="${C.brownDark}" stroke-width="3" opacity="0.22">
+        ${Array.from({ length: 8 }, (_, i) => `<path d="M0 ${436 + i * 62} L1200 ${436 + i * 62}"/>`).join('')}
+      </g>
+      <rect y="368" width="1200" height="18" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>`,
+  }),
 };
