@@ -151,6 +151,108 @@
           "selector": "#w-chopsticks > use:nth-of-type(2)"
         }
       ]
+    },
+    {
+      "en": "cup",
+      "zh": "杯子",
+      "id": "cup",
+      "sticker": "assets/stickers-l1/cup.svg",
+      "audio": "assets/audio-l1/cup.mp3",
+      "audioZh": "assets/audio-l1/cup-zh.mp3",
+      "instances": [
+        {
+          "x": 0.01667,
+          "y": 0.56667,
+          "w": 0.08333,
+          "h": 0.11111,
+          "selector": "#w-cup > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "pot",
+      "zh": "锅",
+      "id": "pot",
+      "sticker": "assets/stickers-l1/pot.svg",
+      "audio": "assets/audio-l1/pot.mp3",
+      "audioZh": "assets/audio-l1/pot-zh.mp3",
+      "instances": [
+        {
+          "x": 0.22708,
+          "y": 0.70667,
+          "w": 0.1125,
+          "h": 0.12,
+          "selector": "#w-pot > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "pan",
+      "zh": "平底锅",
+      "id": "pan",
+      "sticker": "assets/stickers-l1/pan.svg",
+      "audio": "assets/audio-l1/pan.mp3",
+      "audioZh": "assets/audio-l1/pan-zh.mp3",
+      "instances": [
+        {
+          "x": 0.51208,
+          "y": 0.72667,
+          "w": 0.1425,
+          "h": 0.08,
+          "selector": "#w-pan > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "kettle",
+      "zh": "水壶",
+      "id": "kettle",
+      "sticker": "assets/stickers-l1/kettle.svg",
+      "audio": "assets/audio-l1/kettle.mp3",
+      "audioZh": "assets/audio-l1/kettle-zh.mp3",
+      "instances": [
+        {
+          "x": 0.91208,
+          "y": 0.6975,
+          "w": 0.07583,
+          "h": 0.09389,
+          "selector": "#w-kettle > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "egg",
+      "zh": "鸡蛋",
+      "id": "egg",
+      "sticker": "assets/stickers-l1/egg.svg",
+      "audio": "assets/audio-l1/egg.mp3",
+      "audioZh": "assets/audio-l1/egg-zh.mp3",
+      "instances": [
+        {
+          "x": 0.69583,
+          "y": 0.70556,
+          "w": 0.075,
+          "h": 0.12222,
+          "selector": "#w-egg > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "bread",
+      "zh": "面包",
+      "id": "bread",
+      "sticker": "assets/stickers-l1/bread.svg",
+      "audio": "assets/audio-l1/bread.mp3",
+      "audioZh": "assets/audio-l1/bread-zh.mp3",
+      "instances": [
+        {
+          "x": 0.37333,
+          "y": 0.71667,
+          "w": 0.12,
+          "h": 0.1,
+          "selector": "#w-bread > use:nth-of-type(1)"
+        }
+      ]
     }
   ]
 }

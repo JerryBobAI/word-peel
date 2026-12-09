@@ -48,10 +48,10 @@
           "selector": "#w-salad > use:nth-of-type(1)"
         },
         {
-          "x": 0.87917,
-          "y": 0.79778,
-          "w": 0.10833,
-          "h": 0.11556,
+          "x": 0.89833,
+          "y": 0.876,
+          "w": 0.08667,
+          "h": 0.09244,
           "selector": "#w-salad > use:nth-of-type(2)"
         }
       ]
@@ -135,6 +135,108 @@
           "w": 0.0805,
           "h": 0.14467,
           "selector": "#w-juice > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "burger",
+      "zh": "汉堡",
+      "id": "burger",
+      "sticker": "assets/stickers-l1/burger.svg",
+      "audio": "assets/audio-l1/burger.mp3",
+      "audioZh": "assets/audio-l1/burger-zh.mp3",
+      "instances": [
+        {
+          "x": 0.06563,
+          "y": 0.81444,
+          "w": 0.11875,
+          "h": 0.12667,
+          "selector": "#w-burger > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "pizza",
+      "zh": "比萨",
+      "id": "pizza",
+      "sticker": "assets/stickers-l1/pizza.svg",
+      "audio": "assets/audio-l1/pizza.mp3",
+      "audioZh": "assets/audio-l1/pizza-zh.mp3",
+      "instances": [
+        {
+          "x": 0.75396,
+          "y": 0.82111,
+          "w": 0.09208,
+          "h": 0.11333,
+          "selector": "#w-pizza > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "milk",
+      "zh": "牛奶",
+      "id": "milk",
+      "sticker": "assets/stickers-l1/milk.svg",
+      "audio": "assets/audio-l1/milk.mp3",
+      "audioZh": "assets/audio-l1/milk-zh.mp3",
+      "instances": [
+        {
+          "x": 0.06667,
+          "y": 0.63444,
+          "w": 0.05,
+          "h": 0.08667,
+          "selector": "#w-milk > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "coffee",
+      "zh": "咖啡",
+      "id": "coffee",
+      "sticker": "assets/stickers-l1/coffee.svg",
+      "audio": "assets/audio-l1/coffee.mp3",
+      "audioZh": "assets/audio-l1/coffee-zh.mp3",
+      "instances": [
+        {
+          "x": 0.51271,
+          "y": 0.72556,
+          "w": 0.04125,
+          "h": 0.06,
+          "selector": "#w-coffee > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "cake",
+      "zh": "蛋糕",
+      "id": "cake",
+      "sticker": "assets/stickers-l1/cake.svg",
+      "audio": "assets/audio-l1/cake.mp3",
+      "audioZh": "assets/audio-l1/cake-zh.mp3",
+      "instances": [
+        {
+          "x": 0.89375,
+          "y": 0.73889,
+          "w": 0.0625,
+          "h": 0.07778,
+          "selector": "#w-cake > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "icecream",
+      "zh": "冰淇淋",
+      "id": "icecream",
+      "sticker": "assets/stickers-l1/icecream.svg",
+      "audio": "assets/audio-l1/icecream.mp3",
+      "audioZh": "assets/audio-l1/icecream-zh.mp3",
+      "instances": [
+        {
+          "x": 0.69583,
+          "y": 0.78611,
+          "w": 0.04167,
+          "h": 0.08333,
+          "selector": "#w-icecream > use:nth-of-type(1)"
         }
       ]
     }

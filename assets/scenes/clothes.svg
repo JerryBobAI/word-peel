@@ -43,6 +43,45 @@
       <circle cx="65" cy="54" r="2.6" fill="#8a9aa0"/>
       <circle cx="65" cy="72" r="2.6" fill="#8a9aa0"/>
       <circle cx="65" cy="90" r="2.6" fill="#8a9aa0"/></g>
+    <g id="sym-shoes">
+      <g>
+        <path d="M14 56 Q14 32 36 32 L58 32 L74 48 Q96 54 116 58 Q130 60 130 70 Q130 76 122 76 L22 76 Q14 76 14 68 Z" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M58 32 L66 46 M48 36 L56 48" stroke="#5f9fd6" stroke-width="3"/>
+        <path d="M96 60 L110 60 Q120 60 120 68 L88 68 Z" fill="#a9dcf2"/>
+        <path d="M88 76 L86 68 L94 68 L96 76 Z" fill="#3f4a52"/>
+      </g>
+      <g transform="translate(116 4)">
+        <path d="M14 56 Q14 32 36 32 L58 32 L74 48 Q96 54 116 58 Q130 60 130 70 Q130 76 122 76 L22 76 Q14 76 14 68 Z" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M58 32 L66 46 M48 36 L56 48" stroke="#5f9fd6" stroke-width="3"/>
+        <path d="M96 60 L110 60 Q120 60 120 68 L88 68 Z" fill="#a9dcf2"/>
+        <path d="M88 76 L86 68 L94 68 L96 76 Z" fill="#3f4a52"/>
+      </g></g>
+    <g id="sym-pants">
+      <path d="M30 8 L110 8 L112 34 L104 158 L72 158 L66 74 L58 158 L26 158 L18 34 Z" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M30 26 L110 26" stroke="#a9dcf2" stroke-width="3"/>
+      <path d="M72 36 L72 60" stroke="#f7c948" stroke-width="3" stroke-dasharray="5 5"/></g>
+    <g id="sym-boots">
+      <g>
+        <path d="M22 20 L62 20 L62 108 L96 108 Q108 108 108 122 Q108 138 90 138 L26 138 Q18 138 18 128 L18 30 Q18 20 22 20 Z" fill="#a9744f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M18 116 L108 116 L108 128 Q108 138 90 138 L26 138 Q18 138 18 128 Z" fill="#8a6b4f"/>
+        <path d="M28 56 L58 56" stroke="#e2b02f" stroke-width="4" stroke-linecap="round"/>
+        <path d="M28 70 L58 70" stroke="#e2b02f" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(112 0)">
+        <path d="M22 20 L62 20 L62 108 L96 108 Q108 108 108 122 Q108 138 90 138 L26 138 Q18 138 18 128 L18 30 Q18 20 22 20 Z" fill="#a9744f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M18 116 L108 116 L108 128 Q108 138 90 138 L26 138 Q18 138 18 128 Z" fill="#8a6b4f"/>
+        <path d="M28 56 L58 56" stroke="#e2b02f" stroke-width="4" stroke-linecap="round"/>
+        <path d="M28 70 L58 70" stroke="#e2b02f" stroke-width="4" stroke-linecap="round"/>
+      </g></g>
+    <g id="sym-gloves">
+      <g>
+        <path d="M20 54 L20 36 Q20 24 32 24 Q44 24 44 36 L44 52 L48 22 Q48 12 58 12 Q68 12 68 22 L68 52 L72 28 Q72 18 82 18 Q92 18 92 28 L92 56 L96 44 Q96 34 106 34 Q114 34 114 44 L114 76 Q114 112 88 120 L54 120 Q28 116 20 86 Z" fill="#f19a94" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="24" y="112" width="70" height="22" rx="8" fill="#ffffff" stroke="#3f4a52" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(88 2)">
+        <path d="M20 54 L20 36 Q20 24 32 24 Q44 24 44 36 L44 52 L48 22 Q48 12 58 12 Q68 12 68 22 L68 52 L72 28 Q72 18 82 18 Q92 18 92 28 L92 56 L96 44 Q96 34 106 34 Q114 34 114 44 L114 76 Q114 112 88 120 L54 120 Q28 116 20 86 Z" fill="#f19a94" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="24" y="112" width="70" height="22" rx="8" fill="#ffffff" stroke="#3f4a52" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+      </g></g>
   </defs>
   <g clip-path="url(#frame)">
     
@@ -63,5 +102,9 @@
     <g id="w-sock"><use href="#sym-sock" transform="translate(600 760) rotate(0) scale(1.4) translate(-35 -55)"/></g>
     <g id="w-jacket"><use href="#sym-jacket" transform="translate(880 740) rotate(0) scale(1.2) translate(-65 -70)"/></g>
     <g id="w-shirt"><use href="#sym-shirt" transform="translate(1080 730) rotate(0) scale(1.1) translate(-65 -65)"/></g>
+    <g id="w-shoes"><use href="#sym-shoes" transform="translate(150 560) rotate(0) scale(0.75) translate(-125 -40)"/></g>
+    <g id="w-pants"><use href="#sym-pants" transform="translate(400 740) rotate(0) scale(0.7) translate(-70 -85)"/></g>
+    <g id="w-boots"><use href="#sym-boots" transform="translate(720 720) rotate(0) scale(0.6) translate(-115 -75)"/></g>
+    <g id="w-gloves"><use href="#sym-gloves" transform="translate(1000 560) rotate(0) scale(0.8) translate(-105 -75)"/></g>
   </g>
 </svg>

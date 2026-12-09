@@ -44,6 +44,24 @@
       <path d="M40 34 Q30 10 40 0 Q54 10 50 36 M50 34 Q58 8 70 4 Q76 20 58 40 M34 36 Q18 16 22 4 Q38 12 42 32" fill="#7cc47f" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
       <path d="M54 28 L34 100 Q32 112 46 112 Q60 112 58 100 L66 30 Z" fill="#f19a42" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
       <path d="M48 48 L52 58 M42 68 L48 76 M40 86 L46 92"  stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke="#e2b02f"/></g>
+    <g id="sym-rice">
+      <path d="M24 34 Q22 20 32 20 L78 20 Q88 20 86 34 L92 108 Q94 122 80 122 L30 122 Q16 122 18 108 Z" fill="#fbf6ea" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M28 34 L82 34 L86 52 L24 52 Z" fill="#e2b02f"/>
+      <path d="M32 74 Q48 66 64 74 M32 90 Q48 82 64 90 M46 106 Q60 98 74 106" fill="none" stroke="#a9744f" stroke-width="3" stroke-linecap="round" opacity="0.7"/></g>
+    <g id="sym-dumpling">
+      <path d="M12 66 Q14 24 65 22 Q116 24 118 66 Q118 86 92 88 L38 88 Q12 86 12 66 Z" fill="#fbf6ea" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M24 46 Q34 40 40 48 Q48 38 58 48 Q66 38 76 48 Q84 40 94 48 Q102 40 106 48" fill="none" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="65" cy="92" rx="40" ry="5" fill="#4f8f5f" opacity="0.2"/></g>
+    <g id="sym-tofu">
+      <path d="M18 52 L66 24 L112 46 L112 84 L64 110 L18 88 Z" fill="#fbf6ea" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M18 52 L64 76 L112 46" fill="none" stroke="#b9c4cc" stroke-width="2.4" opacity="0.75"/>
+      <path d="M64 76 L64 110" fill="none" stroke="#b9c4cc" stroke-width="2.4" opacity="0.75"/>
+      <ellipse cx="52" cy="42" rx="7" ry="3.5" fill="#7cc47f" opacity="0.85"/>
+      <ellipse cx="86" cy="54" rx="6" ry="3" fill="#7cc47f" opacity="0.85"/></g>
+    <g id="sym-springroll">
+      <rect x="14" y="30" width="122" height="34" rx="17" fill="#e2b02f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M32 36 L28 58 M52 34 L48 58 M72 34 L68 58 M92 34 L88 58 M112 34 L108 58" stroke="#a9744f" stroke-width="2.4"/>
+      <path d="M22 40 Q30 34 42 34" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.7"/></g>
   </defs>
   <g clip-path="url(#frame)">
     
@@ -79,5 +97,9 @@
       <use href="#sym-potato" transform="translate(330 500) rotate(0) scale(1.15) translate(-58 -42)"/></g>
     <g id="w-carrot"><use href="#sym-carrot" transform="translate(800 490) rotate(0) scale(1.15) translate(-54 -64)"/>
       <use href="#sym-carrot" transform="translate(220 500) rotate(0) scale(1.15) translate(-54 -64)"/></g>
+    <g id="w-rice"><use href="#sym-rice" transform="translate(100 650) rotate(0) scale(0.8) translate(-55 -65)"/></g>
+    <g id="w-dumpling"><use href="#sym-dumpling" transform="translate(920 800) rotate(0) scale(0.8) translate(-65 -50)"/></g>
+    <g id="w-tofu"><use href="#sym-tofu" transform="translate(620 760) rotate(0) scale(0.6) translate(-65 -55)"/></g>
+    <g id="w-springroll"><use href="#sym-springroll" transform="translate(620 860) rotate(0) scale(0.55) translate(-75 -45)"/></g>
   </g>
 </svg>

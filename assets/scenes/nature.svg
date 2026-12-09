@@ -48,6 +48,23 @@
       <path d="M38 58 Q36 38 26 26 Q18 44 30 58" fill="#4f8f5f" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
       <path d="M18 62 L72 62 L66 104 L24 104 Z" fill="#c47a4e" stroke="#3f4a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
       <rect x="14" y="58" width="62" height="10" rx="5" fill="#a9744f" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-river">
+      <path d="M6 24 Q60 10 100 30 Q150 54 194 40 L194 84 Q150 98 100 76 Q60 54 6 68 Z" fill="#a9dcf2" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M28 42 Q54 36 74 46 M118 54 Q142 62 168 56 M40 58 Q60 54 74 60" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round" opacity="0.9"/></g>
+    <g id="sym-rock">
+      <path d="M14 82 Q8 54 36 36 Q58 16 88 22 Q124 26 136 58 Q144 80 124 86 Z" fill="#b9c4cc" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M52 38 Q66 48 60 62 M96 32 Q88 46 98 58" fill="none" stroke="#8a9aa0" stroke-width="3" stroke-linecap="round"/>
+      <path d="M32 72 Q56 78 80 72" fill="none" stroke="#8a9aa0" stroke-width="2.6" stroke-linecap="round" opacity="0.7"/></g>
+    <g id="sym-sky">
+      <circle cx="132" cy="40" r="24" fill="#f7c948" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M168 20 L178 16 M164 58 L176 62" fill="none" stroke="#f7c948" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M18 78 Q18 56 42 56 Q46 36 72 36 Q98 36 104 56 Q130 56 130 78 Z" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-butterfly">
+      <path d="M72 46 Q40 6 20 24 Q4 42 30 62 Q8 72 20 92 Q34 112 62 92 Z" fill="#f19a42" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M78 46 Q110 6 130 24 Q146 42 120 62 Q142 72 130 92 Q116 112 88 92 Z" fill="#f19a42" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="42" cy="38" r="6" fill="#f7c948"/><circle cx="108" cy="38" r="6" fill="#f7c948"/>
+      <ellipse cx="75" cy="70" rx="7" ry="28" fill="#8a6b4f" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M70 44 Q60 26 50 22 M80 44 Q90 26 100 22" fill="none" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
   </defs>
   <g clip-path="url(#frame)">
     
@@ -66,7 +83,7 @@
     
     <g id="w-forest"><use href="#sym-forest" transform="translate(200 700) rotate(0) scale(1.2) translate(-100 -80)"/>
       <use href="#sym-forest" transform="translate(1040 700) rotate(0) scale(1) translate(-100 -80)"/></g>
-    <g id="w-lake"><use href="#sym-lake" transform="translate(600 780) rotate(0) scale(1.25) translate(-95 -50)"/>
+    <g id="w-lake"><use href="#sym-lake" transform="translate(600 745) rotate(0) scale(1.15) translate(-95 -50)"/>
       <use href="#sym-lake" transform="translate(1000 800) rotate(0) scale(0.85) translate(-95 -50)"/></g>
     <g id="w-hill"><use href="#sym-hill" transform="translate(400 640) rotate(0) scale(1.15) translate(-95 -55)"/>
       <use href="#sym-hill" transform="translate(820 630) rotate(0) scale(0.95) translate(-95 -55)"/></g>
@@ -79,5 +96,9 @@
       <use href="#sym-leaf" transform="translate(720 380) rotate(30) scale(1.1) translate(-50 -50)"/></g>
     <g id="w-plant"><use href="#sym-plant" transform="translate(340 820) rotate(0) scale(1.15) translate(-50 -58)"/>
       <use href="#sym-plant" transform="translate(880 820) rotate(0) scale(1.05) translate(-50 -58)"/></g>
+    <g id="w-river"><use href="#sym-river" transform="translate(600 848) rotate(0) scale(0.75) translate(-100 -60)"/></g>
+    <g id="w-rock"><use href="#sym-rock" transform="translate(170 850) rotate(0) scale(0.8) translate(-75 -50)"/></g>
+    <g id="w-sky"><use href="#sym-sky" transform="translate(980 300) rotate(0) scale(0.75) translate(-90 -55)"/></g>
+    <g id="w-butterfly"><use href="#sym-butterfly" transform="translate(400 240) rotate(0) scale(0.7) translate(-75 -65)"/></g>
   </g>
 </svg>

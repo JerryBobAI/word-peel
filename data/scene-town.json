@@ -109,6 +109,108 @@
           "selector": "#w-library > use:nth-of-type(1)"
         }
       ]
+    },
+    {
+      "en": "bus",
+      "zh": "公共汽车",
+      "id": "bus",
+      "sticker": "assets/stickers-l1/bus.svg",
+      "audio": "assets/audio-l1/bus.mp3",
+      "audioZh": "assets/audio-l1/bus-zh.mp3",
+      "instances": [
+        {
+          "x": 0.06375,
+          "y": 0.86056,
+          "w": 0.1225,
+          "h": 0.10111,
+          "selector": "#w-bus > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "car",
+      "zh": "小汽车",
+      "id": "car",
+      "sticker": "assets/stickers-l1/car.svg",
+      "audio": "assets/audio-l1/car.mp3",
+      "audioZh": "assets/audio-l1/car-zh.mp3",
+      "instances": [
+        {
+          "x": 0.27792,
+          "y": 0.87944,
+          "w": 0.11083,
+          "h": 0.08556,
+          "selector": "#w-car > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "taxi",
+      "zh": "出租车",
+      "id": "taxi",
+      "sticker": "assets/stickers-l1/taxi.svg",
+      "audio": "assets/audio-l1/taxi.mp3",
+      "audioZh": "assets/audio-l1/taxi-zh.mp3",
+      "instances": [
+        {
+          "x": 0.48625,
+          "y": 0.87556,
+          "w": 0.11083,
+          "h": 0.09333,
+          "selector": "#w-taxi > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "trafficlight",
+      "zh": "红绿灯",
+      "id": "trafficlight",
+      "sticker": "assets/stickers-l1/trafficlight.svg",
+      "audio": "assets/audio-l1/trafficlight.mp3",
+      "audioZh": "assets/audio-l1/trafficlight-zh.mp3",
+      "instances": [
+        {
+          "x": 0.67104,
+          "y": 0.83389,
+          "w": 0.04125,
+          "h": 0.11,
+          "selector": "#w-trafficlight > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "crosswalk",
+      "zh": "人行横道",
+      "id": "crosswalk",
+      "sticker": "assets/stickers-l1/crosswalk.svg",
+      "audio": "assets/audio-l1/crosswalk.mp3",
+      "audioZh": "assets/audio-l1/crosswalk-zh.mp3",
+      "instances": [
+        {
+          "x": 0.78917,
+          "y": 0.87944,
+          "w": 0.105,
+          "h": 0.08556,
+          "selector": "#w-crosswalk > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "streetlamp",
+      "zh": "路灯",
+      "id": "streetlamp",
+      "sticker": "assets/stickers-l1/streetlamp.svg",
+      "audio": "assets/audio-l1/streetlamp.mp3",
+      "audioZh": "assets/audio-l1/streetlamp-zh.mp3",
+      "instances": [
+        {
+          "x": 0.91417,
+          "y": 0.75889,
+          "w": 0.055,
+          "h": 0.17111,
+          "selector": "#w-streetlamp > use:nth-of-type(1)"
+        }
+      ]
     }
   ]
 }

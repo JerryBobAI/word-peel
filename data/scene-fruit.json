@@ -192,6 +192,74 @@
           "selector": "#w-fruit > use:nth-of-type(1)"
         }
       ]
+    },
+    {
+      "en": "lemon",
+      "zh": "柠檬",
+      "id": "lemon",
+      "sticker": "assets/stickers-l1/lemon.svg",
+      "audio": "assets/audio-l1/lemon.mp3",
+      "audioZh": "assets/audio-l1/lemon-zh.mp3",
+      "instances": [
+        {
+          "x": 0.06,
+          "y": 0.68222,
+          "w": 0.08,
+          "h": 0.08,
+          "selector": "#w-lemon > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "peach",
+      "zh": "桃子",
+      "id": "peach",
+      "sticker": "assets/stickers-l1/peach.svg",
+      "audio": "assets/audio-l1/peach.mp3",
+      "audioZh": "assets/audio-l1/peach-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2375,
+          "y": 0.67222,
+          "w": 0.075,
+          "h": 0.1,
+          "selector": "#w-peach > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "cherry",
+      "zh": "樱桃",
+      "id": "cherry",
+      "sticker": "assets/stickers-l1/cherry.svg",
+      "audio": "assets/audio-l1/cherry.mp3",
+      "audioZh": "assets/audio-l1/cherry-zh.mp3",
+      "instances": [
+        {
+          "x": 0.34521,
+          "y": 0.91278,
+          "w": 0.05958,
+          "h": 0.08556,
+          "selector": "#w-cherry > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "mango",
+      "zh": "芒果",
+      "id": "mango",
+      "sticker": "assets/stickers-l1/mango.svg",
+      "audio": "assets/audio-l1/mango.mp3",
+      "audioZh": "assets/audio-l1/mango-zh.mp3",
+      "instances": [
+        {
+          "x": 0.23458,
+          "y": 0.91083,
+          "w": 0.06417,
+          "h": 0.06722,
+          "selector": "#w-mango > use:nth-of-type(1)"
+        }
+      ]
     }
   ]
 }

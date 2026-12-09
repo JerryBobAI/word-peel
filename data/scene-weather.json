@@ -151,6 +151,108 @@
           "selector": "#w-degree > use:nth-of-type(2)"
         }
       ]
+    },
+    {
+      "en": "rainbow",
+      "zh": "彩虹",
+      "id": "rainbow",
+      "sticker": "assets/stickers-l1/rainbow.svg",
+      "audio": "assets/audio-l1/rainbow.mp3",
+      "audioZh": "assets/audio-l1/rainbow-zh.mp3",
+      "instances": [
+        {
+          "x": 0.43271,
+          "y": 0.48139,
+          "w": 0.13458,
+          "h": 0.10389,
+          "selector": "#w-rainbow > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "storm",
+      "zh": "暴风雨",
+      "id": "storm",
+      "sticker": "assets/stickers-l1/storm.svg",
+      "audio": "assets/audio-l1/storm.mp3",
+      "audioZh": "assets/audio-l1/storm-zh.mp3",
+      "instances": [
+        {
+          "x": 0.58958,
+          "y": 0.48278,
+          "w": 0.0875,
+          "h": 0.10111,
+          "selector": "#w-storm > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "umbrella",
+      "zh": "雨伞",
+      "id": "umbrella",
+      "sticker": "assets/stickers-l1/umbrella.svg",
+      "audio": "assets/audio-l1/umbrella.mp3",
+      "audioZh": "assets/audio-l1/umbrella-zh.mp3",
+      "instances": [
+        {
+          "x": 0.79083,
+          "y": 0.47222,
+          "w": 0.085,
+          "h": 0.1,
+          "selector": "#w-umbrella > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "fog",
+      "zh": "雾",
+      "id": "fog",
+      "sticker": "assets/stickers-l1/fog.svg",
+      "audio": "assets/audio-l1/fog.mp3",
+      "audioZh": "assets/audio-l1/fog-zh.mp3",
+      "instances": [
+        {
+          "x": 0.23167,
+          "y": 0.55556,
+          "w": 0.12,
+          "h": 0.08889,
+          "selector": "#w-fog > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "hot",
+      "zh": "热的",
+      "id": "hot",
+      "sticker": "assets/stickers-l1/hot.svg",
+      "audio": "assets/audio-l1/hot.mp3",
+      "audioZh": "assets/audio-l1/hot-zh.mp3",
+      "instances": [
+        {
+          "x": 0.02708,
+          "y": 0.65556,
+          "w": 0.0625,
+          "h": 0.13333,
+          "selector": "#w-hot > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "cold",
+      "zh": "冷的",
+      "id": "cold",
+      "sticker": "assets/stickers-l1/cold.svg",
+      "audio": "assets/audio-l1/cold.mp3",
+      "audioZh": "assets/audio-l1/cold-zh.mp3",
+      "instances": [
+        {
+          "x": 0.05125,
+          "y": 0.78611,
+          "w": 0.06417,
+          "h": 0.11667,
+          "selector": "#w-cold > use:nth-of-type(1)"
+        }
+      ]
     }
   ]
 }

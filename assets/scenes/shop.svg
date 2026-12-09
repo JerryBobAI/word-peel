@@ -41,6 +41,32 @@
       <circle cx="30" cy="28" r="7" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
       <path d="M46 56 L62 56 M46 66 L58 66 M46 76 L54 76" stroke="#e8574f" stroke-width="5" stroke-linecap="round"/>
       <path d="M56 8 Q60 0 70 4" fill="none"  stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke="#8a6b4f"/></g>
+    <g id="sym-rice">
+      <path d="M24 34 Q22 20 32 20 L78 20 Q88 20 86 34 L92 108 Q94 122 80 122 L30 122 Q16 122 18 108 Z" fill="#fbf6ea" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M28 34 L82 34 L86 52 L24 52 Z" fill="#e2b02f"/>
+      <path d="M32 74 Q48 66 64 74 M32 90 Q48 82 64 90 M46 106 Q60 98 74 106" fill="none" stroke="#a9744f" stroke-width="3" stroke-linecap="round" opacity="0.7"/></g>
+    <g id="sym-sugar">
+      <rect x="20" y="34" width="70" height="76" rx="8" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="14" y="22" width="82" height="18" rx="6" fill="#f19a94" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M36 62 L44 62 L44 70 L36 70 Z M56 62 L64 62 L64 70 L56 70 Z M46 80 L54 80 L54 88 L46 88 Z" fill="#d9f1fb" stroke="#5f9fd6" stroke-width="2"/></g>
+    <g id="sym-salt">
+      <path d="M22 34 L68 34 L74 104 Q74 112 66 112 L24 112 Q16 112 16 104 Z" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="18" y="22" width="54" height="16" rx="6" fill="#b9c4cc" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="34" cy="18" r="2.4" fill="#ffffff"/><circle cx="45" cy="16" r="2.4" fill="#ffffff"/><circle cx="56" cy="18" r="2.4" fill="#ffffff"/>
+      <path d="M30 60 L60 60 M30 78 L52 78" stroke="#b9c4cc" stroke-width="3" stroke-linecap="round"/></g>
+    <g id="sym-cheese">
+      <path d="M12 74 L96 18 L128 34 L128 80 Q128 88 118 88 L24 88 Q12 88 12 78 Z" fill="#f7c948" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="60" cy="62" r="8" fill="#e2b02f"/>
+      <circle cx="92" cy="52" r="6" fill="#e2b02f"/>
+      <circle cx="44" cy="76" r="5" fill="#e2b02f"/></g>
+    <g id="sym-butter">
+      <path d="M10 40 L48 14 L120 14 L120 54 L82 78 L10 78 Z" fill="#f7c948" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M10 40 L82 40 L120 14 M82 40 L82 78" stroke="#e2b02f" stroke-width="2.6" opacity="0.7"/>
+      <path d="M22 56 L70 56" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.6"/></g>
+    <g id="sym-basket">
+      <path d="M20 40 L130 40 L118 94 Q116 102 106 102 L44 102 Q34 102 32 94 Z" fill="#f19a42" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M36 52 L36 92 M56 52 L56 92 M76 52 L76 92 M96 52 L96 92 M116 52 L116 92" stroke="#a9744f" stroke-width="2.6" opacity="0.6"/>
+      <path d="M40 40 Q40 12 75 12 Q110 12 110 40" fill="none" stroke="#3f4a52" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/></g>
   </defs>
   <g clip-path="url(#frame)">
     
@@ -66,5 +92,11 @@
       <use href="#sym-dollar" transform="translate(300 730) rotate(0) scale(1.1) translate(-70 -43)"/></g>
     <g id="w-sale"><use href="#sym-sale" transform="translate(1060 720) rotate(0) scale(1.2) translate(-50 -56)"/>
       <use href="#sym-sale" transform="translate(150 640) rotate(0) scale(1.05) translate(-50 -56)"/></g>
+    <g id="w-rice"><use href="#sym-rice" transform="translate(100 300) rotate(0) scale(0.75) translate(-55 -65)"/></g>
+    <g id="w-sugar"><use href="#sym-sugar" transform="translate(200 270) rotate(0) scale(0.7) translate(-55 -60)"/></g>
+    <g id="w-salt"><use href="#sym-salt" transform="translate(1000 270) rotate(0) scale(0.7) translate(-45 -60)"/></g>
+    <g id="w-cheese"><use href="#sym-cheese" transform="translate(330 270) rotate(0) scale(0.7) translate(-70 -50)"/></g>
+    <g id="w-butter"><use href="#sym-butter" transform="translate(880 270) rotate(0) scale(0.7) translate(-65 -40)"/></g>
+    <g id="w-basket"><use href="#sym-basket" transform="translate(1130 300) rotate(0) scale(0.6) translate(-75 -55)"/></g>
   </g>
 </svg>

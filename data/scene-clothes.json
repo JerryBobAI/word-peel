@@ -150,6 +150,74 @@
           "selector": "#w-shirt > use:nth-of-type(1)"
         }
       ]
+    },
+    {
+      "en": "shoes",
+      "zh": "鞋子",
+      "id": "shoes",
+      "sticker": "assets/stickers-l1/shoes.svg",
+      "audio": "assets/audio-l1/shoes.mp3",
+      "audioZh": "assets/audio-l1/shoes-zh.mp3",
+      "instances": [
+        {
+          "x": 0.04688,
+          "y": 0.58889,
+          "w": 0.15625,
+          "h": 0.06667,
+          "selector": "#w-shoes > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "pants",
+      "zh": "裤子",
+      "id": "pants",
+      "sticker": "assets/stickers-l1/pants.svg",
+      "audio": "assets/audio-l1/pants.mp3",
+      "audioZh": "assets/audio-l1/pants-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2925,
+          "y": 0.75611,
+          "w": 0.08167,
+          "h": 0.13222,
+          "selector": "#w-pants > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "boots",
+      "zh": "靴子",
+      "id": "boots",
+      "sticker": "assets/stickers-l1/boots.svg",
+      "audio": "assets/audio-l1/boots.mp3",
+      "audioZh": "assets/audio-l1/boots-zh.mp3",
+      "instances": [
+        {
+          "x": 0.5425,
+          "y": 0.75,
+          "w": 0.115,
+          "h": 0.1,
+          "selector": "#w-boots > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "gloves",
+      "zh": "手套",
+      "id": "gloves",
+      "sticker": "assets/stickers-l1/gloves.svg",
+      "audio": "assets/audio-l1/gloves.mp3",
+      "audioZh": "assets/audio-l1/gloves-zh.mp3",
+      "instances": [
+        {
+          "x": 0.76333,
+          "y": 0.55556,
+          "w": 0.14,
+          "h": 0.13333,
+          "selector": "#w-gloves > use:nth-of-type(1)"
+        }
+      ]
     }
   ]
 }

@@ -144,6 +144,108 @@
           "selector": "#w-picnic > use:nth-of-type(2)"
         }
       ]
+    },
+    {
+      "en": "kite",
+      "zh": "风筝",
+      "id": "kite",
+      "sticker": "assets/stickers-l1/kite.svg",
+      "audio": "assets/audio-l1/kite.mp3",
+      "audioZh": "assets/audio-l1/kite-zh.mp3",
+      "instances": [
+        {
+          "x": 0.70667,
+          "y": 0.25778,
+          "w": 0.08667,
+          "h": 0.15111,
+          "selector": "#w-kite > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "tree",
+      "zh": "树",
+      "id": "tree",
+      "sticker": "assets/stickers-l1/tree.svg",
+      "audio": "assets/audio-l1/tree.mp3",
+      "audioZh": "assets/audio-l1/tree-zh.mp3",
+      "instances": [
+        {
+          "x": 0.81875,
+          "y": 0.59722,
+          "w": 0.0625,
+          "h": 0.10556,
+          "selector": "#w-tree > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "flower",
+      "zh": "花",
+      "id": "flower",
+      "sticker": "assets/stickers-l1/flower.svg",
+      "audio": "assets/audio-l1/flower.mp3",
+      "audioZh": "assets/audio-l1/flower-zh.mp3",
+      "instances": [
+        {
+          "x": 0.92083,
+          "y": 0.91389,
+          "w": 0.04167,
+          "h": 0.08333,
+          "selector": "#w-flower > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "balloon",
+      "zh": "气球",
+      "id": "balloon",
+      "sticker": "assets/stickers-l1/balloon.svg",
+      "audio": "assets/audio-l1/balloon.mp3",
+      "audioZh": "assets/audio-l1/balloon-zh.mp3",
+      "instances": [
+        {
+          "x": 0.09583,
+          "y": 0.27111,
+          "w": 0.05833,
+          "h": 0.12444,
+          "selector": "#w-balloon > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "bird",
+      "zh": "小鸟",
+      "id": "bird",
+      "sticker": "assets/stickers-l1/bird.svg",
+      "audio": "assets/audio-l1/bird.mp3",
+      "audioZh": "assets/audio-l1/bird-zh.mp3",
+      "instances": [
+        {
+          "x": 0.215,
+          "y": 0.32056,
+          "w": 0.07,
+          "h": 0.07,
+          "selector": "#w-bird > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "seesaw",
+      "zh": "跷跷板",
+      "id": "seesaw",
+      "sticker": "assets/stickers-l1/seesaw.svg",
+      "audio": "assets/audio-l1/seesaw.mp3",
+      "audioZh": "assets/audio-l1/seesaw-zh.mp3",
+      "instances": [
+        {
+          "x": 0.52708,
+          "y": 0.59722,
+          "w": 0.07917,
+          "h": 0.05,
+          "selector": "#w-seesaw > use:nth-of-type(1)"
+        }
+      ]
     }
   ]
 }

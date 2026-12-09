@@ -171,6 +171,74 @@
           "selector": "#w-onion > use:nth-of-type(2)"
         }
       ]
+    },
+    {
+      "en": "cow",
+      "zh": "奶牛",
+      "id": "cow",
+      "sticker": "assets/stickers-l1/cow.svg",
+      "audio": "assets/audio-l1/cow.mp3",
+      "audioZh": "assets/audio-l1/cow-zh.mp3",
+      "instances": [
+        {
+          "x": 0.15167,
+          "y": 0.89444,
+          "w": 0.105,
+          "h": 0.1,
+          "selector": "#w-cow > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "pig",
+      "zh": "猪",
+      "id": "pig",
+      "sticker": "assets/stickers-l1/pig.svg",
+      "audio": "assets/audio-l1/pig.mp3",
+      "audioZh": "assets/audio-l1/pig-zh.mp3",
+      "instances": [
+        {
+          "x": 0.35875,
+          "y": 0.91028,
+          "w": 0.0825,
+          "h": 0.07944,
+          "selector": "#w-pig > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "sheep",
+      "zh": "绵羊",
+      "id": "sheep",
+      "sticker": "assets/stickers-l1/sheep.svg",
+      "audio": "assets/audio-l1/sheep.mp3",
+      "audioZh": "assets/audio-l1/sheep-zh.mp3",
+      "instances": [
+        {
+          "x": 0.70875,
+          "y": 0.89861,
+          "w": 0.0825,
+          "h": 0.09167,
+          "selector": "#w-sheep > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "duck",
+      "zh": "鸭子",
+      "id": "duck",
+      "sticker": "assets/stickers-l1/duck.svg",
+      "audio": "assets/audio-l1/duck.mp3",
+      "audioZh": "assets/audio-l1/duck-zh.mp3",
+      "instances": [
+        {
+          "x": 0.62417,
+          "y": 0.91667,
+          "w": 0.06,
+          "h": 0.06,
+          "selector": "#w-duck > use:nth-of-type(1)"
+        }
+      ]
     }
   ]
 }

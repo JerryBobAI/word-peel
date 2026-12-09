@@ -199,6 +199,74 @@
           "selector": "#w-carrot > use:nth-of-type(2)"
         }
       ]
+    },
+    {
+      "en": "rice",
+      "zh": "米饭",
+      "id": "rice",
+      "sticker": "assets/stickers-l1/rice.svg",
+      "audio": "assets/audio-l1/rice.mp3",
+      "audioZh": "assets/audio-l1/rice-zh.mp3",
+      "instances": [
+        {
+          "x": 0.04667,
+          "y": 0.66444,
+          "w": 0.07333,
+          "h": 0.11556,
+          "selector": "#w-rice > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "dumpling",
+      "zh": "饺子",
+      "id": "dumpling",
+      "sticker": "assets/stickers-l1/dumpling.svg",
+      "audio": "assets/audio-l1/dumpling.mp3",
+      "audioZh": "assets/audio-l1/dumpling-zh.mp3",
+      "instances": [
+        {
+          "x": 0.72333,
+          "y": 0.84444,
+          "w": 0.08667,
+          "h": 0.08889,
+          "selector": "#w-dumpling > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "tofu",
+      "zh": "豆腐",
+      "id": "tofu",
+      "sticker": "assets/stickers-l1/tofu.svg",
+      "audio": "assets/audio-l1/tofu.mp3",
+      "audioZh": "assets/audio-l1/tofu-zh.mp3",
+      "instances": [
+        {
+          "x": 0.48417,
+          "y": 0.80778,
+          "w": 0.065,
+          "h": 0.07333,
+          "selector": "#w-tofu > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "springroll",
+      "zh": "春卷",
+      "id": "springroll",
+      "sticker": "assets/stickers-l1/springroll.svg",
+      "audio": "assets/audio-l1/springroll.mp3",
+      "audioZh": "assets/audio-l1/springroll-zh.mp3",
+      "instances": [
+        {
+          "x": 0.48229,
+          "y": 0.92806,
+          "w": 0.06875,
+          "h": 0.055,
+          "selector": "#w-springroll > use:nth-of-type(1)"
+        }
+      ]
     }
   ]
 }
