@@ -138,31 +138,37 @@
         <g fill="#d9f1fb" opacity="0.75">
           <rect x="48" y="330" width="26" height="34" rx="3"/><rect x="176" y="374" width="26" height="34" rx="3"/><rect x="304" y="418" width="26" height="34" rx="3"/><rect x="432" y="330" width="26" height="34" rx="3"/><rect x="560" y="374" width="26" height="34" rx="3"/><rect x="688" y="418" width="26" height="34" rx="3"/><rect x="816" y="330" width="26" height="34" rx="3"/><rect x="944" y="374" width="26" height="34" rx="3"/><rect x="1072" y="418" width="26" height="34" rx="3"/>
         </g>
-        <rect y="560" width="1200" height="26" fill="#e3ddce"/>
-        <rect y="586" width="1200" height="314" fill="#8f9aa0"/>
+        <rect y="552" width="1200" height="34" fill="#e3ddce"/>
+        <rect y="586" width="1200" height="184" fill="#8f9aa0"/>
         <path d="M0 586 L1200 586" stroke="#ffffff" stroke-width="5" opacity="0.55"/>
-        <g stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity="0.75">
-          <path d="M60 696 L160 696"/><path d="M260 696 L360 696"/><path d="M460 696 L560 696"/><path d="M660 696 L760 696"/><path d="M860 696 L960 696"/><path d="M1060 696 L1160 696"/>
+        <g stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity="0.7">
+          <path d="M40 688 L140 688"/><path d="M240 688 L340 688"/><path d="M440 688 L540 688"/><path d="M640 688 L740 688"/><path d="M840 688 L940 688"/><path d="M1040 688 L1140 688"/>
         </g>
-        <g stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity="0.55">
-          <path d="M180 862 L280 862"/><path d="M380 862 L480 862"/><path d="M580 862 L680 862"/><path d="M780 862 L880 862"/><path d="M980 862 L1080 862"/>
+        <rect y="770" width="1200" height="130" fill="#8fc6de"/>
+        <path d="M0 770 L1200 770" stroke="#6ea9c4" stroke-width="6"/>
+        <g stroke="#ffffff" stroke-width="4" opacity="0.6">
+          <path d="M90 822 Q140 810 190 822 T290 822"/>
+          <path d="M420 862 Q470 850 520 862 T620 862"/>
+          <path d="M760 812 Q810 800 860 812 T960 812"/>
+          <path d="M1000 866 Q1050 854 1100 866 T1200 866"/>
         </g>
     
       <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0" stop-color="#d3e8f6"/><stop offset="1" stop-color="#eef6fb"/>
       </linearGradient>
     
-    <g id="w-bike"><use href="#sym-bike" transform="translate(115 610) rotate(0) scale(0.6) translate(-106 -71)"/></g>
-    <g id="w-boat"><use href="#sym-boat" transform="translate(315 610) rotate(0) scale(0.6) translate(-98 -64)"/></g>
-    <g id="w-ship"><use href="#sym-ship" transform="translate(515 610) rotate(0) scale(0.6) translate(-111 -71)"/></g>
-    <g id="w-motorcycle"><use href="#sym-motorcycle" transform="translate(715 610) rotate(0) scale(0.6) translate(-103 -66)"/></g>
-    <g id="w-subway"><use href="#sym-subway" transform="translate(915 610) rotate(0) scale(0.6) translate(-109 -73)"/></g>
-    <g id="w-van"><use href="#sym-van" transform="translate(1115 610) rotate(0) scale(0.6) translate(-104 -64)"/></g>
-    <g id="w-jeep"><use href="#sym-jeep" transform="translate(115 790) rotate(0) scale(0.72) translate(-103 -62)"/></g>
-    <g id="w-ambulance"><use href="#sym-ambulance" transform="translate(315 790) rotate(0) scale(0.72) translate(-108 -68)"/></g>
-    <g id="w-firetruck"><use href="#sym-firetruck" transform="translate(515 790) rotate(0) scale(0.72) translate(-114 -74)"/></g>
-    <g id="w-scooter"><use href="#sym-scooter" transform="translate(715 790) rotate(0) scale(0.72) translate(-81 -69)"/></g>
-    <g id="w-tram"><use href="#sym-tram" transform="translate(915 790) rotate(0) scale(0.72) translate(-114 -76)"/></g>
-    <g id="w-sled"><use href="#sym-sled" transform="translate(1115 790) rotate(0) scale(0.72) translate(-94 -56)"/></g>
+    <g id="w-bike"><use href="#sym-bike" transform="translate(150 550) rotate(0) scale(0.55) translate(-106 -71)"/></g>
+    <g id="w-boat"><use href="#sym-boat" transform="translate(250 838) rotate(0) scale(0.6) translate(-98 -64)"/>
+      <use href="#sym-boat" transform="translate(1010 846) rotate(0) scale(0.4) translate(-98 -64)"/></g>
+    <g id="w-ship"><use href="#sym-ship" transform="translate(700 842) rotate(0) scale(0.65) translate(-111 -71)"/></g>
+    <g id="w-motorcycle"><use href="#sym-motorcycle" transform="translate(760 655) rotate(0) scale(0.55) translate(-103 -66)"/></g>
+    <g id="w-subway"><use href="#sym-subway" transform="translate(1050 712) rotate(0) scale(0.55) translate(-109 -73)"/></g>
+    <g id="w-van"><use href="#sym-van" transform="translate(880 716) rotate(0) scale(0.6) translate(-104 -64)"/></g>
+    <g id="w-jeep"><use href="#sym-jeep" transform="translate(280 655) rotate(0) scale(0.6) translate(-103 -62)"/></g>
+    <g id="w-ambulance"><use href="#sym-ambulance" transform="translate(430 712) rotate(0) scale(0.6) translate(-108 -68)"/></g>
+    <g id="w-firetruck"><use href="#sym-firetruck" transform="translate(120 716) rotate(0) scale(0.62) translate(-114 -74)"/></g>
+    <g id="w-scooter"><use href="#sym-scooter" transform="translate(310 552) rotate(0) scale(0.5) translate(-81 -69)"/></g>
+    <g id="w-tram"><use href="#sym-tram" transform="translate(600 716) rotate(0) scale(0.6) translate(-114 -76)"/></g>
+    <g id="w-sled"><use href="#sym-sled" transform="translate(1000 545) rotate(0) scale(0.5) translate(-94 -56)"/></g>
   </g>
 </svg>

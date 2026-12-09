@@ -125,17 +125,17 @@
         <stop offset="0" stop-color="#cfe8f7"/><stop offset="1" stop-color="#eff9fd"/>
       </linearGradient>
     
-    <g id="w-soccer"><use href="#sym-soccer" transform="translate(115 330) rotate(0) scale(0.62) translate(-87 -87)"/></g>
-    <g id="w-tennis"><use href="#sym-tennis" transform="translate(315 330) rotate(0) scale(0.62) translate(-87 -85)"/></g>
-    <g id="w-baseball"><use href="#sym-baseball" transform="translate(515 330) rotate(0) scale(0.62) translate(-81 -81)"/></g>
-    <g id="w-volleyball"><use href="#sym-volleyball" transform="translate(715 330) rotate(0) scale(0.62) translate(-83 -83)"/></g>
-    <g id="w-badminton"><use href="#sym-badminton" transform="translate(915 330) rotate(0) scale(0.62) translate(-89 -89)"/></g>
-    <g id="w-helmet"><use href="#sym-helmet" transform="translate(1115 330) rotate(0) scale(0.62) translate(-93 -77)"/></g>
-    <g id="w-trophy"><use href="#sym-trophy" transform="translate(115 730) rotate(0) scale(0.72) translate(-83 -93)"/></g>
-    <g id="w-medal"><use href="#sym-medal" transform="translate(315 730) rotate(0) scale(0.72) translate(-71 -93)"/></g>
-    <g id="w-whistle"><use href="#sym-whistle" transform="translate(515 730) rotate(0) scale(0.72) translate(-82 -57)"/></g>
-    <g id="w-skateboard"><use href="#sym-skateboard" transform="translate(715 730) rotate(0) scale(0.72) translate(-102 -57)"/></g>
-    <g id="w-goal"><use href="#sym-goal" transform="translate(915 730) rotate(0) scale(0.72) translate(-93 -81)"/></g>
-    <g id="w-bowling"><use href="#sym-bowling" transform="translate(1115 730) rotate(0) scale(0.72) translate(-87 -77)"/></g>
+    <g id="w-soccer"><use href="#sym-soccer" transform="translate(200 665) rotate(0) scale(0.75) translate(-87 -87)"/></g>
+    <g id="w-tennis"><use href="#sym-tennis" transform="translate(400 675) rotate(0) scale(0.65) translate(-87 -85)"/></g>
+    <g id="w-baseball"><use href="#sym-baseball" transform="translate(560 677) rotate(0) scale(0.65) translate(-81 -81)"/></g>
+    <g id="w-volleyball"><use href="#sym-volleyball" transform="translate(720 676) rotate(0) scale(0.65) translate(-83 -83)"/></g>
+    <g id="w-badminton"><use href="#sym-badminton" transform="translate(880 672) rotate(0) scale(0.65) translate(-89 -89)"/></g>
+    <g id="w-helmet"><use href="#sym-helmet" transform="translate(1040 680) rotate(0) scale(0.65) translate(-93 -77)"/></g>
+    <g id="w-trophy"><use href="#sym-trophy" transform="translate(400 820) rotate(0) scale(0.6) translate(-83 -93)"/></g>
+    <g id="w-medal"><use href="#sym-medal" transform="translate(560 820) rotate(0) scale(0.6) translate(-71 -93)"/></g>
+    <g id="w-whistle"><use href="#sym-whistle" transform="translate(700 845) rotate(0) scale(0.6) translate(-82 -57)"/></g>
+    <g id="w-skateboard"><use href="#sym-skateboard" transform="translate(880 842) rotate(0) scale(0.65) translate(-102 -57)"/></g>
+    <g id="w-goal"><use href="#sym-goal" transform="translate(200 810) rotate(0) scale(0.8) translate(-93 -81)"/></g>
+    <g id="w-bowling"><use href="#sym-bowling" transform="translate(1070 832) rotate(0) scale(0.6) translate(-87 -77)"/></g>
   </g>
 </svg>

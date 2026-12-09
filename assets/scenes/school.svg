@@ -118,10 +118,17 @@
         <rect x="10" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="106" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="202" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="298" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="394" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="490" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="586" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="682" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="778" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="874" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="970" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="1066" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><rect x="1162" y="466" width="12" height="70" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/><path d="M0 486 L1200 486 M0 510 L1200 510" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
     <path d="M0 486 L1200 486 M0 510 L1200 510" stroke="#3f4a52" stroke-width="2.6" opacity="0.35"/>
         <g fill="none" stroke="#ffffff" stroke-width="5" opacity="0.85">
-          <path d="M470 690 L550 690 L550 750 L470 750 Z"/>
-          <path d="M500 750 L580 750 L580 810 L500 810 Z"/>
-          <path d="M470 810 L550 810 L550 870 L470 870 Z"/>
-          <path d="M550 690 L630 690 L630 750 L550 750 Z"/>
+          <path d="M720 690 L800 690 L800 750 L720 750 Z"/>
+          <path d="M750 750 L830 750 L830 810 L750 810 Z"/>
+          <path d="M720 810 L800 810 L800 870 L720 870 Z"/>
+          <path d="M800 690 L880 690 L880 750 L800 750 Z"/>
+        </g>
+        <g stroke="#5c6a72" stroke-width="3">
+          <rect x="420" y="628" width="600" height="16" rx="4" fill="#c47a4e"/>
+          <path d="M448 644 L448 690 M992 644 L992 690" stroke="#8a6b4f" stroke-width="7"/>
+          <rect x="60" y="784" width="620" height="16" rx="4" fill="#c47a4e"/>
+          <path d="M88 800 L88 876 M652 800 L652 876" stroke="#8a6b4f" stroke-width="7"/>
+          <path d="M60 846 L680 846" stroke="#c47a4e" stroke-width="10"/>
         </g>
         <g transform="translate(300 140) scale(1.1)" fill="#ffffff" opacity="0.92">
     <ellipse cx="-44" cy="6" rx="30" ry="20"/>
@@ -142,17 +149,18 @@
         <stop offset="0" stop-color="#cfe9fa"/><stop offset="1" stop-color="#eff9fd"/>
       </linearGradient>
     
-    <g id="w-chalk"><use href="#sym-chalk" transform="translate(115 330) rotate(0) scale(0.62) translate(-75 -49)"/></g>
-    <g id="w-school"><use href="#sym-school" transform="translate(315 330) rotate(0) scale(0.62) translate(-120 -85)"/></g>
-    <g id="w-uniform"><use href="#sym-uniform" transform="translate(515 330) rotate(0) scale(0.62) translate(-91 -85)"/></g>
-    <g id="w-notebook"><use href="#sym-notebook" transform="translate(715 330) rotate(0) scale(0.62) translate(-81 -93)"/></g>
-    <g id="w-marker"><use href="#sym-marker" transform="translate(915 330) rotate(0) scale(0.62) translate(-76 -50)"/></g>
-    <g id="w-scissors"><use href="#sym-scissors" transform="translate(1115 330) rotate(0) scale(0.62) translate(-86 -62)"/></g>
-    <g id="w-glue"><use href="#sym-glue" transform="translate(115 730) rotate(0) scale(0.72) translate(-71 -84)"/></g>
-    <g id="w-bell"><use href="#sym-bell" transform="translate(315 730) rotate(0) scale(0.72) translate(-77 -75)"/></g>
-    <g id="w-locker"><use href="#sym-locker" transform="translate(515 730) rotate(0) scale(0.72) translate(-77 -93)"/></g>
-    <g id="w-globe"><use href="#sym-globe" transform="translate(715 730) rotate(0) scale(0.72) translate(-83 -84)"/></g>
-    <g id="w-map"><use href="#sym-map" transform="translate(915 730) rotate(0) scale(0.72) translate(-89 -69)"/></g>
-    <g id="w-homework"><use href="#sym-homework" transform="translate(1115 730) rotate(0) scale(0.72) translate(-81 -91)"/></g>
+    <g id="w-chalk"><use href="#sym-chalk" transform="translate(790 599) rotate(0) scale(0.6) translate(-75 -49)"/></g>
+    <g id="w-school"><use href="#sym-school" transform="translate(180 560) rotate(0) scale(0.85) translate(-120 -85)"/></g>
+    <g id="w-uniform"><use href="#sym-uniform" transform="translate(1060 537) rotate(0) scale(0.58) translate(-91 -85)"/></g>
+    <g id="w-notebook"><use href="#sym-notebook" transform="translate(480 581) rotate(0) scale(0.5) translate(-81 -93)"/>
+      <use href="#sym-notebook" transform="translate(520 742) rotate(0) scale(0.45) translate(-81 -93)"/></g>
+    <g id="w-marker"><use href="#sym-marker" transform="translate(580 599) rotate(0) scale(0.58) translate(-76 -50)"/></g>
+    <g id="w-scissors"><use href="#sym-scissors" transform="translate(690 594) rotate(0) scale(0.55) translate(-86 -62)"/></g>
+    <g id="w-glue"><use href="#sym-glue" transform="translate(150 735) rotate(0) scale(0.5) translate(-71 -84)"/></g>
+    <g id="w-bell"><use href="#sym-bell" transform="translate(900 584) rotate(0) scale(0.5) translate(-77 -75)"/></g>
+    <g id="w-locker"><use href="#sym-locker" transform="translate(350 555) rotate(0) scale(0.6) translate(-77 -93)"/></g>
+    <g id="w-globe"><use href="#sym-globe" transform="translate(280 738) rotate(0) scale(0.5) translate(-83 -84)"/></g>
+    <g id="w-map"><use href="#sym-map" transform="translate(615 745) rotate(0) scale(0.48) translate(-89 -69)"/></g>
+    <g id="w-homework"><use href="#sym-homework" transform="translate(410 731) rotate(0) scale(0.5) translate(-81 -91)"/></g>
   </g>
 </svg>
