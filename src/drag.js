@@ -1,4 +1,4 @@
-export function attachDrag({ ui, game, onCollect, onWrong }) {
+export function attachDrag({ ui, onCollect, onWrong }) {
   let drag = null;
   let nearSlot = null;
 
@@ -14,7 +14,6 @@ export function attachDrag({ ui, game, onCollect, onWrong }) {
     const hotspot = event.target.closest('.hotspot');
     if (!hotspot || hotspot.disabled) return;
     const wordId = hotspot.dataset.word;
-    if (game.collected.has(wordId)) return;
     event.preventDefault();
 
     const hole = document.createElement('img');
@@ -91,6 +90,7 @@ export function attachDrag({ ui, game, onCollect, onWrong }) {
       sticker.style.opacity = '0';
       setTimeout(() => sticker.remove(), 240);
       hotspot.classList.remove('picked');
+      hotspot.disabled = true;
       onCollect(wordId, hotspot);
       return;
     }

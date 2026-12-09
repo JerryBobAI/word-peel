@@ -76,7 +76,21 @@ await withApp(async page => {
   await drag(page, 'airplane', 'airplane');
   assert.equal(await page.locator('.slot.filled[data-word="airplane"]').count(), 1, '放对应填充');
   assert.equal(await page.locator('.hole').count(), 1, '放对应保留空洞');
+  const airplaneTotal = await page.locator('.hotspot[data-word="airplane"]').count();
   const remaining = await page.locator('.hotspot[data-word="airplane"]:not(:disabled)').count();
-  assert.equal(remaining, 0, '同类热点应全部禁用');
+  assert.equal(remaining, airplaneTotal - 1, '抠走的那一处禁用，同词其余实例保持可抠');
+  assert.equal(await page.locator('.hotspot.spent').count(), 0, '不应再有已用罩');
+
+  // 重复抠：放对已收集的词只重播读音，不再弹词卡，计数不变
+  await page.locator('.word-card .done').click();
+  await page.locator('.word-card').waitFor({ state: 'detached' });
+  assert.match(await page.locator('.counter').textContent(), /1\s*\/\s*6/);
+  await drag(page, 'airplane', 'airplane');
+  await page.waitForTimeout(350);
+  assert.equal(await page.locator('.word-card').count(), 0, '重复抠词不应再弹词卡');
+  assert.equal(await page.locator('.hole').count(), 2, '每抠一处各留一个空洞');
+  assert.match(await page.locator('.counter').textContent(), /1\s*\/\s*6/, '同词重复抠不增加计数');
+  const remainingAfter = await page.locator('.hotspot[data-word="airplane"]:not(:disabled)').count();
+  assert.equal(remainingAfter, airplaneTotal - 2, '每次只禁用被抠的那一处');
   console.log('drag-smoke OK');
 });

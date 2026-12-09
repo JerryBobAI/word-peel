@@ -57,8 +57,11 @@ const ui = createUI(document.querySelector('#app'), data, game, {
 
 attachDrag({
   ui,
-  game,
   onCollect: wordId => {
+    if (game.collected.has(wordId)) {
+      playWord(wordId);
+      return;
+    }
     const result = collectWord(game, wordId);
     if (!result.ok) return;
     ui.markCollected(wordId);
