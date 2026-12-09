@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <title>教室 · 单词贴贴</title>
+  <defs>
+    <clipPath id="frame"><rect x="2" y="2" width="1196" height="896" rx="32"/></clipPath>
+    <g id="sym-blackboard">
+      <rect x="4" y="4" width="272" height="132" rx="8" fill="#c47a4e" stroke="#3f4a52" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="16" y="16" width="248" height="108" rx="4" fill="#2f5d50"/>
+      <path d="M40 44 Q60 36 80 44 M40 62 Q66 70 92 58 M120 42 L118 96 M128 50 L152 50 M160 44 Q178 38 196 46 M120 108 L200 108" fill="none" stroke="#e8f2ec" stroke-width="3.4" opacity="0.85" stroke-linecap="round"/>
+      <rect x="4" y="140" width="272" height="14" rx="6" fill="#a9744f" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="36" y="132" width="34" height="10" rx="4" fill="#ffffff" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-schoolbag">
+      <path d="M30 18 Q30 4 48 4 Q66 4 66 18" fill="none"  stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke="#8a6b4f"/>
+      <path d="M16 26 Q10 26 10 36 L10 88 Q10 100 24 100 L72 100 Q86 100 86 88 L86 36 Q86 26 80 26 Z" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="10" y="40" width="76" height="10" fill="#a9dcf2" opacity="0.7"/>
+      <rect x="26" y="58" width="44" height="30" rx="8" fill="#a9dcf2" stroke="#3f4a52" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="40" y="66" width="16" height="8" rx="3" fill="#f7c948" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M10 44 L-2 30 M86 44 L98 30" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-ruler">
+      <rect x="4" y="6" width="132" height="22" rx="4" fill="#f7c948" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <g stroke="#5c6a72" stroke-width="2">
+        <path d="M22 6 L22 16 M34 6 L34 12 M46 6 L46 16 M58 6 L58 12 M70 6 L70 16 M82 6 L82 12 M94 6 L94 16 M106 6 L106 12 M118 6 L118 16"/>
+      </g></g>
+    <g id="sym-pencil">
+      <rect x="24" y="7" width="86" height="16" fill="#f7c948" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M24 7 L4 15 L24 23 Z" fill="#efd9b4" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M12 13 L4 15 L12 17 Z" fill="#3f4a52"/>
+      <rect x="110" y="7" width="12" height="16" fill="#f19a94" stroke="#3f4a52" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="100" y="6" width="12" height="18" fill="#b9c4cc" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-eraser">
+      <rect x="4" y="6" width="72" height="30" rx="6" fill="#f19a94" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="4" y="6" width="30" height="30" rx="6" fill="#ffffff" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M12 14 Q20 10 26 14" fill="none" stroke="#b9c4cc" stroke-width="2.4"/></g>
+    <g id="sym-crayon">
+      <rect x="14" y="7" width="64" height="16" rx="3" fill="#e8574f" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M14 7 L2 15 L14 23 Z" fill="#e8574f" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="30" y="7" width="26" height="16" fill="#f7c948" stroke="#3f4a52" stroke-width="2"/>
+      <rect x="78" y="6" width="10" height="18" rx="3" fill="#f19a94" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    
+    <rect width="1200" height="600" fill="#f3ead9"/>
+    <rect y="600" width="1200" height="300" fill="#d8b78f"/>
+    <rect y="584" width="1200" height="16" fill="#c9a97e"/>
+    
+    <path d="M0 630 Q600 590 1200 630" fill="none" stroke="#c9a97e" stroke-width="4" opacity="0.5"/>
+    <defs>
+      <linearGradient id="glass-classroom" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#a9dcf2"/>
+        <stop offset="1" stop-color="#d9f1fb"/>
+      </linearGradient>
+    </defs>
+    <rect x="870" y="100" width="240" height="190" rx="10" fill="#ffffff" stroke="#3f4a52" stroke-width="4"/>
+    <rect x="880" y="110" width="220" height="170" rx="4" fill="url(#glass-classroom)"/>
+    <circle cx="1038.4" cy="157.6" r="20.4" fill="#f7c948"/>
+    <path d="M990 110 L990 280 M880 195 L1100 195" stroke="#ffffff" stroke-width="6"/>
+    <path d="M0 0" /><rect x="70" y="360" width="360" height="14" rx="6" fill="#c47a4e" stroke="#3f4a52" stroke-width="3"/>
+         <rect x="80" y="374" width="12" height="40" fill="#8a6b4f"/><rect x="408" y="374" width="12" height="40" fill="#8a6b4f"/>
+    
+    <g id="w-blackboard"><use href="#sym-blackboard" transform="translate(600 300) rotate(0) scale(1.55) translate(-140 -80)"/></g>
+    <g id="w-schoolbag"><use href="#sym-schoolbag" transform="translate(150 700) rotate(0) scale(1.6) translate(-48 -53)"/>
+      <use href="#sym-schoolbag" transform="translate(1050 700) rotate(0) scale(1.5) translate(-48 -53)"/></g>
+    <g id="w-ruler"><use href="#sym-ruler" transform="translate(160 340) rotate(-6) scale(1.3) translate(-70 -17)"/>
+      <use href="#sym-ruler" transform="translate(880 760) rotate(8) scale(1.4) translate(-70 -17)"/></g>
+    <g id="w-pencil"><use href="#sym-pencil" transform="translate(620 790) rotate(-12) scale(1.3) translate(-70 -15)"/>
+      <use href="#sym-pencil" transform="translate(470 730) rotate(-20) scale(1.1) translate(-70 -15)"/></g>
+    <g id="w-eraser"><use href="#sym-eraser" transform="translate(300 340) rotate(6) scale(1.3) translate(-40 -21)"/>
+      <use href="#sym-eraser" transform="translate(240 810) rotate(-8) scale(1.2) translate(-40 -21)"/></g>
+    <g id="w-crayon"><use href="#sym-crayon" transform="translate(760 660) rotate(-18) scale(1.4) translate(-46 -15)"/>
+      <use href="#sym-crayon" transform="translate(980 810) rotate(8) scale(1.3) translate(-46 -15)"/></g>
+  </g>
+</svg>

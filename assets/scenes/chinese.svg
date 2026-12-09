@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <title>中餐 · 单词贴贴</title>
+  <defs>
+    <clipPath id="frame"><rect x="2" y="2" width="1196" height="896" rx="32"/></clipPath>
+    <g id="sym-beef">
+      <ellipse cx="70" cy="88" rx="58" ry="14" fill="#3f4a52" opacity="0.08"/>
+      <path d="M18 50 Q16 26 40 22 Q66 16 84 24 Q112 20 124 40 Q134 62 116 76 Q94 92 60 88 Q26 84 20 68 Q14 60 18 50 Z" fill="#c0654e" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M40 36 Q60 30 78 36 M50 50 Q70 44 90 50 M38 64 Q58 58 78 64" fill="none" stroke="#9c4b39" stroke-width="4" stroke-linecap="round"/>
+      <path d="M104 34 Q120 40 120 54" fill="none" stroke="#f4e4d2" stroke-width="8" stroke-linecap="round"/></g>
+    <g id="sym-chicken">
+      <ellipse cx="66" cy="44" rx="46" ry="34" transform="rotate(-14 66 44)" fill="#c98a4b" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="62" cy="40" rx="30" ry="20" transform="rotate(-14 62 40)" fill="#e0a96a"/>
+      <path d="M104 60 Q120 68 122 76" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+      <path d="M104 60 Q120 68 122 76" fill="none" stroke="#3f4a52" stroke-width="12" stroke-linecap="round" opacity="0.25"/>
+      <circle cx="120" cy="78" r="9" fill="#ffffff" stroke="#3f4a52" stroke-width="2.8"/>
+      <circle cx="126" cy="82" r="5.5" fill="#ffffff" stroke="#3f4a52" stroke-width="2.4"/></g>
+    <g id="sym-noodles">
+      <path d="M20 44 L130 44 Q126 104 75 104 Q24 104 20 44 Z" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M28 52 Q40 66 30 78 M52 52 Q64 66 54 80 M76 52 Q88 66 78 80 M100 52 Q112 66 102 78" fill="none" stroke="#e2b02f" stroke-width="4" stroke-linecap="round"/>
+      <path d="M118 10 L92 42 M130 16 L104 48"  stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke="#8a6b4f"/>
+      <ellipse cx="75" cy="44" rx="55" ry="10" fill="#f6dfa8" stroke="#3f4a52" stroke-width="2.8"/>
+      <path d="M44 36 Q50 30 56 36 M70 32 Q76 26 82 32 M96 36 Q102 30 108 36" fill="none" stroke="#7cc47f" stroke-width="3"/></g>
+    <g id="sym-soup">
+      <path d="M16 42 L124 42 Q118 102 70 102 Q22 102 16 42 Z" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <ellipse cx="70" cy="42" rx="54" ry="11" fill="#f0b45e" stroke="#3f4a52" stroke-width="3"/>
+      <path d="M40 36 Q46 30 52 36 M66 32 Q72 26 78 32" fill="none" stroke="#7cc47f" stroke-width="3"/>
+      <path d="M52 18 Q44 6 54 0 M70 16 Q62 2 72 -4 M88 18 Q80 6 90 0" fill="none" stroke="#8a9aa0" stroke-width="3" opacity="0.6" stroke-linecap="round"/></g>
+    <g id="sym-vegetable">
+      <path d="M60 50 Q50 20 30 8 Q20 30 34 48 Q30 20 46 10 Q60 22 60 46" fill="#7cc47f" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M60 46 Q70 16 92 8 Q104 30 88 50 Q88 22 70 12 Q60 24 60 46" fill="#4f8f5f" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M46 44 Q38 74 44 112 Q52 120 60 112 Q66 78 62 46 Z" fill="#eef3e6" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M52 54 L52 104 M56 60 L56 98" fill="none" stroke="#cdd8c2" stroke-width="3"/>
+      <path d="M72 44 Q78 74 72 110 Q66 118 60 112 Q66 78 66 48 Z" fill="#f6f8ee" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-tomato">
+      <circle cx="48" cy="52" r="38" fill="#e8574f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M48 16 L58 6 L54 20 L70 16 L58 28 L48 24 L38 34 L36 20 L26 22 L36 12 Z" fill="#7cc47f" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M26 40 Q22 52 26 66" fill="none" stroke="#f19a94" stroke-width="4" opacity="0.7" stroke-linecap="round"/>
+      <path d="M48 16 L48 30" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-potato">
+      <path d="M18 44 Q14 22 40 14 Q70 4 98 18 Q114 30 102 54 Q90 74 58 72 Q28 70 18 44 Z" fill="#c9a06c" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <g fill="#9c7848"><ellipse cx="42" cy="34" rx="3" ry="2.4"/><ellipse cx="70" cy="28" rx="2.6" ry="2"/><ellipse cx="84" cy="48" rx="3" ry="2.4"/><ellipse cx="56" cy="54" rx="2.6" ry="2"/></g>
+      <path d="M28 30 Q36 20 48 22" fill="none" stroke="#e5c79a" stroke-width="4" opacity="0.7" stroke-linecap="round"/></g>
+    <g id="sym-carrot">
+      <path d="M40 34 Q30 10 40 0 Q54 10 50 36 M50 34 Q58 8 70 4 Q76 20 58 40 M34 36 Q18 16 22 4 Q38 12 42 32" fill="#7cc47f" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M54 28 L34 100 Q32 112 46 112 Q60 112 58 100 L66 30 Z" fill="#f19a42" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M48 48 L52 58 M42 68 L48 76 M40 86 L46 92"  stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke="#e2b02f"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    
+    <rect width="1200" height="640" fill="#f2e0cc"/>
+    <rect y="640" width="1200" height="260" fill="#b98a62"/>
+    <rect y="624" width="1200" height="16" fill="#a97a52"/>
+    
+    <path d="M0 670 Q600 630 1200 670" fill="none" stroke="#a97a52" stroke-width="4" opacity="0.5"/><g fill="#e8574f" stroke="#3f4a52" stroke-width="3">
+           <ellipse cx="260" cy="150" rx="34" ry="42"/><rect x="252" y="100" width="16" height="18"/>
+           <ellipse cx="600" cy="130" rx="34" ry="42"/><rect x="592" y="80" width="16" height="18"/>
+           <ellipse cx="940" cy="150" rx="34" ry="42"/><rect x="932" y="100" width="16" height="18"/>
+         </g>
+         <g stroke="#e2b02f" stroke-width="3" opacity="0.7">
+           <path d="M226 128 L294 128 M234 150 L286 150 M226 172 L294 172"/>
+           <path d="M566 108 L634 108 M574 130 L626 130 M566 152 L634 152"/>
+           <path d="M906 128 L974 128 M914 150 L966 150 M906 172 L974 172"/>
+         </g>
+         <ellipse cx="600" cy="690" rx="430" ry="90" fill="#c98a58" stroke="#3f4a52" stroke-width="4"/>
+    
+    <g id="w-beef"><use href="#sym-beef" transform="translate(270 650) rotate(0) scale(1.3) translate(-70 -52)"/>
+      <use href="#sym-beef" transform="translate(770 760) rotate(0) scale(1.05) translate(-70 -52)"/></g>
+    <g id="w-chicken"><use href="#sym-chicken" transform="translate(480 640) rotate(0) scale(1.2) translate(-65 -43)"/>
+      <use href="#sym-chicken" transform="translate(760 840) rotate(0) scale(1) translate(-65 -43)"/></g>
+    <g id="w-noodles"><use href="#sym-noodles" transform="translate(690 640) rotate(0) scale(1.25) translate(-75 -58)"/>
+      <use href="#sym-noodles" transform="translate(390 830) rotate(0) scale(1.05) translate(-75 -58)"/></g>
+    <g id="w-soup"><use href="#sym-soup" transform="translate(880 640) rotate(0) scale(1.2) translate(-70 -55)"/>
+      <use href="#sym-soup" transform="translate(1060 820) rotate(0) scale(1) translate(-70 -55)"/></g>
+    <g id="w-vegetable"><use href="#sym-vegetable" transform="translate(1070 650) rotate(0) scale(1.15) translate(-60 -64)"/>
+      <use href="#sym-vegetable" transform="translate(180 820) rotate(0) scale(1.05) translate(-60 -64)"/></g>
+    <g id="w-tomato"><use href="#sym-tomato" transform="translate(430 490) rotate(0) scale(1.2) translate(-48 -48)"/>
+      <use href="#sym-tomato" transform="translate(1060 500) rotate(0) scale(1.1) translate(-48 -48)"/></g>
+    <g id="w-potato"><use href="#sym-potato" transform="translate(620 500) rotate(0) scale(1.2) translate(-58 -42)"/>
+      <use href="#sym-potato" transform="translate(330 500) rotate(0) scale(1.15) translate(-58 -42)"/></g>
+    <g id="w-carrot"><use href="#sym-carrot" transform="translate(800 490) rotate(0) scale(1.15) translate(-54 -64)"/>
+      <use href="#sym-carrot" transform="translate(220 500) rotate(0) scale(1.15) translate(-54 -64)"/></g>
+  </g>
+</svg>

@@ -1,0 +1,194 @@
+{
+  "id": "airport-svg",
+  "title": "机场出发 · SVG",
+  "image": "./assets/scenes/airport-unlimited-t08.svg",
+  "imageSize": [
+    1024,
+    840.76
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "airplane",
+      "zh": "飞机",
+      "syllables": [
+        "air",
+        "plane"
+      ],
+      "audio": "assets/audio/airplane.mp3",
+      "sentence": "The airplane flies very fast.",
+      "sentenceZh": "飞机飞得很快。",
+      "id": "airplane",
+      "sticker": "assets/stickers-svg/airplane.png",
+      "instances": [
+        {
+          "x": 0.3837510943412781,
+          "y": 0.39904335060539325,
+          "w": 0.254392147064209,
+          "h": 0.1749135816235504,
+          "selector": "#aircraft > use:nth-of-type(8)"
+        },
+        {
+          "x": 0.5976943373680115,
+          "y": 0.4219274869675513,
+          "w": 0.21670442819595337,
+          "h": 0.17951660882210824,
+          "selector": "#aircraft > use:nth-of-type(9)"
+        },
+        {
+          "x": 0.4128595292568207,
+          "y": 0.559821966819525,
+          "w": 0.13231584429740906,
+          "h": 0.03885080982381802,
+          "selector": "#aircraft > use:nth-of-type(10)"
+        },
+        {
+          "x": 0.6873201131820679,
+          "y": 0.6025339807742344,
+          "w": 0.12691521644592285,
+          "h": 0.03804143610150907,
+          "selector": "#aircraft > use:nth-of-type(11)"
+        },
+        {
+          "x": 0.41075900197029114,
+          "y": 0.6485643979519774,
+          "w": 0.14851781725883484,
+          "h": 0.05341989980579096,
+          "selector": "#aircraft > use:nth-of-type(12)"
+        }
+      ],
+      "audioZh": "assets/audio/airplane-zh.mp3"
+    },
+    {
+      "en": "suitcase",
+      "zh": "行李箱",
+      "syllables": [
+        "suit",
+        "case"
+      ],
+      "audio": "assets/audio/suitcase.mp3",
+      "sentence": "My suitcase is very heavy.",
+      "sentenceZh": "我的行李箱很重。",
+      "id": "suitcase",
+      "sticker": "assets/stickers-svg/suitcase.png",
+      "instances": [
+        {
+          "x": 0.36230599880218506,
+          "y": 0.47502241041062665,
+          "w": 0.0488276481628418,
+          "h": 0.057091337777375115,
+          "selector": "#vehicles > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.7665989995002747,
+          "y": 0.5225033699101435,
+          "w": 0.04492145776748657,
+          "h": 0.052524064149382994,
+          "selector": "#vehicles > use:nth-of-type(5)"
+        },
+        {
+          "x": 0.9003868103027344,
+          "y": 0.5404395750864184,
+          "w": 0.0488276481628418,
+          "h": 0.057091337777375115,
+          "selector": "#vehicles > use:nth-of-type(6)"
+        },
+        {
+          "x": 0.36523565649986267,
+          "y": 0.5654170557816681,
+          "w": 0.0488276481628418,
+          "h": 0.05709130147933393,
+          "selector": "#vehicles > use:nth-of-type(2)"
+        },
+        {
+          "x": 0.6777327060699463,
+          "y": 0.5836862591877602,
+          "w": 0.04199177026748657,
+          "h": 0.049098581704858014,
+          "selector": "#vehicles > use:nth-of-type(4)"
+        },
+        {
+          "x": 0.556640088558197,
+          "y": 0.674842074482419,
+          "w": 0.0488276481628418,
+          "h": 0.05709137407541629,
+          "selector": "#vehicles > use:nth-of-type(3)"
+        },
+        {
+          "x": 0.28515830636024475,
+          "y": 0.6797424552343517,
+          "w": 0.05468696355819702,
+          "h": 0.06394226636838388,
+          "selector": "#vehicles > use:nth-of-type(7)"
+        },
+        {
+          "x": 0.01855926588177681,
+          "y": 0.7534854105105189,
+          "w": 0.054686982184648514,
+          "h": 0.06394233896446624,
+          "selector": "#vehicles > use:nth-of-type(8)"
+        },
+        {
+          "x": 0.3447280526161194,
+          "y": 0.7888820987353181,
+          "w": 0.06738215684890747,
+          "h": 0.07878598732995094,
+          "selector": "#vehicles > use:nth-of-type(9)"
+        }
+      ],
+      "audioZh": "assets/audio/suitcase-zh.mp3"
+    },
+    {
+      "en": "bus",
+      "zh": "巴士",
+      "syllables": [
+        "bus"
+      ],
+      "audio": "assets/audio/bus.mp3",
+      "sentence": "The bus is big.",
+      "sentenceZh": "巴士很大。",
+      "id": "bus",
+      "sticker": "assets/stickers-svg/bus.png",
+      "instances": [
+        {
+          "x": 0.8065205216407776,
+          "y": 0.6690616114239518,
+          "w": 0.16292816400527954,
+          "h": 0.11373519330304044,
+          "selector": "#foreground-buses > use:nth-of-type(2)"
+        },
+        {
+          "x": 0.6005849838256836,
+          "y": 0.7236076216594187,
+          "w": 0.18945133686065674,
+          "h": 0.13225031593815045,
+          "selector": "#foreground-buses > use:nth-of-type(1)"
+        }
+      ],
+      "audioZh": "assets/audio/bus-zh.mp3"
+    },
+    {
+      "en": "tower",
+      "zh": "塔",
+      "syllables": [
+        "tow",
+        "er"
+      ],
+      "audio": "assets/audio/tower.mp3",
+      "sentence": "The tower is very tall.",
+      "sentenceZh": "这座塔非常高。",
+      "id": "tower",
+      "sticker": "assets/stickers-svg/tower.png",
+      "instances": [
+        {
+          "x": 0.8017549514770508,
+          "y": 0.15269422573664695,
+          "w": 0.1738264560699463,
+          "h": 0.39726057231266726,
+          "selector": "#airport-tower"
+        }
+      ],
+      "audioZh": "assets/audio/tower-zh.mp3"
+    }
+  ]
+}

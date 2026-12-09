@@ -1,0 +1,142 @@
+{
+  "id": "campus",
+  "title": "校园",
+  "image": "./assets/scenes/campus.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "boy",
+      "zh": "男孩",
+      "id": "boy",
+      "sticker": "assets/stickers-l1/boy.svg",
+      "audio": "assets/audio-l1/boy.mp3",
+      "audioZh": "assets/audio-l1/boy-zh.mp3",
+      "instances": [
+        {
+          "x": 0.10958,
+          "y": 0.73278,
+          "w": 0.0975,
+          "h": 0.24556,
+          "selector": "#w-boy > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.75792,
+          "y": 0.59278,
+          "w": 0.0675,
+          "h": 0.17,
+          "selector": "#w-boy > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "girl",
+      "zh": "女孩",
+      "id": "girl",
+      "sticker": "assets/stickers-l1/girl.svg",
+      "audio": "assets/audio-l1/girl.mp3",
+      "audioZh": "assets/audio-l1/girl-zh.mp3",
+      "instances": [
+        {
+          "x": 0.26792,
+          "y": 0.73278,
+          "w": 0.0975,
+          "h": 0.24556,
+          "selector": "#w-girl > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.87646,
+          "y": 0.58639,
+          "w": 0.06375,
+          "h": 0.16056,
+          "selector": "#w-girl > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "student",
+      "zh": "学生",
+      "id": "student",
+      "sticker": "assets/stickers-l1/student.svg",
+      "audio": "assets/audio-l1/student.mp3",
+      "audioZh": "assets/audio-l1/student-zh.mp3",
+      "instances": [
+        {
+          "x": 0.41792,
+          "y": 0.73278,
+          "w": 0.0975,
+          "h": 0.24556,
+          "selector": "#w-student > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "pupil",
+      "zh": "小学生",
+      "id": "pupil",
+      "sticker": "assets/stickers-l1/pupil.svg",
+      "audio": "assets/audio-l1/pupil.mp3",
+      "audioZh": "assets/audio-l1/pupil-zh.mp3",
+      "instances": [
+        {
+          "x": 0.21625,
+          "y": 0.58167,
+          "w": 0.0675,
+          "h": 0.17,
+          "selector": "#w-pupil > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.59958,
+          "y": 0.58167,
+          "w": 0.0675,
+          "h": 0.17,
+          "selector": "#w-pupil > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "children",
+      "zh": "孩子们",
+      "id": "children",
+      "sticker": "assets/stickers-l1/children.svg",
+      "audio": "assets/audio-l1/children.mp3",
+      "audioZh": "assets/audio-l1/children-zh.mp3",
+      "instances": [
+        {
+          "x": 0.5625,
+          "y": 0.77778,
+          "w": 0.20833,
+          "h": 0.17778,
+          "selector": "#w-children > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "kid",
+      "zh": "小孩",
+      "id": "kid",
+      "sticker": "assets/stickers-l1/kid.svg",
+      "audio": "assets/audio-l1/kid.mp3",
+      "audioZh": "assets/audio-l1/kid-zh.mp3",
+      "instances": [
+        {
+          "x": 0.86438,
+          "y": 0.77694,
+          "w": 0.07125,
+          "h": 0.17944,
+          "selector": "#w-kid > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.06625,
+          "y": 0.58167,
+          "w": 0.0675,
+          "h": 0.17,
+          "selector": "#w-kid > use:nth-of-type(2)"
+        }
+      ]
+    }
+  ]
+}

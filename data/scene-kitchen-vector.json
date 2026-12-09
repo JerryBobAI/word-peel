@@ -1,0 +1,211 @@
+{
+  "id": "kitchen-vector",
+  "title": "厨房探秘 · 手绘矢量",
+  "image": "./assets/scenes/kitchen-vector.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "apple",
+      "zh": "苹果",
+      "syllables": [
+        "ap",
+        "ple"
+      ],
+      "sentence": "The apple is red and sweet.",
+      "sentenceZh": "苹果又红又甜。",
+      "id": "apple",
+      "sticker": "assets/stickers-kitchen/apple.png",
+      "audio": "assets/audio-kitchen/apple.mp3",
+      "instances": [
+        {
+          "x": 0.14493,
+          "y": 0.61297,
+          "w": 0.04247,
+          "h": 0.06235,
+          "selector": "#apples > use:nth-of-type(2)"
+        },
+        {
+          "x": 0.19507,
+          "y": 0.62202,
+          "w": 0.0442,
+          "h": 0.06489,
+          "selector": "#apples > use:nth-of-type(3)"
+        },
+        {
+          "x": 0.0948,
+          "y": 0.62391,
+          "w": 0.04073,
+          "h": 0.0598,
+          "selector": "#apples > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.2448,
+          "y": 0.62835,
+          "w": 0.04073,
+          "h": 0.0598,
+          "selector": "#apples > use:nth-of-type(4)"
+        }
+      ],
+      "audioZh": "assets/audio-kitchen/apple-zh.mp3"
+    },
+    {
+      "en": "banana",
+      "zh": "香蕉",
+      "syllables": [
+        "ba",
+        "na",
+        "na"
+      ],
+      "sentence": "The banana is yellow.",
+      "sentenceZh": "香蕉是黄色的。",
+      "id": "banana",
+      "sticker": "assets/stickers-kitchen/banana.png",
+      "audio": "assets/audio-kitchen/banana.mp3",
+      "instances": [
+        {
+          "x": 0.07767,
+          "y": 0.6653,
+          "w": 0.06135,
+          "h": 0.04705,
+          "selector": "#bananas > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.19784,
+          "y": 0.66944,
+          "w": 0.05918,
+          "h": 0.03705,
+          "selector": "#bananas > use:nth-of-type(3)"
+        },
+        {
+          "x": 0.14034,
+          "y": 0.67984,
+          "w": 0.05918,
+          "h": 0.03705,
+          "selector": "#bananas > use:nth-of-type(2)"
+        }
+      ],
+      "audioZh": "assets/audio-kitchen/banana-zh.mp3"
+    },
+    {
+      "en": "cup",
+      "zh": "杯子",
+      "syllables": [
+        "cup"
+      ],
+      "sentence": "I drink milk from a cup.",
+      "sentenceZh": "我用杯子喝牛奶。",
+      "id": "cup",
+      "sticker": "assets/stickers-kitchen/cup.png",
+      "audio": "assets/audio-kitchen/cup.mp3",
+      "instances": [
+        {
+          "x": 0.77417,
+          "y": 0.65778,
+          "w": 0.04083,
+          "h": 0.04889,
+          "selector": "#cups > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.82403,
+          "y": 0.66178,
+          "w": 0.0392,
+          "h": 0.04693,
+          "selector": "#cups > use:nth-of-type(2)"
+        },
+        {
+          "x": 0.8739,
+          "y": 0.66578,
+          "w": 0.03757,
+          "h": 0.04498,
+          "selector": "#cups > use:nth-of-type(3)"
+        }
+      ],
+      "audioZh": "assets/audio-kitchen/cup-zh.mp3"
+    },
+    {
+      "en": "spoon",
+      "zh": "勺子",
+      "syllables": [
+        "spoon"
+      ],
+      "sentence": "I eat soup with a spoon.",
+      "sentenceZh": "我用勺子喝汤。",
+      "id": "spoon",
+      "sticker": "assets/stickers-kitchen/spoon.png",
+      "audio": "assets/audio-kitchen/spoon.mp3",
+      "instances": [
+        {
+          "x": 0.68942,
+          "y": 0.67563,
+          "w": 0.07131,
+          "h": 0.03839,
+          "selector": "#spoons > use:nth-of-type(3)"
+        },
+        {
+          "x": 0.53137,
+          "y": 0.67989,
+          "w": 0.07081,
+          "h": 0.03222,
+          "selector": "#spoons > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.61085,
+          "y": 0.68285,
+          "w": 0.07021,
+          "h": 0.02748,
+          "selector": "#spoons > use:nth-of-type(2)"
+        }
+      ],
+      "audioZh": "assets/audio-kitchen/spoon-zh.mp3"
+    },
+    {
+      "en": "pot",
+      "zh": "锅",
+      "syllables": [
+        "pot"
+      ],
+      "sentence": "The pot is on the stove.",
+      "sentenceZh": "锅放在炉子上。",
+      "id": "pot",
+      "sticker": "assets/stickers-kitchen/pot.png",
+      "audio": "assets/audio-kitchen/pot.mp3",
+      "instances": [
+        {
+          "x": 0.32667,
+          "y": 0.61444,
+          "w": 0.09333,
+          "h": 0.07889,
+          "selector": "#pots > use:nth-of-type(1)"
+        }
+      ],
+      "audioZh": "assets/audio-kitchen/pot-zh.mp3"
+    },
+    {
+      "en": "kettle",
+      "zh": "水壶",
+      "syllables": [
+        "ket",
+        "tle"
+      ],
+      "sentence": "The kettle is hot.",
+      "sentenceZh": "水壶是热的。",
+      "id": "kettle",
+      "sticker": "assets/stickers-kitchen/kettle.png",
+      "audio": "assets/audio-kitchen/kettle.mp3",
+      "instances": [
+        {
+          "x": 0.441,
+          "y": 0.62444,
+          "w": 0.06567,
+          "h": 0.08,
+          "selector": "#kettles > use:nth-of-type(1)"
+        }
+      ],
+      "audioZh": "assets/audio-kitchen/kettle-zh.mp3"
+    }
+  ]
+}

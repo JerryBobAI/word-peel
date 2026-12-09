@@ -1,0 +1,142 @@
+{
+  "id": "western",
+  "title": "西餐厅",
+  "image": "./assets/scenes/western.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "sandwich",
+      "zh": "三明治",
+      "id": "sandwich",
+      "sticker": "assets/stickers-l1/sandwich.svg",
+      "audio": "assets/audio-l1/sandwich.mp3",
+      "audioZh": "assets/audio-l1/sandwich-zh.mp3",
+      "instances": [
+        {
+          "x": 0.16854,
+          "y": 0.61089,
+          "w": 0.14625,
+          "h": 0.156,
+          "selector": "#w-sandwich > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.68208,
+          "y": 0.62533,
+          "w": 0.11917,
+          "h": 0.12711,
+          "selector": "#w-sandwich > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "salad",
+      "zh": "沙拉",
+      "id": "salad",
+      "sticker": "assets/stickers-l1/salad.svg",
+      "audio": "assets/audio-l1/salad.mp3",
+      "audioZh": "assets/audio-l1/salad-zh.mp3",
+      "instances": [
+        {
+          "x": 0.36292,
+          "y": 0.61378,
+          "w": 0.14083,
+          "h": 0.15022,
+          "selector": "#w-salad > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.87917,
+          "y": 0.79778,
+          "w": 0.10833,
+          "h": 0.11556,
+          "selector": "#w-salad > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "tea",
+      "zh": "茶",
+      "id": "tea",
+      "sticker": "assets/stickers-l1/tea.svg",
+      "audio": "assets/audio-l1/tea.mp3",
+      "audioZh": "assets/audio-l1/tea-zh.mp3",
+      "instances": [
+        {
+          "x": 0.55937,
+          "y": 0.60417,
+          "w": 0.11458,
+          "h": 0.14722,
+          "selector": "#w-tea > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.21625,
+          "y": 0.813,
+          "w": 0.10083,
+          "h": 0.12956,
+          "selector": "#w-tea > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "chocolate",
+      "zh": "巧克力",
+      "id": "chocolate",
+      "sticker": "assets/stickers-l1/chocolate.svg",
+      "audio": "assets/audio-l1/chocolate.mp3",
+      "audioZh": "assets/audio-l1/chocolate-zh.mp3",
+      "instances": [
+        {
+          "x": 0.81167,
+          "y": 0.61911,
+          "w": 0.11,
+          "h": 0.11733,
+          "selector": "#w-chocolate > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.445,
+          "y": 0.83022,
+          "w": 0.11,
+          "h": 0.11733,
+          "selector": "#w-chocolate > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "sushi",
+      "zh": "寿司",
+      "id": "sushi",
+      "sticker": "assets/stickers-l1/sushi.svg",
+      "audio": "assets/audio-l1/sushi.mp3",
+      "audioZh": "assets/audio-l1/sushi-zh.mp3",
+      "instances": [
+        {
+          "x": 0.57208,
+          "y": 0.85511,
+          "w": 0.1225,
+          "h": 0.112,
+          "selector": "#w-sushi > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "juice",
+      "zh": "果汁",
+      "id": "juice",
+      "sticker": "assets/stickers-l1/juice.svg",
+      "audio": "assets/audio-l1/juice.mp3",
+      "audioZh": "assets/audio-l1/juice-zh.mp3",
+      "instances": [
+        {
+          "x": 0.31808,
+          "y": 0.82767,
+          "w": 0.0805,
+          "h": 0.14467,
+          "selector": "#w-juice > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "body",
+  "title": "身体",
+  "image": "./assets/scenes/body.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "head",
+      "zh": "头",
+      "id": "head",
+      "sticker": "assets/stickers-l1/head.svg",
+      "audio": "assets/audio-l1/head.mp3",
+      "audioZh": "assets/audio-l1/head-zh.mp3",
+      "instances": [
+        {
+          "x": 0.18625,
+          "y": 0.276,
+          "w": 0.1275,
+          "h": 0.18133,
+          "selector": "#w-head > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.76792,
+          "y": 0.264,
+          "w": 0.0975,
+          "h": 0.13867,
+          "selector": "#w-head > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "body",
+      "zh": "身体",
+      "id": "body",
+      "sticker": "assets/stickers-l1/body.svg",
+      "audio": "assets/audio-l1/body.mp3",
+      "audioZh": "assets/audio-l1/body-zh.mp3",
+      "instances": [
+        {
+          "x": 0.4,
+          "y": 0.27511,
+          "w": 0.13333,
+          "h": 0.22756,
+          "selector": "#w-body > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "arm",
+      "zh": "胳膊",
+      "id": "arm",
+      "sticker": "assets/stickers-l1/arm.svg",
+      "audio": "assets/audio-l1/arm.mp3",
+      "audioZh": "assets/audio-l1/arm-zh.mp3",
+      "instances": [
+        {
+          "x": 0.60516,
+          "y": 0.24682,
+          "w": 0.17302,
+          "h": 0.17302,
+          "selector": "#w-arm > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.15221,
+          "y": 0.60812,
+          "w": 0.12891,
+          "h": 0.11709,
+          "selector": "#w-arm > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "leg",
+      "zh": "腿",
+      "id": "leg",
+      "sticker": "assets/stickers-l1/leg.svg",
+      "audio": "assets/audio-l1/leg.mp3",
+      "audioZh": "assets/audio-l1/leg-zh.mp3",
+      "instances": [
+        {
+          "x": 0.75679,
+          "y": 0.45874,
+          "w": 0.11975,
+          "h": 0.23807,
+          "selector": "#w-leg > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "glasses",
+      "zh": "眼镜",
+      "id": "glasses",
+      "sticker": "assets/stickers-l1/glasses.svg",
+      "audio": "assets/audio-l1/glasses.mp3",
+      "audioZh": "assets/audio-l1/glasses-zh.mp3",
+      "instances": [
+        {
+          "x": 0.27196,
+          "y": 0.70134,
+          "w": 0.15608,
+          "h": 0.10842,
+          "selector": "#w-glasses > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.62094,
+          "y": 0.75035,
+          "w": 0.12479,
+          "h": 0.09929,
+          "selector": "#w-glasses > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "cap",
+      "zh": "帽子",
+      "id": "cap",
+      "sticker": "assets/stickers-l1/cap.svg",
+      "audio": "assets/audio-l1/cap.mp3",
+      "audioZh": "assets/audio-l1/cap-zh.mp3",
+      "instances": [
+        {
+          "x": 0.425,
+          "y": 0.69093,
+          "w": 0.18333,
+          "h": 0.1737,
+          "selector": "#w-cap > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.81217,
+          "y": 0.77534,
+          "w": 0.14232,
+          "h": 0.13821,
+          "selector": "#w-cap > use:nth-of-type(2)"
+        }
+      ]
+    }
+  ]
+}

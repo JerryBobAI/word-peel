@@ -1,0 +1,100 @@
+{
+  "default": "classroom",
+  "scenes": [
+    {
+      "id": "classroom",
+      "title": "教室",
+      "emoji": "🏫"
+    },
+    {
+      "id": "campus",
+      "title": "校园",
+      "emoji": "🎒"
+    },
+    {
+      "id": "family",
+      "title": "家庭",
+      "emoji": "👨‍👩‍👧"
+    },
+    {
+      "id": "body",
+      "title": "身体",
+      "emoji": "🧒"
+    },
+    {
+      "id": "jobs",
+      "title": "职业",
+      "emoji": "👩‍⚕️"
+    },
+    {
+      "id": "zoo",
+      "title": "动物园",
+      "emoji": "🦒"
+    },
+    {
+      "id": "fruit",
+      "title": "水果店",
+      "emoji": "🍉"
+    },
+    {
+      "id": "kitchen",
+      "title": "厨房",
+      "emoji": "🍳"
+    },
+    {
+      "id": "chinese",
+      "title": "中餐",
+      "emoji": "🥢"
+    },
+    {
+      "id": "western",
+      "title": "西餐厅",
+      "emoji": "🥪"
+    },
+    {
+      "id": "home",
+      "title": "家居",
+      "emoji": "🛋️"
+    },
+    {
+      "id": "clothes",
+      "title": "服装店",
+      "emoji": "👗"
+    },
+    {
+      "id": "shop",
+      "title": "商店",
+      "emoji": "🛒"
+    },
+    {
+      "id": "park",
+      "title": "公园",
+      "emoji": "🏀"
+    },
+    {
+      "id": "nature",
+      "title": "大自然",
+      "emoji": "🌲"
+    },
+    {
+      "id": "town",
+      "title": "小镇街道",
+      "emoji": "🏙️"
+    },
+    {
+      "id": "farm",
+      "title": "农场",
+      "emoji": "🚜"
+    },
+    {
+      "id": "weather",
+      "title": "天气",
+      "emoji": "🌤️"
+    },
+    {
+      "id": "seasons",
+      "title": "季节",
+      "emoji": "🍂"
+    }
+  ]
+}

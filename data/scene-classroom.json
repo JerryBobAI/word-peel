@@ -1,0 +1,149 @@
+{
+  "id": "classroom",
+  "title": "教室",
+  "image": "./assets/scenes/classroom.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "blackboard",
+      "zh": "黑板",
+      "id": "blackboard",
+      "sticker": "assets/stickers-l1/blackboard.svg",
+      "audio": "assets/audio-l1/blackboard.mp3",
+      "audioZh": "assets/audio-l1/blackboard-zh.mp3",
+      "instances": [
+        {
+          "x": 0.31917,
+          "y": 0.19556,
+          "w": 0.36167,
+          "h": 0.27556,
+          "selector": "#w-blackboard > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "schoolbag",
+      "zh": "书包",
+      "id": "schoolbag",
+      "sticker": "assets/stickers-l1/schoolbag.svg",
+      "audio": "assets/audio-l1/schoolbag.mp3",
+      "audioZh": "assets/audio-l1/schoolbag-zh.mp3",
+      "instances": [
+        {
+          "x": 0.061,
+          "y": 0.68356,
+          "w": 0.128,
+          "h": 0.18844,
+          "selector": "#w-schoolbag > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.815,
+          "y": 0.68944,
+          "w": 0.12,
+          "h": 0.17667,
+          "selector": "#w-schoolbag > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "ruler",
+      "zh": "尺子",
+      "id": "ruler",
+      "sticker": "assets/stickers-l1/ruler.svg",
+      "audio": "assets/audio-l1/ruler.mp3",
+      "audioZh": "assets/audio-l1/ruler-zh.mp3",
+      "instances": [
+        {
+          "x": 0.05599,
+          "y": 0.34279,
+          "w": 0.15469,
+          "h": 0.06998,
+          "selector": "#w-ruler > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.6497,
+          "y": 0.8031,
+          "w": 0.16726,
+          "h": 0.08268,
+          "selector": "#w-ruler > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "pencil",
+      "zh": "铅笔",
+      "id": "pencil",
+      "sticker": "assets/stickers-l1/pencil.svg",
+      "audio": "assets/audio-l1/pencil.mp3",
+      "audioZh": "assets/audio-l1/pencil-zh.mp3",
+      "instances": [
+        {
+          "x": 0.43911,
+          "y": 0.83556,
+          "w": 0.15511,
+          "h": 0.08443,
+          "selector": "#w-pencil > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.32667,
+          "y": 0.76462,
+          "w": 0.13,
+          "h": 0.09298,
+          "selector": "#w-pencil > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "eraser",
+      "zh": "橡皮",
+      "id": "eraser",
+      "sticker": "assets/stickers-l1/eraser.svg",
+      "audio": "assets/audio-l1/eraser.mp3",
+      "audioZh": "assets/audio-l1/eraser-zh.mp3",
+      "instances": [
+        {
+          "x": 0.20453,
+          "y": 0.34157,
+          "w": 0.09095,
+          "h": 0.07241,
+          "selector": "#w-eraser > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.15747,
+          "y": 0.86485,
+          "w": 0.08507,
+          "h": 0.0703,
+          "selector": "#w-eraser > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "crayon",
+      "zh": "蜡笔",
+      "id": "crayon",
+      "sticker": "assets/stickers-l1/crayon.svg",
+      "audio": "assets/audio-l1/crayon.mp3",
+      "audioZh": "assets/audio-l1/crayon-zh.mp3",
+      "instances": [
+        {
+          "x": 0.57689,
+          "y": 0.68903,
+          "w": 0.1129,
+          "h": 0.08861,
+          "selector": "#w-crayon > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.76506,
+          "y": 0.8693,
+          "w": 0.10322,
+          "h": 0.06141,
+          "selector": "#w-crayon > use:nth-of-type(2)"
+        }
+      ]
+    }
+  ]
+}

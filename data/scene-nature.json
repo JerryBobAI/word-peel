@@ -1,0 +1,197 @@
+{
+  "id": "nature",
+  "title": "大自然",
+  "image": "./assets/scenes/nature.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "forest",
+      "zh": "森林",
+      "id": "forest",
+      "sticker": "assets/stickers-l1/forest.svg",
+      "audio": "assets/audio-l1/forest.mp3",
+      "audioZh": "assets/audio-l1/forest-zh.mp3",
+      "instances": [
+        {
+          "x": 0.06667,
+          "y": 0.67111,
+          "w": 0.2,
+          "h": 0.21333,
+          "selector": "#w-forest > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.78333,
+          "y": 0.68889,
+          "w": 0.16667,
+          "h": 0.17778,
+          "selector": "#w-forest > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "lake",
+      "zh": "湖",
+      "id": "lake",
+      "sticker": "assets/stickers-l1/lake.svg",
+      "audio": "assets/audio-l1/lake.mp3",
+      "audioZh": "assets/audio-l1/lake-zh.mp3",
+      "instances": [
+        {
+          "x": 0.40104,
+          "y": 0.79722,
+          "w": 0.19792,
+          "h": 0.13889,
+          "selector": "#w-lake > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.76604,
+          "y": 0.84167,
+          "w": 0.13458,
+          "h": 0.09444,
+          "selector": "#w-lake > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "hill",
+      "zh": "小山",
+      "id": "hill",
+      "sticker": "assets/stickers-l1/hill.svg",
+      "audio": "assets/audio-l1/hill.mp3",
+      "audioZh": "assets/audio-l1/hill-zh.mp3",
+      "instances": [
+        {
+          "x": 0.24229,
+          "y": 0.64083,
+          "w": 0.18208,
+          "h": 0.14056,
+          "selector": "#w-hill > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.60813,
+          "y": 0.64194,
+          "w": 0.15042,
+          "h": 0.11611,
+          "selector": "#w-hill > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "island",
+      "zh": "岛",
+      "id": "island",
+      "sticker": "assets/stickers-l1/island.svg",
+      "audio": "assets/audio-l1/island.mp3",
+      "audioZh": "assets/audio-l1/island-zh.mp3",
+      "instances": [
+        {
+          "x": 0.43792,
+          "y": 0.54639,
+          "w": 0.1575,
+          "h": 0.15167,
+          "selector": "#w-island > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "cave",
+      "zh": "山洞",
+      "id": "cave",
+      "sticker": "assets/stickers-l1/cave.svg",
+      "audio": "assets/audio-l1/cave.mp3",
+      "audioZh": "assets/audio-l1/cave-zh.mp3",
+      "instances": [
+        {
+          "x": 0.12083,
+          "y": 0.5,
+          "w": 0.15833,
+          "h": 0.15556,
+          "selector": "#w-cave > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.70375,
+          "y": 0.48556,
+          "w": 0.1425,
+          "h": 0.14,
+          "selector": "#w-cave > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "bamboo",
+      "zh": "竹子",
+      "id": "bamboo",
+      "sticker": "assets/stickers-l1/bamboo.svg",
+      "audio": "assets/audio-l1/bamboo.mp3",
+      "audioZh": "assets/audio-l1/bamboo-zh.mp3",
+      "instances": [
+        {
+          "x": 0.87354,
+          "y": 0.62722,
+          "w": 0.10292,
+          "h": 0.19,
+          "selector": "#w-bamboo > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.05667,
+          "y": 0.47556,
+          "w": 0.08667,
+          "h": 0.16,
+          "selector": "#w-bamboo > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "leaf",
+      "zh": "叶子",
+      "id": "leaf",
+      "sticker": "assets/stickers-l1/leaf.svg",
+      "audio": "assets/audio-l1/leaf.mp3",
+      "audioZh": "assets/audio-l1/leaf-zh.mp3",
+      "instances": [
+        {
+          "x": 0.34724,
+          "y": 0.35188,
+          "w": 0.13885,
+          "h": 0.18514,
+          "selector": "#w-leaf > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.53739,
+          "y": 0.33874,
+          "w": 0.12522,
+          "h": 0.16696,
+          "selector": "#w-leaf > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "plant",
+      "zh": "植物",
+      "id": "plant",
+      "sticker": "assets/stickers-l1/plant.svg",
+      "audio": "assets/audio-l1/plant.mp3",
+      "audioZh": "assets/audio-l1/plant-zh.mp3",
+      "instances": [
+        {
+          "x": 0.23542,
+          "y": 0.837,
+          "w": 0.09583,
+          "h": 0.14822,
+          "selector": "#w-plant > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.68958,
+          "y": 0.84344,
+          "w": 0.0875,
+          "h": 0.13533,
+          "selector": "#w-plant > use:nth-of-type(2)"
+        }
+      ]
+    }
+  ]
+}

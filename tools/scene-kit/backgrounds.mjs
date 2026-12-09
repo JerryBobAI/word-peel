@@ -1,0 +1,312 @@
+import { C } from './palette.mjs';
+
+const ink = C.ink;
+
+function roomBase({ wall = '#f3ead9', floor = '#d8b78f', base = '#c9a97e', y = 560, dots = null }) {
+  const dotArt = dots
+    ? `<g fill="${dots}" opacity="0.5">${Array.from({ length: 9 }, (_, row) =>
+        Array.from({ length: 12 }, (_, col) =>
+          `<circle cx="${80 + col * 95}" cy="${90 + row * 50}" r="3"/>`).join('')).join('')}</g>`
+    : '';
+  return `
+    <rect width="1200" height="${y}" fill="${wall}"/>
+    <rect y="${y}" width="1200" height="${900 - y}" fill="${floor}"/>
+    <rect y="${y - 16}" width="1200" height="16" fill="${base}"/>
+    ${dotArt}
+    <path d="M0 ${y + 30} Q600 ${y - 10} 1200 ${y + 30}" fill="none" stroke="${base}" stroke-width="4" opacity="0.5"/>`;
+}
+
+function windowArt({ x, y, w, h, id, sun = true }) {
+  return `
+    <defs>
+      <linearGradient id="glass-${id}" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="${C.sky}"/>
+        <stop offset="1" stop-color="${C.bluePale}"/>
+      </linearGradient>
+    </defs>
+    <rect x="${x - 10}" y="${y - 10}" width="${w + 20}" height="${h + 20}" rx="10" fill="${C.white}" stroke="${ink}" stroke-width="4"/>
+    <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="url(#glass-${id})"/>
+    ${sun ? `<circle cx="${x + w * 0.72}" cy="${y + h * 0.28}" r="${Math.min(w, h) * 0.12}" fill="${C.yellow}"/>` : ''}
+    <path d="M${x + w / 2} ${y} L${x + w / 2} ${y + h} M${x} ${y + h / 2} L${x + w} ${y + h / 2}" stroke="${C.white}" stroke-width="6"/>
+    <path d="M0 0" />`;
+}
+
+function outdoorBase({ skyTop = C.sky, skyBottom = C.bluePale, ground = C.green, horizon = 600, hill = true, sun = true }) {
+  return {
+    defs: `<defs>
+      <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="${skyTop}"/><stop offset="1" stop-color="${skyBottom}"/>
+      </linearGradient>
+    </defs>`,
+    body: `
+      <rect width="1200" height="900" fill="url(#bgSky)"/>
+      ${sun ? `<circle cx="1040" cy="120" r="54" fill="${C.yellow}" opacity="0.9"/><circle cx="1040" cy="120" r="76" fill="${C.yellow}" opacity="0.2"/>` : ''}
+      ${hill ? `<path d="M0 610 Q180 500 360 570 Q520 630 700 560 Q900 480 1200 570 L1200 900 L0 900 Z" fill="${ground}" opacity="0.55"/>` : ''}
+      <path d="M0 ${horizon} Q300 ${horizon - 30} 600 ${horizon} T1200 ${horizon} L1200 900 L0 900 Z" fill="${ground}"/>`,
+  };
+}
+
+function fenceArt(y, color = C.brown) {
+  const posts = Array.from({ length: 13 }, (_, i) => `<rect x="${i * 96 + 10}" y="${y - 54}" width="12" height="70" rx="3" fill="${color}" stroke="${ink}" stroke-width="2.6"/>`).join('');
+  return `${posts}<path d="M0 ${y - 34} L1200 ${y - 34} M0 ${y - 10} L1200 ${y - 10}" stroke="${color}" stroke-width="8" stroke-linecap="round"/>
+    <path d="M0 ${y - 34} L1200 ${y - 34} M0 ${y - 10} L1200 ${y - 10}" stroke="${ink}" stroke-width="2.6" opacity="0.35"/>`;
+}
+
+function treeArt(x, y, s = 1, leaf = C.green) {
+  return `<g transform="translate(${x} ${y}) scale(${s})">
+    <rect x="-9" y="-40" width="18" height="58" fill="${C.brownDark}" stroke="${ink}" stroke-width="3"/>
+    <circle cx="0" cy="-70" r="46" fill="${leaf}" stroke="${ink}" stroke-width="3.4"/>
+    <circle cx="-34" cy="-48" r="28" fill="${C.greenDark}" stroke="${ink}" stroke-width="3"/>
+  </g>`;
+}
+
+function awning(x, y, w, colors = [C.red, C.white], scallop = true) {
+  const stripes = Math.round(w / 40);
+  let art = '<defs><clipPath id="awningClip"><rect x="' + x + '" y="' + y + '" width="' + w + '" height="60"/></clipPath></defs>';
+  art += `<rect x="${x}" y="${y}" width="${w}" height="60" fill="${colors[1]}"/>`;
+  for (let i = 0; i < stripes; i += 1) {
+    art += `<rect x="${x + i * 40}" y="${y}" width="22" height="60" fill="${colors[0]}"/>`;
+  }
+  if (scallop) {
+    for (let i = 0; i < stripes * 2; i += 1) {
+      art += `<circle cx="${x + i * 20 + 10}" cy="${y + 58}" r="10" fill="${i % 2 ? colors[1] : colors[0]}" stroke="${ink}" stroke-width="2"/>`;
+    }
+  }
+  art += `<rect x="${x}" y="${y}" width="${w}" height="60" fill="none" stroke="${ink}" stroke-width="4"/>`;
+  return art;
+}
+
+export const BACKGROUNDS = {
+  classroom: id => ({
+    defs: '',
+    body: roomBase({ wall: '#f3ead9', floor: '#d8b78f', base: '#c9a97e', y: 600 })
+      + windowArt({ x: 880, y: 110, w: 220, h: 170, id })
+      + `<rect x="70" y="360" width="360" height="14" rx="6" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>
+         <rect x="80" y="374" width="12" height="40" fill="${C.brownDark}"/><rect x="408" y="374" width="12" height="40" fill="${C.brownDark}"/>`,
+  }),
+
+  campus: () => {
+    const base = outdoorBase({ horizon: 640, ground: '#b7d9a8' });
+    return {
+      defs: base.defs,
+      body: base.body + `
+        <rect x="700" y="330" width="380" height="240" fill="#f1e2c8" stroke="${ink}" stroke-width="4"/>
+        <path d="M680 330 L1080 330 L1050 286 L710 286 Z" fill="${C.redSoft}" stroke="${ink}" stroke-width="4"/>
+        <g fill="${C.bluePale}" stroke="${ink}" stroke-width="2.6">
+          <rect x="730" y="360" width="56" height="44"/><rect x="810" y="360" width="56" height="44"/>
+          <rect x="890" y="360" width="56" height="44"/><rect x="970" y="360" width="56" height="44"/>
+          <rect x="730" y="440" width="56" height="44"/><rect x="970" y="440" width="56" height="44"/>
+        </g>
+        <rect x="850" y="452" width="60" height="118" fill="${C.brownDark}" stroke="${ink}" stroke-width="3"/>
+        <path d="M60 640 L1140 640" stroke="${C.greyDark}" stroke-width="6" stroke-dasharray="26 18" opacity="0.5"/>
+        ${treeArt(120, 640, 0.9)}${treeArt(300, 660, 0.7)}`,
+    };
+  },
+
+  family: id => ({
+    defs: '',
+    body: roomBase({ wall: '#f6e7d8', floor: '#dbb893', base: '#cfa57b', y: 610, dots: '#e8cbb0' })
+      + `<rect x="120" y="360" width="250" height="16" rx="6" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>
+         <rect x="140" y="332" width="20" height="28" fill="${C.blue}"/>
+         <rect x="168" y="328" width="18" height="32" fill="${C.green}"/>
+         <rect x="194" y="334" width="22" height="26" fill="${C.yellow}"/>
+         <ellipse cx="300" cy="342" rx="22" ry="18" fill="${C.green}" stroke="${ink}" stroke-width="3"/>
+         <rect x="288" y="340" width="24" height="20" rx="4" fill="${C.wood}" stroke="${ink}" stroke-width="2.6"/>
+         <path d="M100 70 L100 300 M1100 70 L1100 300" stroke="${C.lilac}" stroke-width="8" opacity="0.35"/>`,
+  }),
+
+  body: id => ({
+    defs: '',
+    body: roomBase({ wall: '#e9f5f0', floor: '#cfe3da', base: '#b7d2c7', y: 620 })
+      + `<ellipse cx="600" cy="800" rx="450" ry="108" fill="#d9e9e2" opacity="0.9"/>
+         <ellipse cx="600" cy="800" rx="390" ry="86" fill="none" stroke="${C.white}" stroke-width="6" stroke-dasharray="26 18" opacity="0.8"/>
+         <rect x="880" y="120" width="190" height="230" rx="18" fill="#eef7f3" stroke="${C.greyDark}" stroke-width="5" opacity="0.6"/>
+         <path d="M975 350 L975 400" stroke="${C.greyDark}" stroke-width="8" opacity="0.4"/>`,
+  }),
+
+  jobs: () => {
+    const base = outdoorBase({ horizon: 620, ground: '#cfd8a8' });
+    return {
+      defs: base.defs,
+      body: base.body + `
+        <g fill="#e7d9c4" stroke="${ink}" stroke-width="3" opacity="0.9">
+          <rect x="40" y="360" width="150" height="260"/><rect x="210" y="300" width="130" height="320"/>
+          <rect x="860" y="320" width="140" height="300"/><rect x="1020" y="380" width="150" height="240"/>
+        </g>
+        <g fill="${C.bluePale}" stroke="${ink}" stroke-width="2" opacity="0.8">
+          <rect x="64" y="390" width="34" height="30"/><rect x="120" y="390" width="34" height="30"/>
+          <rect x="234" y="330" width="30" height="26"/><rect x="286" y="330" width="30" height="26"/>
+          <rect x="884" y="350" width="30" height="26"/><rect x="940" y="350" width="30" height="26"/>
+          <rect x="1044" y="410" width="34" height="30"/><rect x="1104" y="410" width="34" height="30"/>
+        </g>
+        <path d="M0 620 L1200 620" stroke="${C.greyDark}" stroke-width="4" opacity="0.4"/>`,
+    };
+  },
+
+  zoo: () => {
+    const base = outdoorBase({ horizon: 600, ground: '#a8d59c' });
+    return {
+      defs: base.defs,
+      body: base.body + fenceArt(640) + treeArt(1080, 640, 1.1) + treeArt(180, 630, 0.8, C.greenDark)
+        + `<ellipse cx="330" cy="680" rx="120" ry="22" fill="${C.blueSoft}" opacity="0.7"/>`,
+    };
+  },
+
+  fruit: id => ({
+    defs: '',
+    body: roomBase({ wall: '#f8efdc', floor: '#e3c9a4', base: '#cfae82', y: 600 })
+      + awning(40, 60, 1120, [C.red, C.white])
+      + `<g fill="${C.wood}" stroke="${ink}" stroke-width="3">
+           <rect x="110" y="520" width="220" height="80" rx="8"/>
+           <rect x="470" y="520" width="220" height="80" rx="8"/>
+           <rect x="830" y="520" width="220" height="80" rx="8"/>
+         </g>
+         <g stroke="${C.brownDark}" stroke-width="3" opacity="0.7">
+           <path d="M120 520 L120 600 M200 520 L200 600 M300 520 L300 600"/>
+           <path d="M480 520 L480 600 M560 520 L560 600 M660 520 L660 600"/>
+           <path d="M840 520 L840 600 M920 520 L920 600 M1020 520 L1020 600"/>
+         </g>`,
+  }),
+
+  kitchen: id => ({
+    defs: '',
+    body: roomBase({ wall: '#f4eee0', floor: '#d9c2a0', base: '#c8ab84', y: 620 })
+      + `<g stroke="#ecdec6" stroke-width="2">
+           ${Array.from({ length: 5 }, (_, i) => `<line x1="0" y1="${250 + i * 64}" x2="1200" y2="${250 + i * 64}"/>`).join('')}
+           ${Array.from({ length: 16 }, (_, i) => `<line x1="${i * 80}" y1="250" x2="${i * 80}" y2="570"/>`).join('')}
+         </g>
+         ${windowArt({ x: 80, y: 90, w: 180, h: 140, id })}
+         <rect x="60" y="590" width="1080" height="36" rx="10" fill="${C.wood}" stroke="${ink}" stroke-width="4"/>
+         <rect x="80" y="626" width="1040" height="24" fill="#d8c2a0" stroke="${ink}" stroke-width="2"/>`,
+  }),
+
+  chinese: id => ({
+    defs: '',
+    body: roomBase({ wall: '#f2e0cc', floor: '#b98a62', base: '#a97a52', y: 640 })
+      + `<g fill="${C.red}" stroke="${ink}" stroke-width="3">
+           <ellipse cx="260" cy="150" rx="34" ry="42"/><rect x="252" y="100" width="16" height="18"/>
+           <ellipse cx="600" cy="130" rx="34" ry="42"/><rect x="592" y="80" width="16" height="18"/>
+           <ellipse cx="940" cy="150" rx="34" ry="42"/><rect x="932" y="100" width="16" height="18"/>
+         </g>
+         <g stroke="${C.sand}" stroke-width="3" opacity="0.7">
+           <path d="M226 128 L294 128 M234 150 L286 150 M226 172 L294 172"/>
+           <path d="M566 108 L634 108 M574 130 L626 130 M566 152 L634 152"/>
+           <path d="M906 128 L974 128 M914 150 L966 150 M906 172 L974 172"/>
+         </g>
+         <ellipse cx="600" cy="690" rx="430" ry="90" fill="#c98a58" stroke="${ink}" stroke-width="4"/>`,
+  }),
+
+  western: id => ({
+    defs: '',
+    body: roomBase({ wall: '#eef1ea', floor: '#c9b49a', base: '#b59f85', y: 640 })
+      + `<g stroke="${C.redSoft}" stroke-width="3" opacity="0.4">
+           ${Array.from({ length: 9 }, (_, i) => `<path d="M${i * 150} 640 L${i * 150 + 120} 640 L${i * 150 + 60} 700 L${i * 150 - 60} 700 Z"/>`).join('')}
+         </g>
+         <ellipse cx="600" cy="690" rx="430" ry="90" fill="#e8dcc8" stroke="${ink}" stroke-width="4"/>
+         <g stroke="${C.blue}" stroke-width="3" opacity="0.35">${Array.from({ length: 9 }, (_, i) => `<path d="M${180 + i * 90} 620 L${210 + i * 90} 760"/>`).join('')}</g>`,
+  }),
+
+  home: id => ({
+    defs: '',
+    body: roomBase({ wall: '#f6ecdc', floor: '#d9b992', base: '#c8a275', y: 610 })
+      + windowArt({ x: 70, y: 110, w: 230, h: 170, id })
+      + `<rect x="860" y="90" width="250" height="16" rx="6" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>`
+      + `<ellipse cx="600" cy="760" rx="260" ry="50" fill="${C.redSoft}" opacity="0.35"/>`,
+  }),
+
+  clothes: () => ({
+    defs: '',
+    body: roomBase({ wall: '#f8f1e2', floor: '#ddc6a4', base: '#c9ae86', y: 620 })
+      + awning(30, 50, 1140, [C.teal, C.white])
+      + `<path d="M140 300 L480 300 M720 300 L1060 300" stroke="${C.greyDark}" stroke-width="7" stroke-linecap="round"/>
+         <path d="M150 300 L150 600 M470 300 L470 600 M730 300 L730 600 M1050 300 L1050 600" stroke="${C.greyDark}" stroke-width="7"/>
+         <path d="M150 296 L470 296 M730 296 L1050 296" stroke="${ink}" stroke-width="2" opacity="0.3"/>`,
+  }),
+
+  shop: () => ({
+    defs: '',
+    body: roomBase({ wall: '#f5efdf', floor: '#e0c9a6', base: '#c9ab82', y: 620 })
+      + awning(40, 56, 1120, [C.green, C.white])
+      + `<g fill="#e8d6b8" stroke="${ink}" stroke-width="3">
+           <rect x="80" y="300" width="300" height="14"/><rect x="820" y="300" width="300" height="14"/>
+           <rect x="80" y="420" width="300" height="14"/><rect x="820" y="420" width="300" height="14"/>
+         </g>
+         <g stroke="${C.brownDark}" stroke-width="6"><path d="M90 300 L90 500 M370 300 L370 500 M830 300 L830 500 M1110 300 L1110 500"/></g>`,
+  }),
+
+  park: () => {
+    const base = outdoorBase({ horizon: 600, ground: '#a9d79a' });
+    return {
+      defs: base.defs,
+      body: base.body + `
+        <path d="M150 900 Q420 640 660 640 Q900 640 1150 900" fill="none" stroke="#e8dcc2" stroke-width="120" stroke-linecap="round"/>
+        <path d="M150 900 Q420 640 660 640 Q900 640 1150 900" fill="none" stroke="#d8c9a8" stroke-width="100" stroke-linecap="round" stroke-dasharray="12 24"/>
+        ${treeArt(1000, 620, 1.1)}${treeArt(220, 600, 0.85, C.greenDark)}
+        <path d="M0 600 L1200 600" stroke="${C.greenDark}" stroke-width="4" opacity="0.3"/>`,
+    };
+  },
+
+  nature: () => {
+    const base = outdoorBase({ skyTop: C.blueSoft, horizon: 620, ground: C.green });
+    return {
+      defs: base.defs,
+      body: base.body + `
+        <path d="M0 520 Q160 380 340 470 Q500 550 640 470 Q800 380 1000 470 Q1110 520 1200 500 L1200 620 L0 620 Z" fill="#9cc6a8" opacity="0.85"/>
+        <path d="M0 560 Q220 460 440 540 Q660 610 900 520 Q1060 460 1200 540 L1200 620 L0 620 Z" fill="#86b896" opacity="0.8"/>
+        <g fill="${C.white}" opacity="0.7"><ellipse cx="260" cy="150" rx="70" ry="24"/><ellipse cx="320" cy="136" rx="50" ry="20"/></g>
+        <g fill="${C.white}" opacity="0.6"><ellipse cx="900" cy="200" rx="60" ry="20"/><ellipse cx="950" cy="188" rx="44" ry="17"/></g>`,
+    };
+  },
+
+  town: () => {
+    const base = outdoorBase({ horizon: 640, ground: '#cfd8c4', hill: false });
+    return {
+      defs: base.defs,
+      body: base.body + `
+        <rect y="640" width="1200" height="90" fill="#ded6c6"/>
+        <rect y="730" width="1200" height="170" fill="#8f9aa0"/>
+        <path d="M40 815 L200 815 M280 815 L440 815 M520 815 L680 815 M760 815 L920 815 M1000 815 L1160 815" stroke="${C.white}" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+        <path d="M0 642 L1200 642" stroke="${ink}" stroke-width="3" opacity="0.25"/>`,
+    };
+  },
+
+  farm: () => {
+    const base = outdoorBase({ horizon: 600, ground: '#cfe0a0' });
+    return {
+      defs: base.defs,
+      body: base.body + `
+        <g stroke="${C.greenDark}" stroke-width="5" stroke-linecap="round" opacity="0.55">
+          ${Array.from({ length: 14 }, (_, i) => {
+            const x = i * 88 + 30;
+            return `<path d="M${x} 900 Q${x + 6} 848 ${x + 2} 796 M${x + 14} 900 Q${x + 22} 836 ${x + 26} 786 M${x - 8} 900 Q${x - 4} 858 ${x - 10} 816"/>`;
+          }).join('')}
+        </g>
+        <path d="M0 600 L1200 600" stroke="${C.brownDark}" stroke-width="4" opacity="0.3" stroke-dasharray="16 20"/>`,
+    };
+  },
+
+  weather: () => ({
+    defs: `<defs><linearGradient id="wxSky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="${C.blueSoft}"/><stop offset="1" stop-color="#eaf6fb"/>
+      </linearGradient></defs>`,
+    body: `<rect width="1200" height="900" fill="url(#wxSky)"/>
+      <path d="M0 700 Q300 620 600 690 Q900 760 1200 680 L1200 900 L0 900 Z" fill="#b9dfae"/>
+      <circle cx="600" cy="380" r="240" fill="${C.white}" opacity="0.25"/>
+      <circle cx="600" cy="380" r="160" fill="${C.white}" opacity="0.25"/>`,
+  }),
+
+  seasons: () => ({
+    defs: '',
+    body: `
+      <rect width="600" height="450" fill="#d7efc9"/>
+      <rect x="600" width="600" height="450" fill="#cde9f6"/>
+      <rect y="450" width="600" height="450" fill="#fbe3c4"/>
+      <rect x="600" y="450" width="600" height="450" fill="#eef6fa"/>
+      <g fill="${C.green}" opacity="0.5"><circle cx="90" cy="90" r="46"/><circle cx="500" cy="380" r="30"/></g>
+      <circle cx="1080" cy="100" r="44" fill="${C.yellow}" opacity="0.8"/>
+      <g fill="${C.orange}" opacity="0.5"><ellipse cx="120" cy="610" rx="34" ry="22" transform="rotate(-20 120 610)"/><ellipse cx="420" cy="800" rx="26" ry="16" transform="rotate(30 420 800)"/></g>
+      <g fill="${C.blueSoft}" opacity="0.8"><circle cx="760" cy="540" r="5"/><circle cx="980" cy="700" r="6"/><circle cx="1120" cy="820" r="4"/><circle cx="880" cy="840" r="5"/></g>
+      <path d="M600 0 L600 900 M0 450 L1200 450" stroke="${C.white}" stroke-width="10"/>
+      <path d="M600 0 L600 900 M0 450 L1200 450" stroke="${ink}" stroke-width="2" opacity="0.2"/>`,
+  }),
+};

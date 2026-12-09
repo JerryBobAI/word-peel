@@ -1,0 +1,162 @@
+{
+  "id": "zoo",
+  "title": "动物园",
+  "image": "./assets/scenes/zoo.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "giraffe",
+      "zh": "长颈鹿",
+      "id": "giraffe",
+      "sticker": "assets/stickers-l1/giraffe.svg",
+      "audio": "assets/audio-l1/giraffe.mp3",
+      "audioZh": "assets/audio-l1/giraffe-zh.mp3",
+      "instances": [
+        {
+          "x": 0.035,
+          "y": 0.64667,
+          "w": 0.18,
+          "h": 0.24,
+          "selector": "#w-giraffe > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "horse",
+      "zh": "马",
+      "id": "horse",
+      "sticker": "assets/stickers-l1/horse.svg",
+      "audio": "assets/audio-l1/horse.mp3",
+      "audioZh": "assets/audio-l1/horse-zh.mp3",
+      "instances": [
+        {
+          "x": 0.24354,
+          "y": 0.68194,
+          "w": 0.16292,
+          "h": 0.19167,
+          "selector": "#w-horse > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "goat",
+      "zh": "山羊",
+      "id": "goat",
+      "sticker": "assets/stickers-l1/goat.svg",
+      "audio": "assets/audio-l1/goat.mp3",
+      "audioZh": "assets/audio-l1/goat-zh.mp3",
+      "instances": [
+        {
+          "x": 0.44833,
+          "y": 0.68833,
+          "w": 0.15333,
+          "h": 0.17889,
+          "selector": "#w-goat > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "hen",
+      "zh": "母鸡",
+      "id": "hen",
+      "sticker": "assets/stickers-l1/hen.svg",
+      "audio": "assets/audio-l1/hen.mp3",
+      "audioZh": "assets/audio-l1/hen-zh.mp3",
+      "instances": [
+        {
+          "x": 0.65729,
+          "y": 0.69444,
+          "w": 0.13542,
+          "h": 0.16667,
+          "selector": "#w-hen > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "mouse",
+      "zh": "老鼠",
+      "id": "mouse",
+      "sticker": "assets/stickers-l1/mouse.svg",
+      "audio": "assets/audio-l1/mouse.mp3",
+      "audioZh": "assets/audio-l1/mouse-zh.mp3",
+      "instances": [
+        {
+          "x": 0.06833,
+          "y": 0.86222,
+          "w": 0.13,
+          "h": 0.12,
+          "selector": "#w-mouse > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "bunny",
+      "zh": "兔子",
+      "id": "bunny",
+      "sticker": "assets/stickers-l1/bunny.svg",
+      "audio": "assets/audio-l1/bunny.mp3",
+      "audioZh": "assets/audio-l1/bunny-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2875,
+          "y": 0.83167,
+          "w": 0.09167,
+          "h": 0.15889,
+          "selector": "#w-bunny > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.87083,
+          "y": 0.70167,
+          "w": 0.075,
+          "h": 0.13,
+          "selector": "#w-bunny > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "kitten",
+      "zh": "小猫",
+      "id": "kitten",
+      "sticker": "assets/stickers-l1/kitten.svg",
+      "audio": "assets/audio-l1/kitten.mp3",
+      "audioZh": "assets/audio-l1/kitten-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45708,
+          "y": 0.86611,
+          "w": 0.11917,
+          "h": 0.13444,
+          "selector": "#w-kitten > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "puppy",
+      "zh": "小狗",
+      "id": "puppy",
+      "sticker": "assets/stickers-l1/puppy.svg",
+      "audio": "assets/audio-l1/puppy.mp3",
+      "audioZh": "assets/audio-l1/puppy-zh.mp3",
+      "instances": [
+        {
+          "x": 0.6525,
+          "y": 0.855,
+          "w": 0.12833,
+          "h": 0.13444,
+          "selector": "#w-puppy > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.84458,
+          "y": 0.86417,
+          "w": 0.11083,
+          "h": 0.11611,
+          "selector": "#w-puppy > use:nth-of-type(2)"
+        }
+      ]
+    }
+  ]
+}

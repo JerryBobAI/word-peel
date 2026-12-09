@@ -65,7 +65,8 @@
           "rot": 0,
           "flip": true
         }
-      ]
+      ],
+      "audioZh": "assets/audio/airplane-zh.mp3"
     },
     {
       "id": "helicopter",
@@ -103,7 +104,8 @@
           "h": 0.0756,
           "rot": 0
         }
-      ]
+      ],
+      "audioZh": "assets/audio/helicopter-zh.mp3"
     },
     {
       "id": "suitcase",
@@ -195,7 +197,8 @@
           "h": 0.0756,
           "rot": 0
         }
-      ]
+      ],
+      "audioZh": "assets/audio/suitcase-zh.mp3"
     },
     {
       "id": "truck",
@@ -233,7 +236,8 @@
           "rot": 0,
           "flip": true
         }
-      ]
+      ],
+      "audioZh": "assets/audio/truck-zh.mp3"
     },
     {
       "id": "bus",
@@ -263,7 +267,8 @@
           "rot": 0,
           "flip": true
         }
-      ]
+      ],
+      "audioZh": "assets/audio/bus-zh.mp3"
     },
     {
       "id": "tower",
@@ -285,7 +290,8 @@
           "h": 0.25,
           "rot": 0
         }
-      ]
+      ],
+      "audioZh": "assets/audio/tower-zh.mp3"
     }
   ]
 }

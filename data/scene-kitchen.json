@@ -1,0 +1,156 @@
+{
+  "id": "kitchen",
+  "title": "厨房",
+  "image": "./assets/scenes/kitchen.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "spoon",
+      "zh": "勺子",
+      "id": "spoon",
+      "sticker": "assets/stickers-l1/spoon.svg",
+      "audio": "assets/audio-l1/spoon.mp3",
+      "audioZh": "assets/audio-l1/spoon-zh.mp3",
+      "instances": [
+        {
+          "x": 0.1228,
+          "y": 0.5764,
+          "w": 0.1544,
+          "h": 0.08721,
+          "selector": "#w-spoon > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.74928,
+          "y": 0.57266,
+          "w": 0.13477,
+          "h": 0.08134,
+          "selector": "#w-spoon > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "fork",
+      "zh": "叉子",
+      "id": "fork",
+      "sticker": "assets/stickers-l1/fork.svg",
+      "audio": "assets/audio-l1/fork.mp3",
+      "audioZh": "assets/audio-l1/fork-zh.mp3",
+      "instances": [
+        {
+          "x": 0.28168,
+          "y": 0.57478,
+          "w": 0.1533,
+          "h": 0.08378,
+          "selector": "#w-fork > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.64037,
+          "y": 0.83286,
+          "w": 0.13593,
+          "h": 0.08984,
+          "selector": "#w-fork > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "knife",
+      "zh": "刀",
+      "id": "knife",
+      "sticker": "assets/stickers-l1/knife.svg",
+      "audio": "assets/audio-l1/knife.mp3",
+      "audioZh": "assets/audio-l1/knife-zh.mp3",
+      "instances": [
+        {
+          "x": 0.43325,
+          "y": 0.57687,
+          "w": 0.16683,
+          "h": 0.08627,
+          "selector": "#w-knife > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.26414,
+          "y": 0.84486,
+          "w": 0.13838,
+          "h": 0.06584,
+          "selector": "#w-knife > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "bowl",
+      "zh": "碗",
+      "id": "bowl",
+      "sticker": "assets/stickers-l1/bowl.svg",
+      "audio": "assets/audio-l1/bowl.mp3",
+      "audioZh": "assets/audio-l1/bowl-zh.mp3",
+      "instances": [
+        {
+          "x": 0.59354,
+          "y": 0.52739,
+          "w": 0.14625,
+          "h": 0.123,
+          "selector": "#w-bowl > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.835,
+          "y": 0.82311,
+          "w": 0.13,
+          "h": 0.10933,
+          "selector": "#w-bowl > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "plate",
+      "zh": "盘子",
+      "id": "plate",
+      "sticker": "assets/stickers-l1/plate.svg",
+      "audio": "assets/audio-l1/plate.mp3",
+      "audioZh": "assets/audio-l1/plate-zh.mp3",
+      "instances": [
+        {
+          "x": 0.83833,
+          "y": 0.55889,
+          "w": 0.14,
+          "h": 0.09333,
+          "selector": "#w-plate > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.09667,
+          "y": 0.83111,
+          "w": 0.14,
+          "h": 0.09333,
+          "selector": "#w-plate > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "chopsticks",
+      "zh": "筷子",
+      "id": "chopsticks",
+      "sticker": "assets/stickers-l1/chopsticks.svg",
+      "audio": "assets/audio-l1/chopsticks.mp3",
+      "audioZh": "assets/audio-l1/chopsticks-zh.mp3",
+      "instances": [
+        {
+          "x": 0.43792,
+          "y": 0.83833,
+          "w": 0.1575,
+          "h": 0.09,
+          "selector": "#w-chopsticks > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.71065,
+          "y": 0.54146,
+          "w": 0.14537,
+          "h": 0.12819,
+          "selector": "#w-chopsticks > use:nth-of-type(2)"
+        }
+      ]
+    }
+  ]
+}

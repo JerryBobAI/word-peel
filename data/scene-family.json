@@ -1,0 +1,148 @@
+{
+  "id": "family",
+  "title": "家庭",
+  "image": "./assets/scenes/family.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "father",
+      "zh": "爸爸",
+      "id": "father",
+      "sticker": "assets/stickers-l1/father.svg",
+      "audio": "assets/audio-l1/father.mp3",
+      "audioZh": "assets/audio-l1/father-zh.mp3",
+      "instances": [
+        {
+          "x": 0.083,
+          "y": 0.73867,
+          "w": 0.084,
+          "h": 0.21156,
+          "selector": "#w-father > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "mother",
+      "zh": "妈妈",
+      "id": "mother",
+      "sticker": "assets/stickers-l1/mother.svg",
+      "audio": "assets/audio-l1/mother.mp3",
+      "audioZh": "assets/audio-l1/mother-zh.mp3",
+      "instances": [
+        {
+          "x": 0.20875,
+          "y": 0.74056,
+          "w": 0.0825,
+          "h": 0.20778,
+          "selector": "#w-mother > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "grandmother",
+      "zh": "奶奶",
+      "id": "grandmother",
+      "sticker": "assets/stickers-l1/grandmother.svg",
+      "audio": "assets/audio-l1/grandmother.mp3",
+      "audioZh": "assets/audio-l1/grandmother-zh.mp3",
+      "instances": [
+        {
+          "x": 0.33563,
+          "y": 0.75639,
+          "w": 0.07875,
+          "h": 0.19833,
+          "selector": "#w-grandmother > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "grandfather",
+      "zh": "爷爷",
+      "id": "grandfather",
+      "sticker": "assets/stickers-l1/grandfather.svg",
+      "audio": "assets/audio-l1/grandfather.mp3",
+      "audioZh": "assets/audio-l1/grandfather-zh.mp3",
+      "instances": [
+        {
+          "x": 0.46063,
+          "y": 0.75639,
+          "w": 0.07875,
+          "h": 0.19833,
+          "selector": "#w-grandfather > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "parents",
+      "zh": "父母",
+      "id": "parents",
+      "sticker": "assets/stickers-l1/parents.svg",
+      "audio": "assets/audio-l1/parents.mp3",
+      "audioZh": "assets/audio-l1/parents-zh.mp3",
+      "instances": [
+        {
+          "x": 0.56646,
+          "y": 0.75472,
+          "w": 0.15042,
+          "h": 0.17944,
+          "selector": "#w-parents > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "cousin",
+      "zh": "表兄弟姐妹",
+      "id": "cousin",
+      "sticker": "assets/stickers-l1/cousin.svg",
+      "audio": "assets/audio-l1/cousin.mp3",
+      "audioZh": "assets/audio-l1/cousin-zh.mp3",
+      "instances": [
+        {
+          "x": 0.83479,
+          "y": 0.7975,
+          "w": 0.06375,
+          "h": 0.16056,
+          "selector": "#w-cousin > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "uncle",
+      "zh": "叔叔",
+      "id": "uncle",
+      "sticker": "assets/stickers-l1/uncle.svg",
+      "audio": "assets/audio-l1/uncle.mp3",
+      "audioZh": "assets/audio-l1/uncle-zh.mp3",
+      "instances": [
+        {
+          "x": 0.90792,
+          "y": 0.77056,
+          "w": 0.0675,
+          "h": 0.17,
+          "selector": "#w-uncle > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "aunt",
+      "zh": "阿姨",
+      "id": "aunt",
+      "sticker": "assets/stickers-l1/aunt.svg",
+      "audio": "assets/audio-l1/aunt.mp3",
+      "audioZh": "assets/audio-l1/aunt-zh.mp3",
+      "instances": [
+        {
+          "x": 0.74771,
+          "y": 0.77694,
+          "w": 0.07125,
+          "h": 0.17944,
+          "selector": "#w-aunt > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

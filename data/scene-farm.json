@@ -1,0 +1,176 @@
+{
+  "id": "farm",
+  "title": "农场",
+  "image": "./assets/scenes/farm.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "farm",
+      "zh": "农场",
+      "id": "farm",
+      "sticker": "assets/stickers-l1/farm.svg",
+      "audio": "assets/audio-l1/farm.mp3",
+      "audioZh": "assets/audio-l1/farm-zh.mp3",
+      "instances": [
+        {
+          "x": 0.06125,
+          "y": 0.55889,
+          "w": 0.2275,
+          "h": 0.26,
+          "selector": "#w-farm > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "goat",
+      "zh": "山羊",
+      "id": "goat",
+      "sticker": "assets/stickers-l1/goat.svg",
+      "audio": "assets/audio-l1/goat.mp3",
+      "audioZh": "assets/audio-l1/goat-zh.mp3",
+      "instances": [
+        {
+          "x": 0.31833,
+          "y": 0.73667,
+          "w": 0.14667,
+          "h": 0.17111,
+          "selector": "#w-goat > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "hen",
+      "zh": "母鸡",
+      "id": "hen",
+      "sticker": "assets/stickers-l1/hen.svg",
+      "audio": "assets/audio-l1/hen.mp3",
+      "audioZh": "assets/audio-l1/hen-zh.mp3",
+      "instances": [
+        {
+          "x": 0.44604,
+          "y": 0.79,
+          "w": 0.12458,
+          "h": 0.15333,
+          "selector": "#w-hen > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "horse",
+      "zh": "马",
+      "id": "horse",
+      "sticker": "assets/stickers-l1/horse.svg",
+      "audio": "assets/audio-l1/horse.mp3",
+      "audioZh": "assets/audio-l1/horse-zh.mp3",
+      "instances": [
+        {
+          "x": 0.60896,
+          "y": 0.72361,
+          "w": 0.14875,
+          "h": 0.175,
+          "selector": "#w-horse > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "carrot",
+      "zh": "胡萝卜",
+      "id": "carrot",
+      "sticker": "assets/stickers-l1/carrot.svg",
+      "audio": "assets/audio-l1/carrot.mp3",
+      "audioZh": "assets/audio-l1/carrot-zh.mp3",
+      "instances": [
+        {
+          "x": 0.80883,
+          "y": 0.72178,
+          "w": 0.099,
+          "h": 0.15644,
+          "selector": "#w-carrot > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.27617,
+          "y": 0.85822,
+          "w": 0.081,
+          "h": 0.128,
+          "selector": "#w-carrot > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "tomato",
+      "zh": "西红柿",
+      "id": "tomato",
+      "sticker": "assets/stickers-l1/tomato.svg",
+      "audio": "assets/audio-l1/tomato.mp3",
+      "audioZh": "assets/audio-l1/tomato-zh.mp3",
+      "instances": [
+        {
+          "x": 0.38933,
+          "y": 0.63022,
+          "w": 0.088,
+          "h": 0.11733,
+          "selector": "#w-tomato > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.54933,
+          "y": 0.888,
+          "w": 0.068,
+          "h": 0.09067,
+          "selector": "#w-tomato > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "potato",
+      "zh": "马铃薯",
+      "id": "potato",
+      "sticker": "assets/stickers-l1/potato.svg",
+      "audio": "assets/audio-l1/potato.mp3",
+      "audioZh": "assets/audio-l1/potato-zh.mp3",
+      "instances": [
+        {
+          "x": 0.69925,
+          "y": 0.63989,
+          "w": 0.1015,
+          "h": 0.098,
+          "selector": "#w-potato > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.0565,
+          "y": 0.86911,
+          "w": 0.087,
+          "h": 0.084,
+          "selector": "#w-potato > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "onion",
+      "zh": "洋葱",
+      "id": "onion",
+      "sticker": "assets/stickers-l1/onion.svg",
+      "audio": "assets/audio-l1/onion.mp3",
+      "audioZh": "assets/audio-l1/onion-zh.mp3",
+      "instances": [
+        {
+          "x": 0.8375,
+          "y": 0.592,
+          "w": 0.09167,
+          "h": 0.12711,
+          "selector": "#w-onion > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.61042,
+          "y": 0.61178,
+          "w": 0.07917,
+          "h": 0.10978,
+          "selector": "#w-onion > use:nth-of-type(2)"
+        }
+      ]
+    }
+  ]
+}
