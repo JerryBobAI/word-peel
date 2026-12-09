@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <title>形状 · 单词贴贴</title>
+  <defs>
+    <clipPath id="frame"><rect x="2" y="2" width="1196" height="896" rx="32"/></clipPath>
+    <g id="sym-circle"><circle cx="75" cy="75" r="62" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M40 42 Q52 30 68 32" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.6"/></g>
+    <g id="sym-square"><rect x="16" y="16" width="118" height="118" rx="10" fill="#e8574f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-triangle"><path d="M75 16 L140 134 L10 134 Z" fill="#f7c948" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-rectangle"><rect x="10" y="28" width="140" height="74" rx="8" fill="#7cc47f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-star"><path d="M75 14 L92 58 L140 60 L102 88 L116 134 L75 106 L34 134 L48 88 L10 60 L58 58 Z" fill="#f19a42" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-heart"><path d="M75 132 Q10 90 14 50 Q18 18 48 18 Q66 18 75 38 Q84 18 102 18 Q132 18 136 50 Q140 90 75 132 Z" fill="#f19a94" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-oval"><ellipse cx="80" cy="60" rx="70" ry="48" fill="#a48bd0" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-diamond"><path d="M75 12 L138 75 L75 138 L12 75 Z" fill="#4fb3a5" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-cross">
+      <path d="M56 16 L94 16 L94 56 L134 56 L134 94 L94 94 L94 134 L56 134 L56 94 L16 94 L16 56 L56 56 Z" fill="#8b6bb8" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-arrow"><path d="M14 44 L104 44 L104 18 L158 60 L104 102 L104 76 L14 76 Z" fill="#a9744f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    
+    <rect width="1200" height="600" fill="#e8f1fa"/>
+    <rect y="600" width="1200" height="300" fill="#dfc49e"/>
+    <rect y="584" width="1200" height="16" fill="#c9a97e"/>
+    
+    <path d="M0 630 Q600 590 1200 630" fill="none" stroke="#c9a97e" stroke-width="4" opacity="0.5"/><rect x="90" y="644" width="1020" height="208" rx="26" fill="#d9f1fb" stroke="#3f4a52" stroke-width="3"/>
+      <g stroke="#ffffff" stroke-width="4" opacity="0.9">
+        <path d="M90 716 L1110 716 M90 788 L1110 788 M264 644 L264 852 M438 644 L438 852 M612 644 L612 852 M786 644 L786 852 M960 644 L960 852"/>
+      </g>
+      <path d="M180 130 L236 130 L236 70 Z" fill="#f7c948" opacity="0.45"/>
+      <rect x="960" y="70" width="70" height="70" rx="10" fill="#f19a94" opacity="0.45" transform="rotate(12 995 105)"/>
+    
+    <g id="w-circle"><use href="#sym-circle" transform="translate(150 360) rotate(0) scale(0.7) translate(-75 -75)"/></g>
+    <g id="w-square"><use href="#sym-square" transform="translate(375 360) rotate(0) scale(0.7) translate(-75 -75)"/></g>
+    <g id="w-triangle"><use href="#sym-triangle" transform="translate(600 360) rotate(0) scale(0.7) translate(-75 -75)"/></g>
+    <g id="w-rectangle"><use href="#sym-rectangle" transform="translate(825 360) rotate(0) scale(0.7) translate(-80 -65)"/></g>
+    <g id="w-star"><use href="#sym-star" transform="translate(1050 360) rotate(0) scale(0.7) translate(-75 -75)"/></g>
+    <g id="w-heart"><use href="#sym-heart" transform="translate(150 700) rotate(0) scale(0.7) translate(-75 -75)"/></g>
+    <g id="w-oval"><use href="#sym-oval" transform="translate(375 700) rotate(0) scale(0.7) translate(-80 -60)"/></g>
+    <g id="w-diamond"><use href="#sym-diamond" transform="translate(600 700) rotate(0) scale(0.7) translate(-75 -75)"/></g>
+    <g id="w-cross"><use href="#sym-cross" transform="translate(825 700) rotate(0) scale(0.7) translate(-75 -75)"/></g>
+    <g id="w-arrow"><use href="#sym-arrow" transform="translate(1050 700) rotate(0) scale(0.7) translate(-85 -60)"/></g>
+  </g>
+</svg>

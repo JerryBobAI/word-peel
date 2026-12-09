@@ -1,0 +1,182 @@
+{
+  "id": "feelings",
+  "title": "感受",
+  "image": "./assets/scenes/feelings.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "happy",
+      "zh": "开心",
+      "id": "happy",
+      "sticker": "assets/stickers-l1/happy.svg",
+      "audio": "assets/audio-l1/happy.mp3",
+      "audioZh": "assets/audio-l1/happy-zh.mp3",
+      "instances": [
+        {
+          "x": 0.08125,
+          "y": 0.33778,
+          "w": 0.0875,
+          "h": 0.12444,
+          "selector": "#w-happy > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "sad",
+      "zh": "难过",
+      "id": "sad",
+      "sticker": "assets/stickers-l1/sad.svg",
+      "audio": "assets/audio-l1/sad.mp3",
+      "audioZh": "assets/audio-l1/sad-zh.mp3",
+      "instances": [
+        {
+          "x": 0.26875,
+          "y": 0.33778,
+          "w": 0.0875,
+          "h": 0.12444,
+          "selector": "#w-sad > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "angry",
+      "zh": "生气",
+      "id": "angry",
+      "sticker": "assets/stickers-l1/angry.svg",
+      "audio": "assets/audio-l1/angry.mp3",
+      "audioZh": "assets/audio-l1/angry-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45625,
+          "y": 0.33778,
+          "w": 0.0875,
+          "h": 0.12444,
+          "selector": "#w-angry > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "scared",
+      "zh": "害怕",
+      "id": "scared",
+      "sticker": "assets/stickers-l1/scared.svg",
+      "audio": "assets/audio-l1/scared.mp3",
+      "audioZh": "assets/audio-l1/scared-zh.mp3",
+      "instances": [
+        {
+          "x": 0.64375,
+          "y": 0.33778,
+          "w": 0.0875,
+          "h": 0.12444,
+          "selector": "#w-scared > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "tired",
+      "zh": "累",
+      "id": "tired",
+      "sticker": "assets/stickers-l1/tired.svg",
+      "audio": "assets/audio-l1/tired.mp3",
+      "audioZh": "assets/audio-l1/tired-zh.mp3",
+      "instances": [
+        {
+          "x": 0.83125,
+          "y": 0.33778,
+          "w": 0.0875,
+          "h": 0.12444,
+          "selector": "#w-tired > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "sleepy",
+      "zh": "困",
+      "id": "sleepy",
+      "sticker": "assets/stickers-l1/sleepy.svg",
+      "audio": "assets/audio-l1/sleepy.mp3",
+      "audioZh": "assets/audio-l1/sleepy-zh.mp3",
+      "instances": [
+        {
+          "x": 0.08125,
+          "y": 0.71556,
+          "w": 0.0875,
+          "h": 0.12444,
+          "selector": "#w-sleepy > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "hungry",
+      "zh": "饿",
+      "id": "hungry",
+      "sticker": "assets/stickers-l1/hungry.svg",
+      "audio": "assets/audio-l1/hungry.mp3",
+      "audioZh": "assets/audio-l1/hungry-zh.mp3",
+      "instances": [
+        {
+          "x": 0.26875,
+          "y": 0.71556,
+          "w": 0.0875,
+          "h": 0.12444,
+          "selector": "#w-hungry > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "thirsty",
+      "zh": "渴",
+      "id": "thirsty",
+      "sticker": "assets/stickers-l1/thirsty.svg",
+      "audio": "assets/audio-l1/thirsty.mp3",
+      "audioZh": "assets/audio-l1/thirsty-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45625,
+          "y": 0.71556,
+          "w": 0.0875,
+          "h": 0.12444,
+          "selector": "#w-thirsty > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "excited",
+      "zh": "兴奋",
+      "id": "excited",
+      "sticker": "assets/stickers-l1/excited.svg",
+      "audio": "assets/audio-l1/excited.mp3",
+      "audioZh": "assets/audio-l1/excited-zh.mp3",
+      "instances": [
+        {
+          "x": 0.64375,
+          "y": 0.71556,
+          "w": 0.0875,
+          "h": 0.12444,
+          "selector": "#w-excited > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "surprised",
+      "zh": "惊讶",
+      "id": "surprised",
+      "sticker": "assets/stickers-l1/surprised.svg",
+      "audio": "assets/audio-l1/surprised.mp3",
+      "audioZh": "assets/audio-l1/surprised-zh.mp3",
+      "instances": [
+        {
+          "x": 0.83125,
+          "y": 0.71556,
+          "w": 0.0875,
+          "h": 0.12444,
+          "selector": "#w-surprised > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

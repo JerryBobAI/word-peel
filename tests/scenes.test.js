@@ -7,8 +7,8 @@ const read = path => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.u
 const registry = read('data/scenes.json');
 const scenes = registry.scenes.map(item => ({ item, data: read(`data/scene-${item.id}.json`) }));
 
-test('注册表包含 19 个场景且默认场景在列', () => {
-  assert.equal(registry.scenes.length, 19);
+test('注册表场景不少于 24 个且默认场景在列', () => {
+  assert.ok(registry.scenes.length >= 24, `场景应不少于 24 个，实际 ${registry.scenes.length}`);
   const ids = registry.scenes.map(item => item.id);
   assert.equal(new Set(ids).size, ids.length, '场景 id 不应重复');
   assert.ok(ids.includes(registry.default), '默认场景必须存在于注册表');

@@ -95,6 +95,31 @@
       "id": "seasons",
       "title": "季节",
       "emoji": "🍂"
+    },
+    {
+      "id": "numbers",
+      "title": "数字",
+      "emoji": "🔢"
+    },
+    {
+      "id": "colors",
+      "title": "颜色",
+      "emoji": "🎨"
+    },
+    {
+      "id": "shapes",
+      "title": "形状",
+      "emoji": "🔷"
+    },
+    {
+      "id": "feelings",
+      "title": "感受",
+      "emoji": "😊"
+    },
+    {
+      "id": "toys",
+      "title": "玩具",
+      "emoji": "🧸"
     }
   ]
 }
