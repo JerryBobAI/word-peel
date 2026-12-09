@@ -9,7 +9,7 @@ const scaleOf = value => {
 await withApp(async page => {
   const total = await page.evaluate(() => window.__sceneWords.game.totalInstances);
   // 跟手验证：按下后分两段移动，贴纸 transform 必须跟随第二段坐标
-  const hotspot = page.locator('.hotspot[data-word="airplane"]').first();
+  const hotspot = page.locator('.hotspot[data-word="schoolbag"]').first();
   const box = await hotspot.boundingBox();
   const stage = await page.locator('.stage').boundingBox();
   assert.ok(box && stage, '热点与舞台应有布局盒子');
@@ -55,14 +55,14 @@ await withApp(async page => {
   await page.mouse.up();
 
   // near 高亮：拖到错误底框中心，底框应放大 1.05；移出后清除
-  const slotBox = await page.locator('.slot[data-word="helicopter"]').boundingBox();
+  const slotBox = await page.locator('.slot[data-word="clock"]').boundingBox();
   assert.ok(slotBox, '错误底框应有布局盒子');
   await page.mouse.move(cx, cy);
   await page.mouse.down();
   await page.mouse.move(slotBox.x + slotBox.width / 2, slotBox.y + slotBox.height / 2, { steps: 8 });
   await page.waitForTimeout(250);
   assert.equal(await page.locator('.slot.near').count(), 1, '靠近错误底框应有一个 near');
-  assert.equal(await page.locator('.slot.near').getAttribute('data-word'), 'helicopter', 'near 应落在指针下的底框');
+  assert.equal(await page.locator('.slot.near').getAttribute('data-word'), 'clock', 'near 应落在指针下的底框');
   const nearTransform = await page.locator('.slot.near').evaluate(el => getComputedStyle(el).transform);
   assert.ok(Math.abs(scaleOf(nearTransform) - 1.05) <= 0.01, `near 底框 scale 应约为 1.05，实际 ${nearTransform}`);
 
@@ -72,52 +72,42 @@ await withApp(async page => {
   await page.waitForTimeout(300); // 空白处松手走回弹，等回弹结束
 
   // 回弹：放错后贴纸先保留，约 220ms 后与空洞一起移除
-  await drag(page, 'airplane', 'helicopter');
+  await drag(page, 'schoolbag', 'clock');
   assert.equal(await page.locator('.drag-sticker').count(), 1, '放错后贴纸应处于回弹中');
   await page.waitForTimeout(350);
   assert.equal(await page.locator('.drag-sticker').count(), 0, '回弹结束应移除贴纸');
   assert.equal(await page.locator('.hole').count(), 0, '回弹结束应移除空洞');
   assert.equal(await page.locator('.slot.filled').count(), 0, '放错不应填充');
 
-  await drag(page, 'airplane', 'airplane');
-  assert.equal(await page.locator('.slot.has-stack[data-word="airplane"]').count(), 1, '放对应出现贴纸层');
-  assert.equal(await page.locator('.slot.filled[data-word="airplane"]').count(), 0, '还有同词实例时底框不算收集完成');
+  await drag(page, 'schoolbag', 'schoolbag');
+  assert.equal(await page.locator('.slot.has-stack[data-word="schoolbag"]').count(), 1, '放对应出现贴纸层');
+  assert.equal(await page.locator('.slot.filled[data-word="schoolbag"]').count(), 0, '还有同词实例时底框不算收集完成');
   assert.equal(await page.locator('.slot-sticker').count(), 1, '放对后槽内应有一张贴纸');
-  assert.equal(await page.locator('.slot-badge').first().textContent(), '1', '角标应显示已抠次数 1');
+  assert.equal(await page.locator('.slot[data-word="schoolbag"] .slot-badge').textContent(), '1', '角标应显示已抠次数 1');
   assert.equal(await page.locator('.hole').count(), 1, '放对应保留空洞');
-  const airplaneTotal = await page.locator('.hotspot[data-word="airplane"]').count();
-  const remaining = await page.locator('.hotspot[data-word="airplane"]:not(:disabled)').count();
-  assert.equal(remaining, airplaneTotal - 1, '抠走的那一处禁用，同词其余实例保持可抠');
+  const schoolbagTotal = await page.locator('.hotspot[data-word="schoolbag"]').count();
+  const remaining = await page.locator('.hotspot[data-word="schoolbag"]:not(:disabled)').count();
+  assert.equal(remaining, schoolbagTotal - 1, '抠走的那一处禁用，同词其余实例保持可抠');
   assert.equal(await page.locator('.hotspot.spent').count(), 0, '不应再有已用罩');
 
   // 重复抠：放对已收集的词只重播读音，不再弹词卡，计数不变
   await page.locator('.word-card .done').click();
   await page.locator('.word-card').waitFor({ state: 'detached' });
   assert.equal((await page.locator('.counter').textContent()).trim(), `已撕下 1 / ${total} 个单词`, '进度按实例计');
-  await drag(page, 'airplane', 'airplane');
+  await drag(page, 'schoolbag', 'schoolbag');
   await page.waitForTimeout(350);
   assert.equal(await page.locator('.word-card').count(), 0, '重复抠词不应再弹词卡');
   assert.equal(await page.locator('.hole').count(), 2, '每抠一处各留一个空洞');
   assert.equal((await page.locator('.counter').textContent()).trim(), `已撕下 2 / ${total} 个单词`, '进度按实例累加');
-  const remainingAfter = await page.locator('.hotspot[data-word="airplane"]:not(:disabled)').count();
-  assert.equal(remainingAfter, airplaneTotal - 2, '每次只禁用被抠的那一处');
+  const remainingAfter = await page.locator('.hotspot[data-word="schoolbag"]:not(:disabled)').count();
+  assert.equal(remainingAfter, schoolbagTotal - 2, '每次只禁用被抠的那一处');
   assert.equal(await page.locator('.slot-sticker').count(), 2, '重复抠应再叠一张贴纸');
-  assert.equal(await page.locator('.slot-badge').first().textContent(), '2', '角标应累加到 2');
+  assert.equal(await page.locator('.slot[data-word="schoolbag"] .slot-badge').textContent(), '2', '角标应累加到 2');
 
-  // 第三个同类实例同样可抠：贴纸累加到 3，每个实例原地留一张场景裁片
-  const thirdHotspot = page.locator('.hotspot[data-word="airplane"]:not(:disabled)').first();
-  const thirdBox = await thirdHotspot.boundingBox();
-  const airplaneSlot = await page.locator('.slot[data-word="airplane"]').first().boundingBox();
-  assert.ok(thirdBox && airplaneSlot, '实例与底框应有布局盒子');
-  await page.mouse.move(thirdBox.x + thirdBox.width / 2, thirdBox.y + thirdBox.height / 2);
-  await page.mouse.down();
-  await page.mouse.move(airplaneSlot.x + airplaneSlot.width / 2, airplaneSlot.y + airplaneSlot.height / 2, { steps: 8 });
-  await page.mouse.up();
-  await page.waitForTimeout(350);
-  assert.equal(await page.locator('.slot-badge').first().textContent(), '3', '第三个实例也应计入角标');
-  assert.equal(await page.locator('.slot-sticker').count(), 3, '槽内应叠三张贴纸');
-  assert.equal(await page.locator('.hole').count(), 3, '每个实例原地留下一张场景裁片');
-  const drawn = await page.locator('.hole canvas').first().evaluate(canvas => [canvas.width, canvas.height]);
-  assert.ok(drawn[0] > 10 && drawn[1] > 10, `裁片应绘制场景像素，实际 ${drawn}`);
+  // 两个实例抠完：底框进入收集完成态，场景里不再有可抠实例
+  assert.equal(await page.locator('.slot.filled[data-word="schoolbag"]').count(), 1, '实例抠完底框应标记完成');
+  assert.equal(await page.locator('.hotspot[data-word="schoolbag"]:not(:disabled)').count(), 0, '不应再有可抠实例');
+  const holeBox = await page.locator('.hole').first().boundingBox();
+  assert.ok(holeBox && holeBox.width > 10 && holeBox.height > 10, `空洞应占据场景区域，实际 ${JSON.stringify(holeBox)}`);
   console.log('drag-smoke OK');
-}, { scene: 'scene-airport' });
+}, { scene: 'scene-classroom' });

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <title>邮局 · 单词贴贴</title>
+  <defs>
+    <clipPath id="frame"><rect x="2" y="2" width="1196" height="896" rx="32"/></clipPath>
+    <g id="sym-envelope">
+      <rect x="14" y="30" width="162" height="74" rx="8" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M14 36 L95 84 L176 36" fill="none" stroke="#3f4a52" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M15 98 L62 68 M175 98 L128 68" fill="none" stroke="#3f4a52" stroke-width="3" opacity="0.4"/>
+      <rect x="120" y="40" width="42" height="30" rx="4" fill="#a9dcf2" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="141" cy="55" r="7" fill="#f7c948"/></g>
+    <g id="sym-stamp">
+      <rect x="24" y="24" width="104" height="104" fill="#fbf6ea" stroke="#3f4a52" stroke-width="4" stroke-dasharray="7 5"/>
+      <rect x="36" y="36" width="80" height="80" fill="#a9dcf2" stroke="#3f4a52" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="76" cy="66" r="14" fill="#f7c948"/>
+      <path d="M36 100 Q56 78 76 92 Q96 106 116 88 L116 116 L36 116 Z" fill="#7cc47f"/>
+      <path d="M96 54 Q104 48 112 54" fill="none" stroke="#ffffff" stroke-width="3"/></g>
+    <g id="sym-package">
+      <path d="M30 54 L90 28 L150 54 L150 124 L90 148 L30 124 Z" fill="#e2b02f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M30 54 L90 78 L150 54 M90 78 L90 148" fill="none" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M90 78 L90 148" stroke="#fbf6ea" stroke-width="8" opacity="0.9"/>
+      <path d="M60 41 L120 65 M120 41 L60 65" stroke="#a9744f" stroke-width="3" opacity="0.5"/></g>
+    <g id="sym-postcard">
+      <rect x="10" y="28" width="180" height="76" rx="6" fill="#fbf6ea" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M112 28 L112 104" stroke="#3f4a52" stroke-width="2.6" opacity="0.5"/>
+      <rect x="150" y="36" width="30" height="24" rx="3" fill="#a9dcf2" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <g stroke="#b9c4cc" stroke-width="2.6">
+        <path d="M122 48 L144 48 M122 58 L144 58 M122 68 L144 68 M122 78 L136 78"/>
+      </g>
+      <circle cx="46" cy="52" r="9" fill="#f7c948"/>
+      <path d="M22 92 Q40 70 58 86 Q76 100 94 80 L94 96 L22 96 Z" fill="#7cc47f"/></g>
+    <g id="sym-mailbox">
+      <path d="M36 82 Q36 46 74 46 Q112 46 112 82 L112 116 L36 116 Z" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M36 82 L112 82" stroke="#d9f1fb" stroke-width="4" opacity="0.7"/>
+      <rect x="50" y="62" width="48" height="10" rx="5" fill="#3f4a52"/>
+      <rect x="112" y="52" width="10" height="34" rx="4" fill="#e8574f" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M56 116 L56 154 M92 116 L92 154" fill="none"  stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke="#8a9aa0"/>
+      <rect x="48" y="150" width="52" height="9" rx="4" fill="#8a9aa0" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-postmark">
+      <circle cx="54" cy="68" r="40" fill="none" stroke="#f19a94" stroke-width="4.4"/>
+      <circle cx="54" cy="68" r="27" fill="none" stroke="#f19a94" stroke-width="2.8"/>
+      <path d="M40 56 L68 56 M40 68 L76 68 M40 80 L62 80" stroke="#f19a94" stroke-width="3" stroke-linecap="round"/>
+      <g fill="none" stroke="#8a9aa0" stroke-width="4" stroke-linecap="round">
+        <path d="M104 50 Q120 40 136 50 T168 50"/>
+        <path d="M104 68 Q120 58 136 68 T168 68"/>
+        <path d="M104 86 Q120 76 136 86 T168 86"/>
+      </g></g>
+    <g id="sym-letter">
+      <rect x="22" y="18" width="128" height="108" rx="4" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M126 18 L150 42 L126 42 Z" fill="#fbf6ea" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <g stroke="#b9c4cc" stroke-width="3">
+        <path d="M38 46 L118 46 M38 64 L118 64 M38 82 L118 82 M38 100 L94 100"/>
+      </g>
+      <path d="M38 108 Q48 100 58 108" fill="none" stroke="#e8574f" stroke-width="3" opacity="0.7"/></g>
+    <g id="sym-postman">
+      <circle cx="86" cy="52" r="28" fill="#f2c9a0" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M58 44 Q58 22 86 22 Q114 22 114 44 Z" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M52 46 L120 46" stroke="#5f9fd6" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="76" cy="54" r="3" fill="#3f4a52"/>
+      <circle cx="96" cy="54" r="3" fill="#3f4a52"/>
+      <path d="M80 66 Q86 70 92 66" fill="none" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M56 86 L116 86 L124 156 L48 156 Z" fill="#a9dcf2" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M62 96 L110 96" stroke="#ffffff" stroke-width="4" opacity="0.7"/>
+      <rect x="96" y="104" width="34" height="44" rx="6" fill="#a9744f" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="106" y="112" width="16" height="11" rx="2" fill="#fbf6ea"/></g>
+    <g id="sym-address">
+      <path d="M89 14 Q56 14 56 48 Q56 78 89 112 Q122 78 122 48 Q122 14 89 14 Z" fill="#f19a94" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="89" cy="48" r="15" fill="#fbf6ea"/>
+      <rect x="30" y="118" width="118" height="10" rx="5" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/></g>
+    <g id="sym-scale">
+      <rect x="26" y="104" width="132" height="24" rx="8" fill="#8a9aa0" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M64 104 L64 92 L120 92 L120 104" fill="#b9c4cc" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="52" y="72" width="80" height="20" rx="6" fill="#b9c4cc" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="36" y="52" width="34" height="20" rx="3" fill="#e2b02f" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="74" y="40" width="30" height="32" rx="3" fill="#fbf6ea" stroke="#3f4a52" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="140" cy="84" r="13" fill="#fbf6ea" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M140 84 L140 76 M140 84 L146 86" stroke="#3f4a52" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="sym-tape">
+      <circle cx="56" cy="62" r="32" fill="#e2b02f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="56" cy="62" r="12" fill="#fbf6ea" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M86 76 L148 76 L148 94 L86 94" fill="#a9dcf2" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M148 76 L154 85 L148 94" fill="#a9dcf2" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M44 48 Q56 40 68 48" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.7"/></g>
+    <g id="sym-postoffice">
+      <rect x="20" y="52" width="192" height="98" rx="5" fill="#fbf6ea" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="12" y="38" width="208" height="18" rx="4" fill="#e8574f" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="96" y="70" width="46" height="26" rx="4" fill="#a9dcf2" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M104 76 L119 86 L134 76" fill="none" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="46" y="86" width="34" height="42" rx="3" fill="#d9f1fb" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="152" y="86" width="34" height="42" rx="3" fill="#d9f1fb" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="90" y="108" width="58" height="42" rx="3" fill="#a9744f" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="140" cy="130" r="3" fill="#e2b02f"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    
+    <rect width="1200" height="600" fill="#fdf1e2"/>
+    <rect y="600" width="1200" height="300" fill="#ddc3a1"/>
+    <rect y="584" width="1200" height="16" fill="#c9a97e"/>
+    
+    <path d="M0 630 Q600 590 1200 630" fill="none" stroke="#c9a97e" stroke-width="4" opacity="0.5"/>
+        <g fill="none" stroke="#5c6a72" stroke-width="2.6" opacity="0.18"><rect x="60" y="62" width="122" height="48" rx="4"/><rect x="195" y="62" width="122" height="48" rx="4"/><rect x="330" y="62" width="122" height="48" rx="4"/><rect x="465" y="62" width="122" height="48" rx="4"/><rect x="600" y="62" width="122" height="48" rx="4"/><rect x="735" y="62" width="122" height="48" rx="4"/><rect x="870" y="62" width="122" height="48" rx="4"/><rect x="1005" y="62" width="122" height="48" rx="4"/><rect x="60" y="120" width="122" height="48" rx="4"/><rect x="195" y="120" width="122" height="48" rx="4"/><rect x="330" y="120" width="122" height="48" rx="4"/><rect x="465" y="120" width="122" height="48" rx="4"/><rect x="600" y="120" width="122" height="48" rx="4"/><rect x="735" y="120" width="122" height="48" rx="4"/><rect x="870" y="120" width="122" height="48" rx="4"/><rect x="1005" y="120" width="122" height="48" rx="4"/><rect x="60" y="178" width="122" height="48" rx="4"/><rect x="195" y="178" width="122" height="48" rx="4"/><rect x="330" y="178" width="122" height="48" rx="4"/><rect x="465" y="178" width="122" height="48" rx="4"/><rect x="600" y="178" width="122" height="48" rx="4"/><rect x="735" y="178" width="122" height="48" rx="4"/><rect x="870" y="178" width="122" height="48" rx="4"/><rect x="1005" y="178" width="122" height="48" rx="4"/></g>
+        <g fill="#fbf6ea" opacity="0.5">
+          <rect x="74" y="100" width="20" height="12" rx="2"/><rect x="209" y="100" width="20" height="12" rx="2"/><rect x="344" y="100" width="20" height="12" rx="2"/><rect x="479" y="100" width="20" height="12" rx="2"/><rect x="614" y="100" width="20" height="12" rx="2"/><rect x="749" y="100" width="20" height="12" rx="2"/><rect x="884" y="100" width="20" height="12" rx="2"/><rect x="1019" y="100" width="20" height="12" rx="2"/>
+        </g>
+    
+    <g id="w-envelope"><use href="#sym-envelope" transform="translate(115 330) rotate(0) scale(0.62) translate(-96 -66)"/></g>
+    <g id="w-stamp"><use href="#sym-stamp" transform="translate(315 330) rotate(0) scale(0.62) translate(-76 -76)"/></g>
+    <g id="w-package"><use href="#sym-package" transform="translate(515 330) rotate(0) scale(0.62) translate(-92 -76)"/></g>
+    <g id="w-postcard"><use href="#sym-postcard" transform="translate(715 330) rotate(0) scale(0.62) translate(-101 -66)"/></g>
+    <g id="w-mailbox"><use href="#sym-mailbox" transform="translate(915 330) rotate(0) scale(0.62) translate(-76 -86)"/></g>
+    <g id="w-postmark"><use href="#sym-postmark" transform="translate(1115 330) rotate(0) scale(0.62) translate(-93 -68)"/></g>
+    <g id="w-letter"><use href="#sym-letter" transform="translate(115 730) rotate(0) scale(0.72) translate(-86 -71)"/></g>
+    <g id="w-postman"><use href="#sym-postman" transform="translate(315 730) rotate(0) scale(0.72) translate(-81 -92)"/></g>
+    <g id="w-address"><use href="#sym-address" transform="translate(515 730) rotate(0) scale(0.72) translate(-89 -65)"/></g>
+    <g id="w-scale"><use href="#sym-scale" transform="translate(715 730) rotate(0) scale(0.72) translate(-92 -73)"/></g>
+    <g id="w-tape"><use href="#sym-tape" transform="translate(915 730) rotate(0) scale(0.72) translate(-86 -61)"/></g>
+    <g id="w-postoffice"><use href="#sym-postoffice" transform="translate(1115 730) rotate(0) scale(0.66) translate(-116 -82)"/></g>
+  </g>
+</svg>

@@ -1,297 +1,216 @@
 {
   "id": "airport",
-  "title": "机场出发",
-  "image": "assets/scenes/airport.jpg",
+  "title": "机场",
+  "image": "./assets/scenes/airport.svg",
   "imageSize": [
-    950,
-    780
+    1200,
+    900
   ],
+  "svgScene": true,
   "words": [
     {
-      "id": "airplane",
-      "en": "airplane",
-      "zh": "飞机",
-      "syllables": [
-        "air",
-        "plane"
-      ],
-      "sticker": "assets/stickers/airplane.png",
-      "audio": "assets/audio/airplane.mp3",
-      "sentence": "The airplane flies very fast.",
-      "sentenceZh": "飞机飞得很快。",
+      "en": "airport",
+      "zh": "机场",
+      "id": "airport",
+      "sticker": "assets/stickers-l1/airport.svg",
+      "audio": "assets/audio-l1/airport.mp3",
+      "audioZh": "assets/audio-l1/airport-zh.mp3",
       "instances": [
         {
-          "x": 0.2326,
-          "y": 0.0833,
-          "w": 0.1747,
-          "h": 0.0808,
-          "rot": 0
-        },
-        {
-          "x": 0.5389,
-          "y": 0.109,
-          "w": 0.1495,
-          "h": 0.0795,
-          "rot": 0
-        },
-        {
-          "x": 0.7684,
-          "y": 0.0244,
-          "w": 0.16,
-          "h": 0.0731,
-          "rot": 0
-        },
-        {
-          "x": 0.322,
-          "y": 0.336,
-          "w": 0.177,
-          "h": 0.11,
-          "rot": 0,
-          "flip": true
-        },
-        {
-          "x": 0.443,
-          "y": 0.355,
-          "w": 0.232,
-          "h": 0.14,
-          "rot": 0,
-          "flip": true
-        },
-        {
-          "x": 0.64,
-          "y": 0.395,
-          "w": 0.234,
-          "h": 0.176,
-          "rot": 0,
-          "flip": true
+          "x": 0.03733,
+          "y": 0.62578,
+          "w": 0.117,
+          "h": 0.104,
+          "selector": "#w-airport > use:nth-of-type(1)"
         }
-      ],
-      "audioZh": "assets/audio/airplane-zh.mp3"
+      ]
     },
     {
-      "id": "helicopter",
+      "en": "plane",
+      "zh": "飞机",
+      "id": "plane",
+      "sticker": "assets/stickers-l1/plane.svg",
+      "audio": "assets/audio-l1/plane.mp3",
+      "audioZh": "assets/audio-l1/plane-zh.mp3",
+      "instances": [
+        {
+          "x": 0.204,
+          "y": 0.62911,
+          "w": 0.117,
+          "h": 0.09733,
+          "selector": "#w-plane > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "passport",
+      "zh": "护照",
+      "id": "passport",
+      "sticker": "assets/stickers-l1/passport.svg",
+      "audio": "assets/audio-l1/passport.mp3",
+      "audioZh": "assets/audio-l1/passport-zh.mp3",
+      "instances": [
+        {
+          "x": 0.39167,
+          "y": 0.62044,
+          "w": 0.075,
+          "h": 0.11467,
+          "selector": "#w-passport > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "ticket",
+      "zh": "机票",
+      "id": "ticket",
+      "sticker": "assets/stickers-l1/ticket.svg",
+      "audio": "assets/audio-l1/ticket.mp3",
+      "audioZh": "assets/audio-l1/ticket-zh.mp3",
+      "instances": [
+        {
+          "x": 0.54783,
+          "y": 0.63711,
+          "w": 0.096,
+          "h": 0.08133,
+          "selector": "#w-ticket > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "luggage",
+      "zh": "行李箱",
+      "id": "luggage",
+      "sticker": "assets/stickers-l1/luggage.svg",
+      "audio": "assets/audio-l1/luggage.mp3",
+      "audioZh": "assets/audio-l1/luggage-zh.mp3",
+      "instances": [
+        {
+          "x": 0.7195,
+          "y": 0.61911,
+          "w": 0.086,
+          "h": 0.11733,
+          "selector": "#w-luggage > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "suitcase",
+      "zh": "手提箱",
+      "id": "suitcase",
+      "sticker": "assets/stickers-l1/suitcase.svg",
+      "audio": "assets/audio-l1/suitcase.mp3",
+      "audioZh": "assets/audio-l1/suitcase-zh.mp3",
+      "instances": [
+        {
+          "x": 0.88067,
+          "y": 0.63044,
+          "w": 0.097,
+          "h": 0.09467,
+          "selector": "#w-suitcase > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "pilot",
+      "zh": "飞行员",
+      "id": "pilot",
+      "sticker": "assets/stickers-l1/pilot.svg",
+      "audio": "assets/audio-l1/pilot.mp3",
+      "audioZh": "assets/audio-l1/pilot-zh.mp3",
+      "instances": [
+        {
+          "x": 0.04723,
+          "y": 0.80338,
+          "w": 0.0972,
+          "h": 0.1488,
+          "selector": "#w-pilot > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
       "en": "helicopter",
       "zh": "直升机",
-      "syllables": [
-        "hel",
-        "i",
-        "co",
-        "pter"
-      ],
-      "sticker": "assets/stickers/helicopter.png",
-      "audio": "assets/audio/helicopter.mp3",
-      "sentence": "The red helicopter flies over us.",
-      "sentenceZh": "红色直升机从我们头上飞过。",
+      "id": "helicopter",
+      "sticker": "assets/stickers-l1/helicopter.svg",
+      "audio": "assets/audio-l1/helicopter.mp3",
+      "audioZh": "assets/audio-l1/helicopter-zh.mp3",
       "instances": [
         {
-          "x": 0.0684,
-          "y": 0.0179,
-          "w": 0.1053,
-          "h": 0.0756,
-          "rot": 0
-        },
-        {
-          "x": 0.4505,
-          "y": 0.0064,
-          "w": 0.1,
-          "h": 0.0821,
-          "rot": 0
-        },
-        {
-          "x": 0.7453,
-          "y": 0.1205,
-          "w": 0.0979,
-          "h": 0.0756,
-          "rot": 0
+          "x": 0.1977,
+          "y": 0.82418,
+          "w": 0.1296,
+          "h": 0.1072,
+          "selector": "#w-helicopter > use:nth-of-type(1)"
         }
-      ],
-      "audioZh": "assets/audio/helicopter-zh.mp3"
+      ]
     },
     {
-      "id": "suitcase",
-      "en": "suitcase",
-      "zh": "行李箱",
-      "syllables": [
-        "suit",
-        "case"
-      ],
-      "sticker": "assets/stickers/suitcase.png",
-      "audio": "assets/audio/suitcase.mp3",
-      "sentence": "My suitcase is very heavy.",
-      "sentenceZh": "我的行李箱很重。",
-      "instances": [
-        {
-          "x": 0.3589,
-          "y": 0.4897,
-          "w": 0.0368,
-          "h": 0.0577,
-          "rot": 0
-        },
-        {
-          "x": 0.3611,
-          "y": 0.5782,
-          "w": 0.04,
-          "h": 0.0718,
-          "rot": 0
-        },
-        {
-          "x": 0.2779,
-          "y": 0.6846,
-          "w": 0.0579,
-          "h": 0.0821,
-          "rot": 0
-        },
-        {
-          "x": 0.5537,
-          "y": 0.6846,
-          "w": 0.0421,
-          "h": 0.0744,
-          "rot": 0
-        },
-        {
-          "x": 0.7579,
-          "y": 0.5128,
-          "w": 0.0411,
-          "h": 0.0897,
-          "rot": 0
-        },
-        {
-          "x": 0.8979,
-          "y": 0.5538,
-          "w": 0.0411,
-          "h": 0.0654,
-          "rot": 0
-        },
-        {
-          "x": 0.0126,
-          "y": 0.7615,
-          "w": 0.0368,
-          "h": 0.0756,
-          "rot": 0
-        },
-        {
-          "x": 0.1147,
-          "y": 0.7077,
-          "w": 0.0389,
-          "h": 0.0744,
-          "rot": 0
-        },
-        {
-          "x": 0.2326,
-          "y": 0.7628,
-          "w": 0.04,
-          "h": 0.0667,
-          "rot": 0
-        },
-        {
-          "x": 0.1674,
-          "y": 0.8667,
-          "w": 0.0432,
-          "h": 0.0872,
-          "rot": 0
-        },
-        {
-          "x": 0.3432,
-          "y": 0.809,
-          "w": 0.0453,
-          "h": 0.0756,
-          "rot": 0
-        }
-      ],
-      "audioZh": "assets/audio/suitcase-zh.mp3"
-    },
-    {
-      "id": "truck",
-      "en": "truck",
-      "zh": "卡车",
-      "syllables": [
-        "truck"
-      ],
-      "sticker": "assets/stickers/truck.png",
-      "audio": "assets/audio/truck.mp3",
-      "sentence": "The big truck rumbles by.",
-      "sentenceZh": "大卡车隆隆开过。",
-      "instances": [
-        {
-          "x": 0.4053,
-          "y": 0.5333,
-          "w": 0.1274,
-          "h": 0.0744,
-          "rot": 0,
-          "flip": true
-        },
-        {
-          "x": 0.6821,
-          "y": 0.5897,
-          "w": 0.1284,
-          "h": 0.0769,
-          "rot": 0,
-          "flip": true
-        },
-        {
-          "x": 0.4011,
-          "y": 0.6308,
-          "w": 0.1337,
-          "h": 0.0756,
-          "rot": 0,
-          "flip": true
-        }
-      ],
-      "audioZh": "assets/audio/truck-zh.mp3"
-    },
-    {
-      "id": "bus",
-      "en": "bus",
-      "zh": "巴士",
-      "syllables": [
-        "bus"
-      ],
-      "sticker": "assets/stickers/bus.png",
-      "audio": "assets/audio/bus.mp3",
-      "sentence": "The bus is big.",
-      "sentenceZh": "巴士很大。",
-      "instances": [
-        {
-          "x": 0.5895,
-          "y": 0.7026,
-          "w": 0.1979,
-          "h": 0.1397,
-          "rot": 0,
-          "flip": true
-        },
-        {
-          "x": 0.7916,
-          "y": 0.6487,
-          "w": 0.1526,
-          "h": 0.1141,
-          "rot": 0,
-          "flip": true
-        }
-      ],
-      "audioZh": "assets/audio/bus-zh.mp3"
-    },
-    {
-      "id": "tower",
       "en": "tower",
-      "zh": "塔",
-      "syllables": [
-        "tow",
-        "er"
-      ],
-      "sticker": "assets/stickers/tower.png",
-      "audio": "assets/audio/tower.mp3",
-      "sentence": "The tower is very tall.",
-      "sentenceZh": "这座塔非常高。",
+      "zh": "塔台",
+      "id": "tower",
+      "sticker": "assets/stickers-l1/tower.svg",
+      "audio": "assets/audio-l1/tower.mp3",
+      "audioZh": "assets/audio-l1/tower-zh.mp3",
       "instances": [
         {
-          "x": 0.858,
-          "y": 0.135,
-          "w": 0.086,
-          "h": 0.25,
-          "rot": 0
+          "x": 0.38357,
+          "y": 0.80098,
+          "w": 0.0912,
+          "h": 0.1536,
+          "selector": "#w-tower > use:nth-of-type(1)"
         }
-      ],
-      "audioZh": "assets/audio/tower-zh.mp3"
+      ]
+    },
+    {
+      "en": "runway",
+      "zh": "跑道",
+      "id": "runway",
+      "sticker": "assets/stickers-l1/runway.svg",
+      "audio": "assets/audio-l1/runway.mp3",
+      "audioZh": "assets/audio-l1/runway-zh.mp3",
+      "instances": [
+        {
+          "x": 0.52863,
+          "y": 0.82818,
+          "w": 0.1344,
+          "h": 0.0992,
+          "selector": "#w-runway > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "wing",
+      "zh": "机翼",
+      "id": "wing",
+      "sticker": "assets/stickers-l1/wing.svg",
+      "audio": "assets/audio-l1/wing.mp3",
+      "audioZh": "assets/audio-l1/wing-zh.mp3",
+      "instances": [
+        {
+          "x": 0.6953,
+          "y": 0.82658,
+          "w": 0.1344,
+          "h": 0.1024,
+          "selector": "#w-wing > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "seatbelt",
+      "zh": "安全带",
+      "id": "seatbelt",
+      "sticker": "assets/stickers-l1/seatbelt.svg",
+      "audio": "assets/audio-l1/seatbelt.mp3",
+      "audioZh": "assets/audio-l1/seatbelt-zh.mp3",
+      "instances": [
+        {
+          "x": 0.87097,
+          "y": 0.82738,
+          "w": 0.1164,
+          "h": 0.1008,
+          "selector": "#w-seatbelt > use:nth-of-type(1)"
+        }
+      ]
     }
   ]
 }
