@@ -1,4 +1,4 @@
-import { createGame, collectWord } from './state.js';
+import { createGame, collectWord, finishNaming } from './state.js';
 import { createUI } from './ui.js';
 import { attachDrag } from './drag.js';
 import { preload } from './audio.js';
@@ -10,7 +10,12 @@ const game = createGame(data.words);
 preload(data.words);
 
 const ui = createUI(document.querySelector('#app'), data, game, {
-  onDone: () => {},
+  onDone: () => {
+    const result = finishNaming(game);
+    ui.clearOverlay();
+    ui.updateHud();
+    if (result.phase === 'review') ui.showReview(game);
+  },
   onChoice: () => {},
   onReset: () => {},
 });
@@ -22,6 +27,7 @@ attachDrag({
     const result = collectWord(game, wordId);
     if (!result.ok) return;
     ui.markCollected(wordId);
+    ui.showWordCard(wordId);
   },
   onWrong: () => {},
 });
