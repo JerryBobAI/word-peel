@@ -17,6 +17,7 @@ export function attachDrag({ ui, game, onCollect, onWrong }) {
     hole.style.top = hotspot.style.top;
     hole.style.width = hotspot.style.width;
     hole.style.height = hotspot.style.height;
+    if (hotspot.style.transform) hole.style.transform = hotspot.style.transform;
     ui.holeLayer.append(hole);
 
     const sticker = document.createElement('img');
@@ -26,11 +27,19 @@ export function attachDrag({ ui, game, onCollect, onWrong }) {
     sticker.draggable = false;
     ui.stickerLayer.append(sticker);
 
-    drag = { wordId, hotspot, hole, sticker };
+    drag = { wordId, hotspot, hole, sticker, pointerId: event.pointerId };
     hotspot.classList.add('picked');
     move(event.clientX, event.clientY);
-    document.addEventListener('pointermove', move);
-    document.addEventListener('pointerup', up, { once: true });
+
+    try {
+      ui.stage.setPointerCapture(event.pointerId);
+    } catch {
+      // 某些合成指针不支持捕获，退化为 document 监听
+    }
+
+    document.addEventListener('pointermove', onMove);
+    document.addEventListener('pointerup', onUp);
+    document.addEventListener('pointercancel', onCancel);
   });
 
   function move(x, y) {
@@ -38,11 +47,31 @@ export function attachDrag({ ui, game, onCollect, onWrong }) {
     drag.sticker.style.transform = `translate(${x}px, ${y}px) translate(-50%, -50%)`;
   }
 
-  function up(event) {
-    document.removeEventListener('pointermove', move);
-    if (!drag) return;
+  function onMove(event) {
+    if (!drag || event.pointerId !== drag.pointerId) return;
+    move(event.clientX, event.clientY);
+  }
+
+  function cleanup() {
+    document.removeEventListener('pointermove', onMove);
+    document.removeEventListener('pointerup', onUp);
+    document.removeEventListener('pointercancel', onCancel);
+  }
+
+  function release(pointerId) {
+    try {
+      if (ui.stage.hasPointerCapture(pointerId)) ui.stage.releasePointerCapture(pointerId);
+    } catch {
+      // 忽略：指针已结束时浏览器会自动释放
+    }
+  }
+
+  function onUp(event) {
+    if (!drag || event.pointerId !== drag.pointerId) return;
+    cleanup();
     const { wordId, hotspot, hole, sticker } = drag;
     drag = null;
+    release(event.pointerId);
 
     const slot = document.elementFromPoint(event.clientX, event.clientY)?.closest('.slot');
     if (slot && slot.dataset.word === wordId) {
@@ -66,5 +95,16 @@ export function attachDrag({ ui, game, onCollect, onWrong }) {
       setTimeout(() => slot.classList.remove('shake'), 320);
     }
     onWrong(wordId, slot);
+  }
+
+  function onCancel(event) {
+    if (!drag || event.pointerId !== drag.pointerId) return;
+    cleanup();
+    const { hotspot, hole, sticker } = drag;
+    drag = null;
+    release(event.pointerId);
+    sticker.remove();
+    hole.remove();
+    hotspot.classList.remove('picked');
   }
 }
