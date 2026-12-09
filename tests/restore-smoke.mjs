@@ -2,10 +2,11 @@ import assert from 'node:assert/strict';
 import { withApp, drag } from './harness.mjs';
 
 await withApp(async page => {
+  const total = await page.evaluate(() => window.__sceneWords.game.totalInstances);
   await drag(page, 'airplane', 'airplane');
   await page.locator('.word-card .done').click();
   await page.locator('.word-card').waitFor({ state: 'detached' });
-  assert.match(await page.locator('.counter').textContent(), /1\s*\/\s*20/);
+  assert.equal((await page.locator('.counter').textContent()).trim(), `1 / ${total}`);
 
   await page.reload();
   await page.waitForSelector('.stage');
@@ -15,6 +16,6 @@ await withApp(async page => {
   assert.equal(await page.locator('.hole').count(), 1, '刷新后原地贴纸应恢复');
   assert.ok(await page.locator('.hotspot[data-word="airplane"]:disabled').count() === 1, '刷新后被抠实例应保持禁用');
   assert.ok(await page.locator('.hotspot[data-word="airplane"]:not(:disabled)').count() > 0, '刷新后同词实例仍可抠');
-  assert.match(await page.locator('.counter').textContent(), /1\s*\/\s*20/);
+  assert.equal((await page.locator('.counter').textContent()).trim(), `1 / ${total}`);
   console.log('restore-smoke OK');
 });

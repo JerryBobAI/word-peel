@@ -1,4 +1,4 @@
-import { playWord } from './audio.js';
+import { playWord, playWordAfterCurrent } from './audio.js';
 
 const $ = (selector, root = document) => root.querySelector(selector);
 
@@ -170,7 +170,7 @@ export function createUI(root, data, game, handlers) {
     for (const button of overlay.querySelectorAll('.choice')) {
       button.addEventListener('click', () => handlers.onChoice(button.dataset.word));
     }
-    playWord(current.target);
+    playWordAfterCurrent(current.target);
   }
 
   function shakeChoice(wordId) {
