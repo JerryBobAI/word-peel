@@ -74,30 +74,38 @@
       </g></g>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1200" height="900" fill="url(#wxSky)"/>
-      <path d="M0 700 Q300 620 600 690 Q900 760 1200 680 L1200 900 L0 900 Z" fill="#b9dfae"/>
-      <circle cx="600" cy="380" r="240" fill="#ffffff" opacity="0.25"/>
-      <circle cx="600" cy="380" r="160" fill="#ffffff" opacity="0.25"/>
-    <linearGradient id="wxSky" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#a9dcf2"/><stop offset="1" stop-color="#eaf6fb"/>
+    
+      <rect width="1200" height="900" fill="url(#bgSky)"/>
+      
+      <path d="M0 610 Q180 500 360 570 Q520 630 700 560 Q900 480 1200 570 L1200 900 L0 900 Z" fill="#b9dfae" opacity="0.55"/>
+      <path d="M0 620 Q300 590 600 620 T1200 620 L1200 900 L0 900 Z" fill="#b9dfae"/>
+        <ellipse cx="940" cy="782" rx="126" ry="24" fill="#9fd3ea" opacity="0.85"/>
+        <ellipse cx="1080" cy="848" rx="86" ry="22" fill="#ffffff" opacity="0.9"/>
+        <g stroke="#4f8f5f" stroke-width="2.4" stroke-linecap="round" opacity="0.4" fill="none">
+    <path d="M90 700 q-4 -10 -8 -14 M90 700 q0 -12 2 -18 M90 700 q5 -9 10 -12"/><path d="M330 760 q-4 -10 -8 -14 M330 760 q0 -12 2 -18 M330 760 q5 -9 10 -12"/><path d="M520 780 q-4 -10 -8 -14 M520 780 q0 -12 2 -18 M520 780 q5 -9 10 -12"/><path d="M760 700 q-4 -10 -8 -14 M760 700 q0 -12 2 -18 M760 700 q5 -9 10 -12"/><path d="M1000 640 q-4 -10 -8 -14 M1000 640 q0 -12 2 -18 M1000 640 q5 -9 10 -12"/><path d="M620 860 q-4 -10 -8 -14 M620 860 q0 -12 2 -18 M620 860 q5 -9 10 -12"/>
+  </g>
+    
+      <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#a9dcf2"/><stop offset="1" stop-color="#d9f1fb"/>
       </linearGradient>
-    <g id="w-sunny"><use href="#sym-sun" transform="translate(300 330) rotate(0) scale(1.5) translate(-60 -60)"/>
-      <use href="#sym-sun" transform="translate(900 290) rotate(0) scale(1.1) translate(-60 -60)"/></g>
-    <g id="w-cloudy"><use href="#sym-cloud" transform="translate(620 340) rotate(0) scale(1.35) translate(-75 -45)"/>
-      <use href="#sym-cloud" transform="translate(200 640) rotate(0) scale(1) translate(-75 -45)"/></g>
-    <g id="w-windy"><use href="#sym-windy" transform="translate(880 640) rotate(0) scale(1.2) translate(-75 -65)"/>
-      <use href="#sym-windy" transform="translate(500 650) rotate(0) scale(1) translate(-75 -65)"/></g>
-    <g id="w-rainy"><use href="#sym-rainy" transform="translate(1070 600) rotate(0) scale(1.15) translate(-75 -65)"/>
-      <use href="#sym-rainy" transform="translate(320 820) rotate(0) scale(0.95) translate(-75 -65)"/></g>
-    <g id="w-snowy"><use href="#sym-snowy" transform="translate(620 820) rotate(0) scale(1) translate(-75 -65)"/>
-      <use href="#sym-snowy" transform="translate(1060 830) rotate(0) scale(0.85) translate(-75 -65)"/></g>
-    <g id="w-degree"><use href="#sym-degree" transform="translate(100 450) rotate(0) scale(1.2) translate(-45 -80)"/>
-      <use href="#sym-degree" transform="translate(1110 400) rotate(0) scale(1) translate(-45 -80)"/></g>
-    <g id="w-rainbow"><use href="#sym-rainbow" transform="translate(600 480) rotate(0) scale(0.85) translate(-95 -55)"/></g>
+    
+    <g id="w-sunny"><use href="#sym-sun" transform="translate(300 230) rotate(0) scale(1.4) translate(-60 -60)"/>
+      <use href="#sym-sun" transform="translate(1150 150) rotate(0) scale(0.8) translate(-60 -60)"/></g>
+    <g id="w-cloudy"><use href="#sym-cloud" transform="translate(620 300) rotate(0) scale(1.2) translate(-75 -45)"/>
+      <use href="#sym-cloud" transform="translate(800 240) rotate(0) scale(0.95) translate(-75 -45)"/></g>
+    <g id="w-windy"><use href="#sym-windy" transform="translate(180 520) rotate(0) scale(1) translate(-75 -65)"/>
+      <use href="#sym-windy" transform="translate(500 620) rotate(0) scale(0.8) translate(-75 -65)"/></g>
+    <g id="w-rainy"><use href="#sym-rainy" transform="translate(980 420) rotate(0) scale(1) translate(-75 -65)"/>
+      <use href="#sym-rainy" transform="translate(420 380) rotate(0) scale(0.9) translate(-75 -65)"/></g>
+    <g id="w-snowy"><use href="#sym-snowy" transform="translate(1100 280) rotate(0) scale(0.9) translate(-75 -65)"/>
+      <use href="#sym-snowy" transform="translate(980 545) rotate(0) scale(0.85) translate(-75 -65)"/></g>
+    <g id="w-degree"><use href="#sym-degree" transform="translate(140 730) rotate(0) scale(0.9) translate(-45 -80)"/>
+      <use href="#sym-degree" transform="translate(330 750) rotate(0) scale(0.8) translate(-45 -80)"/></g>
+    <g id="w-rainbow"><use href="#sym-rainbow" transform="translate(600 470) rotate(0) scale(0.85) translate(-95 -55)"/></g>
     <g id="w-storm"><use href="#sym-storm" transform="translate(760 480) rotate(0) scale(0.7) translate(-75 -65)"/></g>
-    <g id="w-umbrella"><use href="#sym-umbrella" transform="translate(1000 470) rotate(0) scale(0.6) translate(-85 -75)"/></g>
-    <g id="w-fog"><use href="#sym-fog" transform="translate(350 540) rotate(0) scale(0.8) translate(-90 -50)"/></g>
-    <g id="w-hot"><use href="#sym-hot" transform="translate(70 650) rotate(0) scale(0.75) translate(-50 -80)"/></g>
-    <g id="w-cold"><use href="#sym-cold" transform="translate(100 760) rotate(0) scale(0.7) translate(-55 -75)"/></g>
+    <g id="w-umbrella"><use href="#sym-umbrella" transform="translate(940 730) rotate(0) scale(0.8) translate(-85 -75)"/></g>
+    <g id="w-fog"><use href="#sym-fog" transform="translate(640 700) rotate(0) scale(0.8) translate(-90 -50)"/></g>
+    <g id="w-hot"><use href="#sym-hot" transform="translate(230 810) rotate(0) scale(0.8) translate(-50 -80)"/></g>
+    <g id="w-cold"><use href="#sym-cold" transform="translate(1080 800) rotate(0) scale(0.7) translate(-55 -75)"/></g>
   </g>
 </svg>

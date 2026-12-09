@@ -17,15 +17,15 @@
       "audioZh": "assets/audio-l1/summer-zh.mp3",
       "instances": [
         {
-          "x": 0.68333,
-          "y": 0.1625,
+          "x": 0.66667,
+          "y": 0.22917,
           "w": 0.16667,
           "h": 0.20833,
           "selector": "#w-summer > use:nth-of-type(1)"
         },
         {
-          "x": 0.58,
-          "y": 0.04444,
+          "x": 0.53,
+          "y": 0.28889,
           "w": 0.10667,
           "h": 0.13333,
           "selector": "#w-summer > use:nth-of-type(2)"
@@ -116,10 +116,10 @@
       "audioZh": "assets/audio-l1/picnic-zh.mp3",
       "instances": [
         {
-          "x": 0.04229,
-          "y": 0.37444,
-          "w": 0.14875,
-          "h": 0.14,
+          "x": 0.04583,
+          "y": 0.36111,
+          "w": 0.14167,
+          "h": 0.13333,
           "selector": "#w-picnic > use:nth-of-type(1)"
         },
         {
@@ -140,10 +140,10 @@
       "audioZh": "assets/audio-l1/vacation-zh.mp3",
       "instances": [
         {
-          "x": 0.28646,
-          "y": 0.33917,
-          "w": 0.14375,
-          "h": 0.16611,
+          "x": 0.26458,
+          "y": 0.33722,
+          "w": 0.1375,
+          "h": 0.15889,
           "selector": "#w-vacation > use:nth-of-type(1)"
         }
       ]
@@ -157,10 +157,10 @@
       "audioZh": "assets/audio-l1/leaf-zh.mp3",
       "instances": [
         {
-          "x": 0.04125,
-          "y": 0.76612,
-          "w": 0.11749,
-          "h": 0.15665,
+          "x": 0.00194,
+          "y": 0.75814,
+          "w": 0.09613,
+          "h": 0.12817,
           "selector": "#w-leaf > use:nth-of-type(1)"
         },
         {
@@ -198,8 +198,8 @@
       "audioZh": "assets/audio-l1/rain-zh.mp3",
       "instances": [
         {
-          "x": 0.48833,
-          "y": 0.26667,
+          "x": 0.38,
+          "y": 0.15556,
           "w": 0.10667,
           "h": 0.13333,
           "selector": "#w-rain > use:nth-of-type(1)"
@@ -215,10 +215,10 @@
       "audioZh": "assets/audio-l1/mushroom-zh.mp3",
       "instances": [
         {
-          "x": 0.85625,
-          "y": 0.40833,
-          "w": 0.0875,
-          "h": 0.11667,
+          "x": 0.41208,
+          "y": 0.37167,
+          "w": 0.07583,
+          "h": 0.10111,
           "selector": "#w-mushroom > use:nth-of-type(1)"
         }
       ]

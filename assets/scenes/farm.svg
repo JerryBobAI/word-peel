@@ -109,30 +109,49 @@
       <circle cx="1040" cy="120" r="54" fill="#f7c948" opacity="0.9"/><circle cx="1040" cy="120" r="76" fill="#f7c948" opacity="0.2"/>
       <path d="M0 610 Q180 500 360 570 Q520 630 700 560 Q900 480 1200 570 L1200 900 L0 900 Z" fill="#cfe0a0" opacity="0.55"/>
       <path d="M0 600 Q300 570 600 600 T1200 600 L1200 900 L0 900 Z" fill="#cfe0a0"/>
-        <g stroke="#4f8f5f" stroke-width="5" stroke-linecap="round" opacity="0.55">
-          <path d="M30 900 Q36 848 32 796 M44 900 Q52 836 56 786 M22 900 Q26 858 20 816"/><path d="M118 900 Q124 848 120 796 M132 900 Q140 836 144 786 M110 900 Q114 858 108 816"/><path d="M206 900 Q212 848 208 796 M220 900 Q228 836 232 786 M198 900 Q202 858 196 816"/><path d="M294 900 Q300 848 296 796 M308 900 Q316 836 320 786 M286 900 Q290 858 284 816"/><path d="M382 900 Q388 848 384 796 M396 900 Q404 836 408 786 M374 900 Q378 858 372 816"/><path d="M470 900 Q476 848 472 796 M484 900 Q492 836 496 786 M462 900 Q466 858 460 816"/><path d="M558 900 Q564 848 560 796 M572 900 Q580 836 584 786 M550 900 Q554 858 548 816"/><path d="M646 900 Q652 848 648 796 M660 900 Q668 836 672 786 M638 900 Q642 858 636 816"/><path d="M734 900 Q740 848 736 796 M748 900 Q756 836 760 786 M726 900 Q730 858 724 816"/><path d="M822 900 Q828 848 824 796 M836 900 Q844 836 848 786 M814 900 Q818 858 812 816"/><path d="M910 900 Q916 848 912 796 M924 900 Q932 836 936 786 M902 900 Q906 858 900 816"/><path d="M998 900 Q1004 848 1000 796 M1012 900 Q1020 836 1024 786 M990 900 Q994 858 988 816"/><path d="M1086 900 Q1092 848 1088 796 M1100 900 Q1108 836 1112 786 M1078 900 Q1082 858 1076 816"/><path d="M1174 900 Q1180 848 1176 796 M1188 900 Q1196 836 1200 786 M1166 900 Q1170 858 1164 816"/>
+        <g><g transform="translate(300 130) scale(0.8)" fill="#ffffff" opacity="0.92">
+    <ellipse cx="-44" cy="6" rx="30" ry="20"/>
+    <ellipse cx="0" cy="-8" rx="42" ry="28"/>
+    <ellipse cx="44" cy="4" rx="32" ry="20"/>
+    <rect x="-72" y="4" width="144" height="24" rx="12"/>
+  </g><g transform="translate(760 180) scale(0.6)" fill="#ffffff" opacity="0.92">
+    <ellipse cx="-44" cy="6" rx="30" ry="20"/>
+    <ellipse cx="0" cy="-8" rx="42" ry="28"/>
+    <ellipse cx="44" cy="4" rx="32" ry="20"/>
+    <rect x="-72" y="4" width="144" height="24" rx="12"/>
+  </g></g>
+        <rect x="10" y="602" width="12" height="70" rx="3" fill="#a9744f" stroke="#3f4a52" stroke-width="2.6"/><rect x="106" y="602" width="12" height="70" rx="3" fill="#a9744f" stroke="#3f4a52" stroke-width="2.6"/><rect x="202" y="602" width="12" height="70" rx="3" fill="#a9744f" stroke="#3f4a52" stroke-width="2.6"/><rect x="298" y="602" width="12" height="70" rx="3" fill="#a9744f" stroke="#3f4a52" stroke-width="2.6"/><rect x="394" y="602" width="12" height="70" rx="3" fill="#a9744f" stroke="#3f4a52" stroke-width="2.6"/><rect x="490" y="602" width="12" height="70" rx="3" fill="#a9744f" stroke="#3f4a52" stroke-width="2.6"/><rect x="586" y="602" width="12" height="70" rx="3" fill="#a9744f" stroke="#3f4a52" stroke-width="2.6"/><rect x="682" y="602" width="12" height="70" rx="3" fill="#a9744f" stroke="#3f4a52" stroke-width="2.6"/><rect x="778" y="602" width="12" height="70" rx="3" fill="#a9744f" stroke="#3f4a52" stroke-width="2.6"/><rect x="874" y="602" width="12" height="70" rx="3" fill="#a9744f" stroke="#3f4a52" stroke-width="2.6"/><rect x="970" y="602" width="12" height="70" rx="3" fill="#a9744f" stroke="#3f4a52" stroke-width="2.6"/><rect x="1066" y="602" width="12" height="70" rx="3" fill="#a9744f" stroke="#3f4a52" stroke-width="2.6"/><rect x="1162" y="602" width="12" height="70" rx="3" fill="#a9744f" stroke="#3f4a52" stroke-width="2.6"/><path d="M0 622 L1200 622 M0 646 L1200 646" stroke="#a9744f" stroke-width="8" stroke-linecap="round"/>
+    <path d="M0 622 L1200 622 M0 646 L1200 646" stroke="#3f4a52" stroke-width="2.6" opacity="0.35"/>
+        <!-- 菜畦 -->
+        <g stroke="#8a6b4f" stroke-width="3">
+          <rect x="552" y="788" width="292" height="112" rx="12" fill="#b78a5c"/>
+          <rect x="848" y="840" width="320" height="60" rx="12" fill="#b78a5c"/>
         </g>
-        <path d="M0 600 L1200 600" stroke="#8a6b4f" stroke-width="4" opacity="0.3" stroke-dasharray="16 20"/>
+        <g stroke="#9c7146" stroke-width="3" opacity="0.7">
+          <path d="M568 812 L828 812 M568 842 L828 842 M568 872 L828 872"/>
+          <path d="M864 858 L1154 858 M864 882 L1154 882"/>
+        </g>
+        <g stroke="#4f8f5f" stroke-width="2.4" stroke-linecap="round" opacity="0.4" fill="none">
+    <path d="M120 720 q-4 -10 -8 -14 M120 720 q0 -12 2 -18 M120 720 q5 -9 10 -12"/><path d="M400 700 q-4 -10 -8 -14 M400 700 q0 -12 2 -18 M400 700 q5 -9 10 -12"/><path d="M540 760 q-4 -10 -8 -14 M540 760 q0 -12 2 -18 M540 760 q5 -9 10 -12"/><path d="M1050 720 q-4 -10 -8 -14 M1050 720 q0 -12 2 -18 M1050 720 q5 -9 10 -12"/><path d="M1130 760 q-4 -10 -8 -14 M1130 760 q0 -12 2 -18 M1130 760 q5 -9 10 -12"/><path d="M700 760 q-4 -10 -8 -14 M700 760 q0 -12 2 -18 M700 760 q5 -9 10 -12"/>
+  </g>
     
       <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0" stop-color="#a9dcf2"/><stop offset="1" stop-color="#d9f1fb"/>
       </linearGradient>
     
-    <g id="w-farm"><use href="#sym-farm" transform="translate(210 620) rotate(0) scale(1.3) translate(-105 -90)"/></g>
-    <g id="w-goat"><use href="#sym-goat" transform="translate(470 740) rotate(0) scale(1.1) translate(-80 -70)"/></g>
-    <g id="w-hen"><use href="#sym-hen" transform="translate(610 780) rotate(0) scale(1.15) translate(-65 -60)"/></g>
-    <g id="w-horse"><use href="#sym-horse" transform="translate(820 730) rotate(0) scale(1.05) translate(-85 -75)"/></g>
-    <g id="w-carrot"><use href="#sym-carrot" transform="translate(1030 720) rotate(0) scale(1.1) translate(-54 -64)"/>
-      <use href="#sym-carrot" transform="translate(380 830) rotate(0) scale(0.9) translate(-54 -64)"/></g>
-    <g id="w-tomato"><use href="#sym-tomato" transform="translate(520 620) rotate(0) scale(1.1) translate(-48 -48)"/>
-      <use href="#sym-tomato" transform="translate(700 840) rotate(0) scale(0.85) translate(-48 -48)"/></g>
-    <g id="w-potato"><use href="#sym-potato" transform="translate(900 620) rotate(0) scale(1.05) translate(-58 -42)"/>
-      <use href="#sym-potato" transform="translate(120 820) rotate(0) scale(0.9) translate(-58 -42)"/></g>
-    <g id="w-onion"><use href="#sym-onion" transform="translate(1060 590) rotate(0) scale(1.1) translate(-50 -52)"/>
-      <use href="#sym-onion" transform="translate(780 600) rotate(0) scale(0.95) translate(-50 -52)"/></g>
-    <g id="w-cow"><use href="#sym-cow" transform="translate(245 850) rotate(0) scale(0.6) translate(-105 -75)"/></g>
-    <g id="w-pig"><use href="#sym-pig" transform="translate(480 855) rotate(0) scale(0.55) translate(-90 -65)"/></g>
-    <g id="w-sheep"><use href="#sym-sheep" transform="translate(900 850) rotate(0) scale(0.55) translate(-90 -75)"/></g>
-    <g id="w-duck"><use href="#sym-duck" transform="translate(785 852) rotate(0) scale(0.45) translate(-80 -60)"/></g>
+    <g id="w-farm"><use href="#sym-farm" transform="translate(190 600) rotate(0) scale(1.1) translate(-105 -90)"/></g>
+    <g id="w-goat"><use href="#sym-goat" transform="translate(390 700) rotate(0) scale(0.9) translate(-80 -70)"/></g>
+    <g id="w-hen"><use href="#sym-hen" transform="translate(520 780) rotate(0) scale(0.85) translate(-65 -60)"/></g>
+    <g id="w-horse"><use href="#sym-horse" transform="translate(800 720) rotate(0) scale(0.95) translate(-85 -75)"/></g>
+    <g id="w-carrot"><use href="#sym-carrot" transform="translate(625 845) rotate(0) scale(0.75) translate(-54 -64)"/>
+      <use href="#sym-carrot" transform="translate(715 850) rotate(0) scale(0.7) translate(-54 -64)"/></g>
+    <g id="w-tomato"><use href="#sym-tomato" transform="translate(790 855) rotate(0) scale(0.7) translate(-48 -48)"/></g>
+    <g id="w-potato"><use href="#sym-potato" transform="translate(900 870) rotate(0) scale(0.6) translate(-58 -42)"/></g>
+    <g id="w-onion"><use href="#sym-onion" transform="translate(1020 872) rotate(0) scale(0.5) translate(-50 -52)"/>
+      <use href="#sym-onion" transform="translate(1130 872) rotate(0) scale(0.5) translate(-50 -52)"/></g>
+    <g id="w-cow"><use href="#sym-cow" transform="translate(160 800) rotate(0) scale(0.65) translate(-105 -75)"/></g>
+    <g id="w-pig"><use href="#sym-pig" transform="translate(300 850) rotate(0) scale(0.5) translate(-90 -65)"/></g>
+    <g id="w-sheep"><use href="#sym-sheep" transform="translate(1000 790) rotate(0) scale(0.6) translate(-90 -75)"/></g>
+    <g id="w-duck"><use href="#sym-duck" transform="translate(640 735) rotate(0) scale(0.5) translate(-80 -60)"/></g>
   </g>
 </svg>
