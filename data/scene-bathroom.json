@@ -17,10 +17,10 @@
       "audioZh": "assets/audio-l1/shower-zh.mp3",
       "instances": [
         {
-          "x": 0.0514,
-          "y": 0.2908,
-          "w": 0.08887,
-          "h": 0.12951,
+          "x": 0.057,
+          "y": 0.21511,
+          "w": 0.086,
+          "h": 0.12533,
           "selector": "#w-shower > use:nth-of-type(1)"
         }
       ]
@@ -34,11 +34,18 @@
       "audioZh": "assets/audio-l1/towel-zh.mp3",
       "instances": [
         {
-          "x": 0.21652,
-          "y": 0.30113,
-          "w": 0.09197,
-          "h": 0.10884,
+          "x": 0.37588,
+          "y": 0.29617,
+          "w": 0.08158,
+          "h": 0.09656,
           "selector": "#w-towel > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.47587,
+          "y": 0.29617,
+          "w": 0.08158,
+          "h": 0.09656,
+          "selector": "#w-towel > use:nth-of-type(2)"
         }
       ]
     },
@@ -51,11 +58,18 @@
       "audioZh": "assets/audio-l1/shampoo-zh.mp3",
       "instances": [
         {
-          "x": 0.39765,
-          "y": 0.29769,
-          "w": 0.06303,
-          "h": 0.11573,
+          "x": 0.21615,
+          "y": 0.36636,
+          "w": 0.0427,
+          "h": 0.0784,
           "selector": "#w-shampoo > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.27448,
+          "y": 0.36636,
+          "w": 0.0427,
+          "h": 0.0784,
+          "selector": "#w-shampoo > use:nth-of-type(2)"
         }
       ]
     },
@@ -68,10 +82,10 @@
       "audioZh": "assets/audio-l1/toothpaste-zh.mp3",
       "instances": [
         {
-          "x": 0.5638,
-          "y": 0.29769,
-          "w": 0.06407,
-          "h": 0.11573,
+          "x": 0.58767,
+          "y": 0.45711,
+          "w": 0.04133,
+          "h": 0.07467,
           "selector": "#w-toothpaste > use:nth-of-type(1)"
         }
       ]
@@ -85,10 +99,10 @@
       "audioZh": "assets/audio-l1/toothbrush-zh.mp3",
       "instances": [
         {
-          "x": 0.72065,
-          "y": 0.31216,
-          "w": 0.0837,
-          "h": 0.0868,
+          "x": 0.77165,
+          "y": 0.4706,
+          "w": 0.0567,
+          "h": 0.0588,
           "selector": "#w-toothbrush > use:nth-of-type(1)"
         }
       ]
@@ -102,11 +116,18 @@
       "audioZh": "assets/audio-l1/soap-zh.mp3",
       "instances": [
         {
-          "x": 0.88628,
-          "y": 0.31836,
-          "w": 0.08577,
-          "h": 0.0744,
+          "x": 0.32372,
+          "y": 0.39387,
+          "w": 0.05257,
+          "h": 0.0456,
           "selector": "#w-soap > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.10425,
+          "y": 0.75089,
+          "w": 0.0415,
+          "h": 0.036,
+          "selector": "#w-soap > use:nth-of-type(2)"
         }
       ]
     },
@@ -119,10 +140,10 @@
       "audioZh": "assets/audio-l1/bathtub-zh.mp3",
       "instances": [
         {
-          "x": 0.03103,
-          "y": 0.75591,
-          "w": 0.1296,
-          "h": 0.1104,
+          "x": 0.1915,
+          "y": 0.67239,
+          "w": 0.117,
+          "h": 0.09967,
           "selector": "#w-bathtub > use:nth-of-type(1)"
         }
       ]
@@ -136,10 +157,10 @@
       "audioZh": "assets/audio-l1/sink-zh.mp3",
       "instances": [
         {
-          "x": 0.2067,
-          "y": 0.75191,
-          "w": 0.1116,
-          "h": 0.1184,
+          "x": 0.67404,
+          "y": 0.44367,
+          "w": 0.08525,
+          "h": 0.09044,
           "selector": "#w-sink > use:nth-of-type(1)"
         }
       ]
@@ -153,10 +174,10 @@
       "audioZh": "assets/audio-l1/toilet-zh.mp3",
       "instances": [
         {
-          "x": 0.37757,
-          "y": 0.74391,
-          "w": 0.1032,
-          "h": 0.1344,
+          "x": 0.87367,
+          "y": 0.66622,
+          "w": 0.086,
+          "h": 0.112,
           "selector": "#w-toilet > use:nth-of-type(1)"
         }
       ]
@@ -170,10 +191,10 @@
       "audioZh": "assets/audio-l1/sponge-zh.mp3",
       "instances": [
         {
-          "x": 0.54603,
-          "y": 0.76631,
-          "w": 0.0996,
-          "h": 0.0896,
+          "x": 0.36262,
+          "y": 0.71276,
+          "w": 0.0581,
+          "h": 0.05227,
           "selector": "#w-sponge > use:nth-of-type(1)"
         }
       ]
@@ -187,10 +208,10 @@
       "audioZh": "assets/audio-l1/faucet-zh.mp3",
       "instances": [
         {
-          "x": 0.7097,
-          "y": 0.75991,
-          "w": 0.1056,
-          "h": 0.1024,
+          "x": 0.68,
+          "y": 0.36444,
+          "w": 0.07333,
+          "h": 0.07111,
           "selector": "#w-faucet > use:nth-of-type(1)"
         }
       ]
@@ -204,10 +225,10 @@
       "audioZh": "assets/audio-l1/tissue-zh.mp3",
       "instances": [
         {
-          "x": 0.88537,
-          "y": 0.75271,
-          "w": 0.0876,
-          "h": 0.1168,
+          "x": 0.85067,
+          "y": 0.60089,
+          "w": 0.04867,
+          "h": 0.06489,
           "selector": "#w-tissue > use:nth-of-type(1)"
         }
       ]

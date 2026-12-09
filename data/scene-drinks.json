@@ -17,11 +17,18 @@
       "audioZh": "assets/audio-l1/water-zh.mp3",
       "instances": [
         {
-          "x": 0.0607,
-          "y": 0.4206,
-          "w": 0.07027,
-          "h": 0.11436,
+          "x": 0.07167,
+          "y": 0.66278,
+          "w": 0.05667,
+          "h": 0.09222,
           "selector": "#w-water > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.58833,
+          "y": 0.31833,
+          "w": 0.05667,
+          "h": 0.09222,
+          "selector": "#w-water > use:nth-of-type(2)"
         }
       ]
     },
@@ -34,11 +41,18 @@
       "audioZh": "assets/audio-l1/lemonade-zh.mp3",
       "instances": [
         {
-          "x": 0.2253,
-          "y": 0.41853,
-          "w": 0.0744,
-          "h": 0.11849,
+          "x": 0.192,
+          "y": 0.64967,
+          "w": 0.066,
+          "h": 0.10511,
           "selector": "#w-lemonade > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.68667,
+          "y": 0.31556,
+          "w": 0.06,
+          "h": 0.09556,
+          "selector": "#w-lemonade > use:nth-of-type(2)"
         }
       ]
     },
@@ -51,11 +65,18 @@
       "audioZh": "assets/audio-l1/soda-zh.mp3",
       "instances": [
         {
-          "x": 0.39403,
-          "y": 0.41991,
-          "w": 0.07027,
-          "h": 0.11573,
+          "x": 0.28833,
+          "y": 0.31556,
+          "w": 0.05667,
+          "h": 0.09333,
           "selector": "#w-soda > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.38833,
+          "y": 0.31556,
+          "w": 0.05667,
+          "h": 0.09333,
+          "selector": "#w-soda > use:nth-of-type(2)"
         }
       ]
     },
@@ -68,10 +89,10 @@
       "audioZh": "assets/audio-l1/milkshake-zh.mp3",
       "instances": [
         {
-          "x": 0.5576,
-          "y": 0.4144,
-          "w": 0.07647,
-          "h": 0.12676,
+          "x": 0.31608,
+          "y": 0.64267,
+          "w": 0.06783,
+          "h": 0.11244,
           "selector": "#w-milkshake > use:nth-of-type(1)"
         }
       ]
@@ -85,10 +106,10 @@
       "audioZh": "assets/audio-l1/hotchocolate-zh.mp3",
       "instances": [
         {
-          "x": 0.72323,
-          "y": 0.42198,
-          "w": 0.07853,
-          "h": 0.1116,
+          "x": 0.43183,
+          "y": 0.65606,
+          "w": 0.06967,
+          "h": 0.099,
           "selector": "#w-hotchocolate > use:nth-of-type(1)"
         }
       ]
@@ -102,10 +123,10 @@
       "audioZh": "assets/audio-l1/coconut-zh.mp3",
       "instances": [
         {
-          "x": 0.8899,
-          "y": 0.42542,
-          "w": 0.07853,
-          "h": 0.10471,
+          "x": 0.78183,
+          "y": 0.66244,
+          "w": 0.06967,
+          "h": 0.09289,
           "selector": "#w-coconut > use:nth-of-type(1)"
         }
       ]
@@ -119,10 +140,10 @@
       "audioZh": "assets/audio-l1/bubbletea-zh.mp3",
       "instances": [
         {
-          "x": 0.05143,
-          "y": 0.69147,
-          "w": 0.0888,
-          "h": 0.1504,
+          "x": 0.54942,
+          "y": 0.64144,
+          "w": 0.06783,
+          "h": 0.11489,
           "selector": "#w-bubbletea > use:nth-of-type(1)"
         }
       ]
@@ -136,11 +157,18 @@
       "audioZh": "assets/audio-l1/cola-zh.mp3",
       "instances": [
         {
-          "x": 0.2217,
-          "y": 0.69947,
-          "w": 0.0816,
-          "h": 0.1344,
+          "x": 0.18,
+          "y": 0.31556,
+          "w": 0.05667,
+          "h": 0.09333,
           "selector": "#w-cola > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.78833,
+          "y": 0.31556,
+          "w": 0.05667,
+          "h": 0.09333,
+          "selector": "#w-cola > use:nth-of-type(2)"
         }
       ]
     },
@@ -153,10 +181,10 @@
       "audioZh": "assets/audio-l1/soymilk-zh.mp3",
       "instances": [
         {
-          "x": 0.38657,
-          "y": 0.69547,
-          "w": 0.0852,
-          "h": 0.1424,
+          "x": 0.07042,
+          "y": 0.31167,
+          "w": 0.05917,
+          "h": 0.09889,
           "selector": "#w-soymilk > use:nth-of-type(1)"
         }
       ]
@@ -170,10 +198,10 @@
       "audioZh": "assets/audio-l1/cider-zh.mp3",
       "instances": [
         {
-          "x": 0.55263,
-          "y": 0.69787,
-          "w": 0.0864,
-          "h": 0.1376,
+          "x": 0.48667,
+          "y": 0.31556,
+          "w": 0.06,
+          "h": 0.09556,
           "selector": "#w-cider > use:nth-of-type(1)"
         }
       ]
@@ -187,10 +215,10 @@
       "audioZh": "assets/audio-l1/smoothie-zh.mp3",
       "instances": [
         {
-          "x": 0.7187,
-          "y": 0.69387,
-          "w": 0.0876,
-          "h": 0.1456,
+          "x": 0.66654,
+          "y": 0.64439,
+          "w": 0.06692,
+          "h": 0.11122,
           "selector": "#w-smoothie > use:nth-of-type(1)"
         }
       ]
@@ -204,11 +232,18 @@
       "audioZh": "assets/audio-l1/straw-zh.mp3",
       "instances": [
         {
-          "x": 0.89137,
-          "y": 0.70827,
-          "w": 0.0756,
-          "h": 0.1168,
+          "x": 0.88733,
+          "y": 0.69089,
+          "w": 0.042,
+          "h": 0.06489,
           "selector": "#w-straw > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.84829,
+          "y": 0.35383,
+          "w": 0.03675,
+          "h": 0.05678,
+          "selector": "#w-straw > use:nth-of-type(2)"
         }
       ]
     }

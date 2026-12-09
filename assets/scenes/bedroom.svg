@@ -92,27 +92,42 @@
         <stop offset="1" stop-color="#d9f1fb"/>
       </linearGradient>
     </defs>
-    <rect x="66" y="82" width="240" height="190" rx="10" fill="#ffffff" stroke="#3f4a52" stroke-width="4"/>
-    <rect x="76" y="92" width="220" height="170" rx="4" fill="url(#glass-bedroom)"/>
-    <circle cx="234.4" cy="139.6" r="20.4" fill="#f7c948"/>
-    <path d="M186 92 L186 262 M76 177 L296 177" stroke="#ffffff" stroke-width="6"/>
+    <rect x="50" y="80" width="290" height="210" rx="10" fill="#ffffff" stroke="#3f4a52" stroke-width="4"/>
+    <rect x="60" y="90" width="270" height="190" rx="4" fill="url(#glass-bedroom)"/>
+    <circle cx="254.4" cy="143.2" r="22.8" fill="#f7c948"/>
+    <path d="M195 90 L195 280 M60 185 L330 185" stroke="#ffffff" stroke-width="6"/>
     <path d="M0 0" />
-      <rect x="880" y="96" width="200" height="140" rx="12" fill="#fbf6ea" stroke="#3f4a52" stroke-width="4"/>
-      <rect x="896" y="112" width="168" height="108" rx="6" fill="#d9f1fb" opacity="0.8"/>
-      <circle cx="948" cy="166" r="22" fill="#f7c948"/>
-      <path d="M990 214 L1020 160 L1050 214 Z" fill="#7cc47f" opacity="0.8"/>
+      <!-- 床 -->
+      <rect x="640" y="318" width="500" height="120" rx="16" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.4"/>
+      <rect x="654" y="410" width="472" height="112" rx="20" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4"/>
+      <rect x="680" y="380" width="120" height="52" rx="16" fill="#d9f1fb" stroke="#3f4a52" stroke-width="3"/>
+      <path d="M654 508 L1126 508" stroke="#b9c4cc" stroke-width="3" opacity="0.5"/>
+      <rect x="640" y="514" width="500" height="58" rx="8" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.4"/>
+      <path d="M676 572 L676 606 M1104 572 L1104 606" stroke="#8a6b4f" stroke-width="9" stroke-linecap="round"/>
+
+      <!-- 床头柜 -->
+      <rect x="540" y="480" width="110" height="120" rx="6" fill="#fbf6ea" stroke="#3f4a52" stroke-width="3.2"/>
+      <path d="M540 514 L650 514" stroke="#3f4a52" stroke-width="2.6" opacity="0.6"/>
+      <circle cx="595" cy="497" r="4" fill="#8a9aa0"/>
+      <path d="M560 600 L560 614 M630 600 L630 614" stroke="#8a9aa0" stroke-width="5" stroke-linecap="round"/>
+
+      <!-- 衣架挂钩 -->
+      <path d="M610 246 L610 264" stroke="#8a9aa0" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="610" cy="244" r="5" fill="#8a9aa0"/>
     
-    <g id="w-curtain"><use href="#sym-curtain" transform="translate(115 360) rotate(0) scale(0.62) translate(-93 -88)"/></g>
-    <g id="w-calendar"><use href="#sym-calendar" transform="translate(315 320) rotate(0) scale(0.62) translate(-76 -84)"/></g>
-    <g id="w-hanger"><use href="#sym-hanger" transform="translate(515 320) rotate(0) scale(0.62) translate(-83 -54)"/></g>
-    <g id="w-pajamas"><use href="#sym-pajamas" transform="translate(715 320) rotate(0) scale(0.62) translate(-92 -84)"/></g>
-    <g id="w-shelf"><use href="#sym-shelf" transform="translate(915 320) rotate(0) scale(0.62) translate(-103 -73)"/></g>
-    <g id="w-alarm"><use href="#sym-alarm" transform="translate(1115 320) rotate(0) scale(0.62) translate(-78 -69)"/></g>
-    <g id="w-rug"><use href="#sym-rug" transform="translate(115 740) rotate(0) scale(0.72) translate(-103 -63)"/></g>
-    <g id="w-slippers"><use href="#sym-slippers" transform="translate(315 740) rotate(0) scale(0.72) translate(-93 -54)"/></g>
-    <g id="w-stool"><use href="#sym-stool" transform="translate(515 740) rotate(0) scale(0.72) translate(-78 -73)"/></g>
-    <g id="w-drawer"><use href="#sym-drawer" transform="translate(715 740) rotate(0) scale(0.72) translate(-98 -73)"/></g>
-    <g id="w-blanket"><use href="#sym-blanket" transform="translate(915 740) rotate(0) scale(0.72) translate(-96 -68)"/></g>
-    <g id="w-comb"><use href="#sym-comb" transform="translate(1115 740) rotate(0) scale(0.72) translate(-78 -57)"/></g>
+    <g id="w-curtain"><use href="#sym-curtain" transform="translate(200 190) rotate(0) scale(0.6) translate(-93 -88)"/></g>
+    <g id="w-calendar"><use href="#sym-calendar" transform="translate(390 170) rotate(0) scale(0.5) translate(-76 -84)"/></g>
+    <g id="w-hanger"><use href="#sym-hanger" transform="translate(610 292) rotate(0) scale(0.5) translate(-83 -54)"/></g>
+    <g id="w-pajamas"><use href="#sym-pajamas" transform="translate(1030 470) rotate(0) scale(0.5) translate(-92 -84)"/></g>
+    <g id="w-shelf"><use href="#sym-shelf" transform="translate(500 240) rotate(0) scale(0.55) translate(-103 -73)"/>
+      <use href="#sym-shelf" transform="translate(500 360) rotate(0) scale(0.5) translate(-103 -73)"/></g>
+    <g id="w-alarm"><use href="#sym-alarm" transform="translate(605 451) rotate(0) scale(0.42) translate(-78 -69)"/></g>
+    <g id="w-rug"><use href="#sym-rug" transform="translate(750 690) rotate(0) scale(0.6) translate(-103 -63)"/></g>
+    <g id="w-slippers"><use href="#sym-slippers" transform="translate(250 700) rotate(0) scale(0.5) translate(-93 -54)"/>
+      <use href="#sym-slippers" transform="translate(622 700) rotate(0) scale(0.45) translate(-93 -54)"/></g>
+    <g id="w-stool"><use href="#sym-stool" transform="translate(520 700) rotate(0) scale(0.5) translate(-78 -73)"/></g>
+    <g id="w-drawer"><use href="#sym-drawer" transform="translate(400 700) rotate(0) scale(0.55) translate(-98 -73)"/></g>
+    <g id="w-blanket"><use href="#sym-blanket" transform="translate(880 460) rotate(0) scale(0.75) translate(-96 -68)"/></g>
+    <g id="w-comb"><use href="#sym-comb" transform="translate(700 490) rotate(0) scale(0.4) translate(-78 -57)"/></g>
   </g>
 </svg>
