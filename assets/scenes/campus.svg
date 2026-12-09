@@ -188,61 +188,66 @@
       <circle cx="1040" cy="120" r="54" fill="#f7c948" opacity="0.9"/><circle cx="1040" cy="120" r="76" fill="#f7c948" opacity="0.2"/>
       <path d="M0 610 Q180 500 360 570 Q520 630 700 560 Q900 480 1200 570 L1200 900 L0 900 Z" fill="#b7d9a8" opacity="0.55"/>
       <path d="M0 640 Q300 610 600 640 T1200 640 L1200 900 L0 900 Z" fill="#b7d9a8"/>
-        <rect x="700" y="330" width="380" height="240" fill="#f1e2c8" stroke="#3f4a52" stroke-width="4"/>
-        <path d="M680 330 L1080 330 L1050 286 L710 286 Z" fill="#f19a94" stroke="#3f4a52" stroke-width="4"/>
+        <!-- 教学楼 -->
+        <rect x="780" y="320" width="340" height="320" fill="#f1e2c8" stroke="#3f4a52" stroke-width="4"/>
+        <path d="M760 320 L1140 320 L1100 276 L800 276 Z" fill="#f19a94" stroke="#3f4a52" stroke-width="4"/>
         <g stroke="#d98a84" stroke-width="2" opacity="0.55">
-          <path d="M745 290 L740 328 M805 290 L800 328 M865 290 L860 328 M925 290 L920 328 M985 290 L980 328 M1045 290 L1040 328"/>
-          <path d="M700 310 L1066 310"/>
+          <path d="M805 282 L800 318 M865 282 L860 318 M925 282 L920 318 M985 282 L980 318 M1045 282 L1040 318 M1100 282 L1095 318"/>
+          <path d="M770 302 L1128 302"/>
         </g>
         <g fill="#d9f1fb" stroke="#3f4a52" stroke-width="2.6">
-          <rect x="730" y="360" width="56" height="44"/><rect x="810" y="360" width="56" height="44"/>
-          <rect x="890" y="360" width="56" height="44"/><rect x="970" y="360" width="56" height="44"/>
-          <rect x="730" y="440" width="56" height="44"/><rect x="970" y="440" width="56" height="44"/>
+          <rect x="808" y="350" width="54" height="44"/><rect x="882" y="350" width="54" height="44"/>
+          <rect x="956" y="350" width="54" height="44"/><rect x="1030" y="350" width="54" height="44"/>
+          <rect x="808" y="426" width="54" height="44"/><rect x="1030" y="426" width="54" height="44"/>
         </g>
-        <rect x="850" y="452" width="60" height="118" fill="#8a6b4f" stroke="#3f4a52" stroke-width="3"/>
-        <circle cx="898" cy="512" r="4" fill="#f7c948" stroke="#3f4a52" stroke-width="1.8"/>
-        <rect x="838" y="566" width="84" height="12" rx="4" fill="#b9c4cc" stroke="#3f4a52" stroke-width="2.4"/>
-        <path d="M60 640 L1140 640" stroke="#8a9aa0" stroke-width="6" stroke-dasharray="26 18" opacity="0.5"/>
-        <g fill="#8a9aa0" opacity="0.3">
-          <ellipse cx="380" cy="652" rx="10" ry="4"/><ellipse cx="560" cy="658" rx="8" ry="3.5"/>
-          <ellipse cx="760" cy="650" rx="9" ry="4"/><ellipse cx="1000" cy="656" rx="8" ry="3.5"/>
+        <rect x="912" y="470" width="76" height="170" fill="#8a6b4f" stroke="#3f4a52" stroke-width="3"/>
+        <circle cx="970" cy="540" r="4.6" fill="#f7c948" stroke="#3f4a52" stroke-width="1.8"/>
+        <rect x="896" y="466" width="108" height="12" rx="4" fill="#b9c4cc" stroke="#3f4a52" stroke-width="2.4"/>
+        <!-- 门前小路 -->
+        <path d="M912 640 L988 640 L1060 900 L820 900 Z" fill="#e8dcc6" opacity="0.9"/>
+        <path d="M940 664 L1022 664 M928 712 L1036 712 M916 772 L1052 772 M902 838 L1068 838" stroke="#8a9aa0" stroke-width="3" opacity="0.25"/>
+        <!-- 远处栅栏 -->
+        <g>
+          <rect x="10" y="566" width="12" height="70" rx="3" fill="#c9a97e" stroke="#3f4a52" stroke-width="2.6"/><rect x="106" y="566" width="12" height="70" rx="3" fill="#c9a97e" stroke="#3f4a52" stroke-width="2.6"/><rect x="202" y="566" width="12" height="70" rx="3" fill="#c9a97e" stroke="#3f4a52" stroke-width="2.6"/><rect x="298" y="566" width="12" height="70" rx="3" fill="#c9a97e" stroke="#3f4a52" stroke-width="2.6"/><rect x="394" y="566" width="12" height="70" rx="3" fill="#c9a97e" stroke="#3f4a52" stroke-width="2.6"/><rect x="490" y="566" width="12" height="70" rx="3" fill="#c9a97e" stroke="#3f4a52" stroke-width="2.6"/><rect x="586" y="566" width="12" height="70" rx="3" fill="#c9a97e" stroke="#3f4a52" stroke-width="2.6"/><rect x="682" y="566" width="12" height="70" rx="3" fill="#c9a97e" stroke="#3f4a52" stroke-width="2.6"/>
+          <path d="M0 586 L700 586 M0 610 L700 610" stroke="#c9a97e" stroke-width="8" stroke-linecap="round"/>
+          <path d="M0 586 L700 586 M0 610 L700 610" stroke="#3f4a52" stroke-width="2.6" opacity="0.35"/>
         </g>
-        <g transform="translate(220 150) scale(1.1)" fill="#ffffff" opacity="0.92">
+        <g transform="translate(220 120) scale(1.1)" fill="#ffffff" opacity="0.92">
     <ellipse cx="-44" cy="6" rx="30" ry="20"/>
     <ellipse cx="0" cy="-8" rx="42" ry="28"/>
     <ellipse cx="44" cy="4" rx="32" ry="20"/>
     <rect x="-72" y="4" width="144" height="24" rx="12"/>
-  </g><g transform="translate(470 110) scale(0.8)" fill="#ffffff" opacity="0.92">
+  </g><g transform="translate(470 90) scale(0.8)" fill="#ffffff" opacity="0.92">
     <ellipse cx="-44" cy="6" rx="30" ry="20"/>
     <ellipse cx="0" cy="-8" rx="42" ry="28"/>
     <ellipse cx="44" cy="4" rx="32" ry="20"/>
     <rect x="-72" y="4" width="144" height="24" rx="12"/>
-  </g><g transform="translate(900 215) scale(0.9)" fill="#ffffff" opacity="0.92">
+  </g><g transform="translate(620 200) scale(0.7)" fill="#ffffff" opacity="0.92">
     <ellipse cx="-44" cy="6" rx="30" ry="20"/>
     <ellipse cx="0" cy="-8" rx="42" ry="28"/>
     <ellipse cx="44" cy="4" rx="32" ry="20"/>
     <rect x="-72" y="4" width="144" height="24" rx="12"/>
   </g>
-        <g transform="translate(980 330) scale(1)" fill="none" stroke="#5c6a72" stroke-width="3" stroke-linecap="round" opacity="0.5">
+        <g transform="translate(520 300) scale(1)" fill="none" stroke="#5c6a72" stroke-width="3" stroke-linecap="round" opacity="0.5">
     <path d="M-18 0 Q-9 -10 0 0 Q9 -10 18 0"/>
-  </g><g transform="translate(1030 300) scale(0.8)" fill="none" stroke="#5c6a72" stroke-width="3" stroke-linecap="round" opacity="0.5">
+  </g><g transform="translate(570 270) scale(0.8)" fill="none" stroke="#5c6a72" stroke-width="3" stroke-linecap="round" opacity="0.5">
     <path d="M-18 0 Q-9 -10 0 0 Q9 -10 18 0"/>
   </g>
-        <g transform="translate(230 660) scale(0.9)">
+        <g transform="translate(120 650) scale(0.9)">
     <ellipse cx="0" cy="18" rx="60" ry="9" fill="#3f4a52" opacity="0.08"/>
     <ellipse cx="-28" cy="4" rx="28" ry="19" fill="#4f8f5f"/>
     <ellipse cx="4" cy="-6" rx="32" ry="24" fill="#7cc47f"/>
     <ellipse cx="36" cy="6" rx="24" ry="16" fill="#4f8f5f"/>
     <circle cx="-10" cy="-16" r="3" fill="#f19a94" opacity="0.8"/>
     <circle cx="22" cy="-14" r="3" fill="#f7c948" opacity="0.8"/>
-  </g><g transform="translate(690 660) scale(0.8)">
+  </g><g transform="translate(520 655) scale(0.8)">
     <ellipse cx="0" cy="18" rx="60" ry="9" fill="#3f4a52" opacity="0.08"/>
     <ellipse cx="-28" cy="4" rx="28" ry="19" fill="#4f8f5f"/>
     <ellipse cx="4" cy="-6" rx="32" ry="24" fill="#7cc47f"/>
     <ellipse cx="36" cy="6" rx="24" ry="16" fill="#4f8f5f"/>
     <circle cx="-10" cy="-16" r="3" fill="#f19a94" opacity="0.8"/>
     <circle cx="22" cy="-14" r="3" fill="#f7c948" opacity="0.8"/>
-  </g><g transform="translate(930 660) scale(0.75)">
+  </g><g transform="translate(760 650) scale(0.75)">
     <ellipse cx="0" cy="18" rx="60" ry="9" fill="#3f4a52" opacity="0.08"/>
     <ellipse cx="-28" cy="4" rx="28" ry="19" fill="#4f8f5f"/>
     <ellipse cx="4" cy="-6" rx="32" ry="24" fill="#7cc47f"/>
@@ -251,35 +256,26 @@
     <circle cx="22" cy="-14" r="3" fill="#f7c948" opacity="0.8"/>
   </g>
         <g stroke="#4f8f5f" stroke-width="2.4" stroke-linecap="round" opacity="0.4" fill="none">
-    <path d="M40 690 q-4 -10 -8 -14 M40 690 q0 -12 2 -18 M40 690 q5 -9 10 -12"/><path d="M600 700 q-4 -10 -8 -14 M600 700 q0 -12 2 -18 M600 700 q5 -9 10 -12"/><path d="M1010 705 q-4 -10 -8 -14 M1010 705 q0 -12 2 -18 M1010 705 q5 -9 10 -12"/><path d="M330 745 q-4 -10 -8 -14 M330 745 q0 -12 2 -18 M330 745 q5 -9 10 -12"/><path d="M1080 735 q-4 -10 -8 -14 M1080 735 q0 -12 2 -18 M1080 735 q5 -9 10 -12"/>
-  </g>
-        <g transform="translate(120 640) scale(0.9)">
-    <rect x="-9" y="-40" width="18" height="58" fill="#8a6b4f" stroke="#3f4a52" stroke-width="3"/>
-    <circle cx="0" cy="-70" r="46" fill="#7cc47f" stroke="#3f4a52" stroke-width="3.4"/>
-    <circle cx="-34" cy="-48" r="28" fill="#4f8f5f" stroke="#3f4a52" stroke-width="3"/>
-  </g><g transform="translate(300 660) scale(0.7)">
-    <rect x="-9" y="-40" width="18" height="58" fill="#8a6b4f" stroke="#3f4a52" stroke-width="3"/>
-    <circle cx="0" cy="-70" r="46" fill="#7cc47f" stroke="#3f4a52" stroke-width="3.4"/>
-    <circle cx="-34" cy="-48" r="28" fill="#4f8f5f" stroke="#3f4a52" stroke-width="3"/>
+    <path d="M60 700 q-4 -10 -8 -14 M60 700 q0 -12 2 -18 M60 700 q5 -9 10 -12"/><path d="M540 705 q-4 -10 -8 -14 M540 705 q0 -12 2 -18 M540 705 q5 -9 10 -12"/><path d="M760 720 q-4 -10 -8 -14 M760 720 q0 -12 2 -18 M760 720 q5 -9 10 -12"/><path d="M300 760 q-4 -10 -8 -14 M300 760 q0 -12 2 -18 M300 760 q5 -9 10 -12"/><path d="M1040 830 q-4 -10 -8 -14 M1040 830 q0 -12 2 -18 M1040 830 q5 -9 10 -12"/>
   </g>
     
       <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0" stop-color="#a9dcf2"/><stop offset="1" stop-color="#d9f1fb"/>
       </linearGradient>
     
-    <g id="w-boy"><use href="#sym-boy" transform="translate(190 770) rotate(0) scale(1.3) translate(-45 -85)"/>
-      <use href="#sym-boy" transform="translate(950 610) rotate(0) scale(0.9) translate(-45 -85)"/></g>
-    <g id="w-girl"><use href="#sym-girl" transform="translate(380 770) rotate(0) scale(1.3) translate(-45 -85)"/>
-      <use href="#sym-girl" transform="translate(1090 600) rotate(0) scale(0.85) translate(-45 -85)"/></g>
-    <g id="w-student"><use href="#sym-student" transform="translate(560 770) rotate(0) scale(1.3) translate(-45 -85)"/></g>
-    <g id="w-pupil"><use href="#sym-pupil" transform="translate(300 600) rotate(0) scale(0.9) translate(-45 -85)"/>
-      <use href="#sym-pupil" transform="translate(760 600) rotate(0) scale(0.9) translate(-45 -85)"/></g>
-    <g id="w-children"><use href="#sym-children" transform="translate(800 780) rotate(0) scale(1) translate(-125 -80)"/></g>
-    <g id="w-kid"><use href="#sym-kid" transform="translate(1080 780) rotate(0) scale(0.95) translate(-45 -85)"/>
-      <use href="#sym-kid" transform="translate(120 600) rotate(0) scale(0.9) translate(-45 -85)"/></g>
-    <g id="w-tree"><use href="#sym-tree" transform="translate(620 545) rotate(0) scale(1.2) translate(-75 -95)"/></g>
-    <g id="w-flower"><use href="#sym-flower" transform="translate(860 600) rotate(0) scale(0.9) translate(-50 -75)"/></g>
-    <g id="w-bench"><use href="#sym-bench" transform="translate(440 610) rotate(0) scale(0.9) translate(-95 -55)"/></g>
-    <g id="w-flag"><use href="#sym-flag" transform="translate(740 210) rotate(0) scale(1) translate(-55 -95)"/></g>
+    <g id="w-boy"><use href="#sym-boy" transform="translate(215 715) rotate(0) scale(1) translate(-45 -85)"/>
+      <use href="#sym-boy" transform="translate(860 670) rotate(0) scale(0.8) translate(-45 -85)"/></g>
+    <g id="w-girl"><use href="#sym-girl" transform="translate(315 715) rotate(0) scale(0.95) translate(-45 -85)"/>
+      <use href="#sym-girl" transform="translate(970 680) rotate(0) scale(0.78) translate(-45 -85)"/></g>
+    <g id="w-student"><use href="#sym-student" transform="translate(430 715) rotate(0) scale(0.95) translate(-45 -85)"/></g>
+    <g id="w-pupil"><use href="#sym-pupil" transform="translate(515 690) rotate(0) scale(0.75) translate(-45 -85)"/>
+      <use href="#sym-pupil" transform="translate(600 580) rotate(0) scale(0.65) translate(-45 -85)"/></g>
+    <g id="w-children"><use href="#sym-children" transform="translate(700 700) rotate(0) scale(0.85) translate(-125 -80)"/></g>
+    <g id="w-kid"><use href="#sym-kid" transform="translate(55 720) rotate(0) scale(0.8) translate(-45 -85)"/>
+      <use href="#sym-kid" transform="translate(1075 690) rotate(0) scale(0.8) translate(-45 -85)"/></g>
+    <g id="w-tree"><use href="#sym-tree" transform="translate(100 520) rotate(0) scale(0.95) translate(-75 -95)"/></g>
+    <g id="w-flower"><use href="#sym-flower" transform="translate(1145 645) rotate(0) scale(0.6) translate(-50 -75)"/></g>
+    <g id="w-bench"><use href="#sym-bench" transform="translate(300 590) rotate(0) scale(0.8) translate(-95 -55)"/></g>
+    <g id="w-flag"><use href="#sym-flag" transform="translate(700 540) rotate(0) scale(1) translate(-55 -95)"/></g>
   </g>
 </svg>

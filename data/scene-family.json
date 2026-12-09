@@ -17,10 +17,10 @@
       "audioZh": "assets/audio-l1/father-zh.mp3",
       "instances": [
         {
-          "x": 0.083,
-          "y": 0.73867,
-          "w": 0.084,
-          "h": 0.21156,
+          "x": 0.06625,
+          "y": 0.74278,
+          "w": 0.0675,
+          "h": 0.17,
           "selector": "#w-father > use:nth-of-type(1)"
         }
       ]
@@ -34,10 +34,10 @@
       "audioZh": "assets/audio-l1/mother-zh.mp3",
       "instances": [
         {
-          "x": 0.20875,
-          "y": 0.74056,
-          "w": 0.0825,
-          "h": 0.20778,
+          "x": 0.16625,
+          "y": 0.74278,
+          "w": 0.0675,
+          "h": 0.17,
           "selector": "#w-mother > use:nth-of-type(1)"
         }
       ]
@@ -51,10 +51,10 @@
       "audioZh": "assets/audio-l1/grandmother-zh.mp3",
       "instances": [
         {
-          "x": 0.33563,
-          "y": 0.75639,
-          "w": 0.07875,
-          "h": 0.19833,
+          "x": 0.26813,
+          "y": 0.75306,
+          "w": 0.06375,
+          "h": 0.16056,
           "selector": "#w-grandmother > use:nth-of-type(1)"
         }
       ]
@@ -68,10 +68,10 @@
       "audioZh": "assets/audio-l1/grandfather-zh.mp3",
       "instances": [
         {
-          "x": 0.46063,
-          "y": 0.75639,
-          "w": 0.07875,
-          "h": 0.19833,
+          "x": 0.36812,
+          "y": 0.75306,
+          "w": 0.06375,
+          "h": 0.16056,
           "selector": "#w-grandfather > use:nth-of-type(1)"
         }
       ]
@@ -85,10 +85,10 @@
       "audioZh": "assets/audio-l1/parents-zh.mp3",
       "instances": [
         {
-          "x": 0.56646,
-          "y": 0.75472,
-          "w": 0.15042,
-          "h": 0.17944,
+          "x": 0.44104,
+          "y": 0.7475,
+          "w": 0.13458,
+          "h": 0.16056,
           "selector": "#w-parents > use:nth-of-type(1)"
         }
       ]
@@ -102,10 +102,10 @@
       "audioZh": "assets/audio-l1/cousin-zh.mp3",
       "instances": [
         {
-          "x": 0.83479,
-          "y": 0.7975,
-          "w": 0.06375,
-          "h": 0.16056,
+          "x": 0.70521,
+          "y": 0.76806,
+          "w": 0.05625,
+          "h": 0.14167,
           "selector": "#w-cousin > use:nth-of-type(1)"
         }
       ]
@@ -119,10 +119,10 @@
       "audioZh": "assets/audio-l1/uncle-zh.mp3",
       "instances": [
         {
-          "x": 0.90792,
-          "y": 0.77056,
-          "w": 0.0675,
-          "h": 0.17,
+          "x": 0.80333,
+          "y": 0.75778,
+          "w": 0.06,
+          "h": 0.15111,
           "selector": "#w-uncle > use:nth-of-type(1)"
         }
       ]
@@ -136,10 +136,10 @@
       "audioZh": "assets/audio-l1/aunt-zh.mp3",
       "instances": [
         {
-          "x": 0.74771,
-          "y": 0.77694,
-          "w": 0.07125,
-          "h": 0.17944,
+          "x": 0.60333,
+          "y": 0.75778,
+          "w": 0.06,
+          "h": 0.15111,
           "selector": "#w-aunt > use:nth-of-type(1)"
         }
       ]
@@ -153,10 +153,10 @@
       "audioZh": "assets/audio-l1/sofa-zh.mp3",
       "instances": [
         {
-          "x": 0.6675,
-          "y": 0.53111,
-          "w": 0.165,
-          "h": 0.14667,
+          "x": 0.63333,
+          "y": 0.55556,
+          "w": 0.15,
+          "h": 0.13333,
           "selector": "#w-sofa > use:nth-of-type(1)"
         }
       ]
@@ -170,10 +170,10 @@
       "audioZh": "assets/audio-l1/tv-zh.mp3",
       "instances": [
         {
-          "x": 0.45667,
-          "y": 0.25922,
-          "w": 0.15333,
-          "h": 0.14822,
+          "x": 0.19,
+          "y": 0.43644,
+          "w": 0.12,
+          "h": 0.116,
           "selector": "#w-tv > use:nth-of-type(1)"
         }
       ]
@@ -187,10 +187,10 @@
       "audioZh": "assets/audio-l1/lamp-zh.mp3",
       "instances": [
         {
-          "x": 0.86667,
-          "y": 0.5,
-          "w": 0.08333,
-          "h": 0.17778,
+          "x": 0.88333,
+          "y": 0.50667,
+          "w": 0.06667,
+          "h": 0.14222,
           "selector": "#w-lamp > use:nth-of-type(1)"
         }
       ]
@@ -204,10 +204,10 @@
       "audioZh": "assets/audio-l1/picture-zh.mp3",
       "instances": [
         {
-          "x": 0.29683,
-          "y": 0.23022,
-          "w": 0.10633,
-          "h": 0.11733,
+          "x": 0.46133,
+          "y": 0.17956,
+          "w": 0.07733,
+          "h": 0.08533,
           "selector": "#w-picture > use:nth-of-type(1)"
         }
       ]
