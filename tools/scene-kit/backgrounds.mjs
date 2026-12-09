@@ -694,4 +694,79 @@ export const BACKGROUNDS = {
       <circle cx="1010" cy="180" r="90" fill="${C.grey}" opacity="0.16"/>
       <ellipse cx="1010" cy="180" rx="150" ry="34" fill="none" stroke="${C.sand}" stroke-width="7" opacity="0.22" transform="rotate(-14 1010 180)"/>`,
   }),
+
+  postoffice: () => {
+    const base = roomBase({ wall: '#fdf1e2', floor: '#ddc3a1', base: '#c9a97e', y: 600 });
+    const slotRows = Array.from({ length: 3 }, (_, row) =>
+      Array.from({ length: 8 }, (_, col) =>
+        `<rect x="${60 + col * 135}" y="${62 + row * 58}" width="122" height="48" rx="4"/>`).join('')).join('');
+    return {
+      defs: '',
+      body: base + `
+        <g fill="none" stroke="${C.inkSoft}" stroke-width="2.6" opacity="0.18">${slotRows}</g>
+        <g fill="${C.cream}" opacity="0.5">
+          ${Array.from({ length: 8 }, (_, i) => `<rect x="${74 + i * 135}" y="100" width="20" height="12" rx="2"/>`).join('')}
+        </g>`,
+    };
+  },
+
+  hospital: () => {
+    const base = roomBase({ wall: '#eef7f8', floor: '#dce9eb', base: '#c3d6d9', y: 600 });
+    return {
+      defs: '',
+      body: base + `
+        <rect y="240" width="1200" height="10" fill="${C.teal}" opacity="0.22"/>
+        <g stroke="${C.teal}" stroke-width="3.4" fill="none" opacity="0.2">
+          <path d="M90 500 L240 500 L280 462 L330 538 L380 500 L520 500"/>
+          <path d="M700 500 L840 500 L880 462 L930 538 L980 500 L1110 500"/>
+        </g>
+        <g fill="none" stroke="${C.inkSoft}" stroke-width="2.6" opacity="0.14">
+          <rect x="60" y="60" width="240" height="150" rx="8"/>
+          <path d="M180 90 L180 180 M135 135 L225 135"/>
+        </g>
+        <circle cx="1060" cy="140" r="58" fill="none" stroke="${C.inkSoft}" stroke-width="2.6" opacity="0.14"/>
+        <path d="M1044 120 L1044 144 L1076 144" stroke="${C.inkSoft}" stroke-width="3" opacity="0.18"/>`,
+    };
+  },
+
+  airport: () => {
+    const base = outdoorBase({ skyTop: '#bfe3f7', skyBottom: '#eef9ff', horizon: 600, ground: '#b7c0c6', hill: false, sun: true });
+    return {
+      defs: base.defs,
+      body: base.body + `
+        <path d="M380 620 L820 620 L1090 900 L110 900 Z" fill="#9aa4ab"/>
+        <path d="M600 640 L600 900" stroke="${C.white}" stroke-width="10" stroke-linecap="round" stroke-dasharray="34 26" opacity="0.85"/>
+        <g fill="${C.yellow}" opacity="0.8">
+          <circle cx="410" cy="636" r="5"/><circle cx="330" cy="700" r="5"/><circle cx="250" cy="770" r="5"/>
+          <circle cx="790" cy="636" r="5"/><circle cx="870" cy="700" r="5"/><circle cx="950" cy="770" r="5"/>
+        </g>
+        <path d="M0 596 L1200 596" stroke="${C.greyDark}" stroke-width="6" opacity="0.5"/>
+        ${cloudArt(280, 150, 1)}${cloudArt(880, 120, 0.85)}${cloudArt(1080, 230, 0.6)}`,
+    };
+  },
+
+  restaurant: () => {
+    const base = roomBase({ wall: '#f8e6d2', floor: '#c9a06f', base: '#b98c5e', y: 560 });
+    return {
+      defs: '',
+      body: base + `
+        <rect y="250" width="1200" height="12" fill="${C.brown}" opacity="0.22"/>
+        <g fill="none" stroke="${C.inkSoft}" stroke-width="2.6" opacity="0.12">
+          <path d="M200 488 Q600 468 1000 488"/>
+        </g>
+        <g>
+          <path d="M150 90 L150 250" stroke="${C.brownDark}" stroke-width="5" opacity="0.4"/>
+          <path d="M110 90 Q150 40 190 90 Z" fill="${C.cream}" stroke="${C.inkSoft}" stroke-width="3" opacity="0.7"/>
+          <circle cx="150" cy="70" r="10" fill="${C.yellow}" opacity="0.7"/>
+          <path d="M1050 90 L1050 250" stroke="${C.brownDark}" stroke-width="5" opacity="0.4"/>
+          <path d="M1010 90 Q1050 40 1090 90 Z" fill="${C.cream}" stroke="${C.inkSoft}" stroke-width="3" opacity="0.7"/>
+          <circle cx="1050" cy="70" r="10" fill="${C.yellow}" opacity="0.7"/>
+        </g>
+        <rect x="470" y="110" width="260" height="150" rx="8" fill="${C.cream}" stroke="${C.inkSoft}" stroke-width="3" opacity="0.55"/>
+        <path d="M500 180 Q560 140 620 180 Q680 220 700 180" fill="none" stroke="${C.teal}" stroke-width="4" opacity="0.4"/>
+        <g stroke="${C.brown}" stroke-width="2.6" opacity="0.18">
+          ${Array.from({ length: 9 }, (_, i) => `<path d="M${i * 150} 900 L${i * 150 + 260} 560"/>`).join('')}
+        </g>`,
+    };
+  },
 };

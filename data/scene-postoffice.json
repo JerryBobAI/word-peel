@@ -1,0 +1,216 @@
+{
+  "id": "postoffice",
+  "title": "邮局",
+  "image": "./assets/scenes/postoffice.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "envelope",
+      "zh": "信封",
+      "id": "envelope",
+      "sticker": "assets/stickers-l1/envelope.svg",
+      "audio": "assets/audio-l1/envelope.mp3",
+      "audioZh": "assets/audio-l1/envelope-zh.mp3",
+      "instances": [
+        {
+          "x": 0.04623,
+          "y": 0.3212,
+          "w": 0.0992,
+          "h": 0.09093,
+          "selector": "#w-envelope > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "stamp",
+      "zh": "邮票",
+      "id": "stamp",
+      "sticker": "assets/stickers-l1/stamp.svg",
+      "audio": "assets/audio-l1/stamp.mp3",
+      "audioZh": "assets/audio-l1/stamp-zh.mp3",
+      "instances": [
+        {
+          "x": 0.22323,
+          "y": 0.31431,
+          "w": 0.07853,
+          "h": 0.10471,
+          "selector": "#w-stamp > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "package",
+      "zh": "包裹",
+      "id": "package",
+      "sticker": "assets/stickers-l1/package.svg",
+      "audio": "assets/audio-l1/package.mp3",
+      "audioZh": "assets/audio-l1/package-zh.mp3",
+      "instances": [
+        {
+          "x": 0.38163,
+          "y": 0.31431,
+          "w": 0.09507,
+          "h": 0.10471,
+          "selector": "#w-package > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "postcard",
+      "zh": "明信片",
+      "id": "postcard",
+      "sticker": "assets/stickers-l1/postcard.svg",
+      "audio": "assets/audio-l1/postcard.mp3",
+      "audioZh": "assets/audio-l1/postcard-zh.mp3",
+      "instances": [
+        {
+          "x": 0.54365,
+          "y": 0.3212,
+          "w": 0.10437,
+          "h": 0.09093,
+          "selector": "#w-postcard > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "mailbox",
+      "zh": "邮筒",
+      "id": "mailbox",
+      "sticker": "assets/stickers-l1/mailbox.svg",
+      "audio": "assets/audio-l1/mailbox.mp3",
+      "audioZh": "assets/audio-l1/mailbox-zh.mp3",
+      "instances": [
+        {
+          "x": 0.72323,
+          "y": 0.30742,
+          "w": 0.07853,
+          "h": 0.11849,
+          "selector": "#w-mailbox > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "postmark",
+      "zh": "邮戳",
+      "id": "postmark",
+      "sticker": "assets/stickers-l1/postmark.svg",
+      "audio": "assets/audio-l1/postmark.mp3",
+      "audioZh": "assets/audio-l1/postmark-zh.mp3",
+      "instances": [
+        {
+          "x": 0.88112,
+          "y": 0.31982,
+          "w": 0.0961,
+          "h": 0.09369,
+          "selector": "#w-postmark > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "letter",
+      "zh": "信件",
+      "id": "letter",
+      "sticker": "assets/stickers-l1/letter.svg",
+      "audio": "assets/audio-l1/letter.mp3",
+      "audioZh": "assets/audio-l1/letter-zh.mp3",
+      "instances": [
+        {
+          "x": 0.04423,
+          "y": 0.75431,
+          "w": 0.1032,
+          "h": 0.1136,
+          "selector": "#w-letter > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "postman",
+      "zh": "邮递员",
+      "id": "postman",
+      "sticker": "assets/stickers-l1/postman.svg",
+      "audio": "assets/audio-l1/postman.mp3",
+      "audioZh": "assets/audio-l1/postman-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2139,
+          "y": 0.73751,
+          "w": 0.0972,
+          "h": 0.1472,
+          "selector": "#w-postman > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "address",
+      "zh": "地址",
+      "id": "address",
+      "sticker": "assets/stickers-l1/address.svg",
+      "audio": "assets/audio-l1/address.mp3",
+      "audioZh": "assets/audio-l1/address-zh.mp3",
+      "instances": [
+        {
+          "x": 0.37577,
+          "y": 0.75911,
+          "w": 0.1068,
+          "h": 0.104,
+          "selector": "#w-address > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "scale",
+      "zh": "秤",
+      "id": "scale",
+      "sticker": "assets/stickers-l1/scale.svg",
+      "audio": "assets/audio-l1/scale.mp3",
+      "audioZh": "assets/audio-l1/scale-zh.mp3",
+      "instances": [
+        {
+          "x": 0.54063,
+          "y": 0.75271,
+          "w": 0.1104,
+          "h": 0.1168,
+          "selector": "#w-scale > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "tape",
+      "zh": "胶带",
+      "id": "tape",
+      "sticker": "assets/stickers-l1/tape.svg",
+      "audio": "assets/audio-l1/tape.mp3",
+      "audioZh": "assets/audio-l1/tape-zh.mp3",
+      "instances": [
+        {
+          "x": 0.7109,
+          "y": 0.76231,
+          "w": 0.1032,
+          "h": 0.0976,
+          "selector": "#w-tape > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "postoffice",
+      "zh": "邮局",
+      "id": "postoffice",
+      "sticker": "assets/stickers-l1/postoffice.svg",
+      "audio": "assets/audio-l1/postoffice.mp3",
+      "audioZh": "assets/audio-l1/postoffice-zh.mp3",
+      "instances": [
+        {
+          "x": 0.86537,
+          "y": 0.75098,
+          "w": 0.1276,
+          "h": 0.12027,
+          "selector": "#w-postoffice > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

@@ -185,6 +185,26 @@
       "id": "space",
       "title": "太空",
       "emoji": "🚀"
+    },
+    {
+      "id": "postoffice",
+      "title": "邮局",
+      "emoji": "📮"
+    },
+    {
+      "id": "hospital",
+      "title": "医院",
+      "emoji": "🏥"
+    },
+    {
+      "id": "airport",
+      "title": "机场",
+      "emoji": "✈️"
+    },
+    {
+      "id": "restaurant",
+      "title": "餐厅",
+      "emoji": "🍽️"
     }
   ]
 }

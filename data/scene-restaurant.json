@@ -1,0 +1,216 @@
+{
+  "id": "restaurant",
+  "title": "餐厅",
+  "image": "./assets/scenes/restaurant.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "menu",
+      "zh": "菜单",
+      "id": "menu",
+      "sticker": "assets/stickers-l1/menu.svg",
+      "audio": "assets/audio-l1/menu.mp3",
+      "audioZh": "assets/audio-l1/menu-zh.mp3",
+      "instances": [
+        {
+          "x": 0.05398,
+          "y": 0.30053,
+          "w": 0.0837,
+          "h": 0.13227,
+          "selector": "#w-menu > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "waiter",
+      "zh": "服务员",
+      "id": "waiter",
+      "sticker": "assets/stickers-l1/waiter.svg",
+      "audio": "assets/audio-l1/waiter.mp3",
+      "audioZh": "assets/audio-l1/waiter-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2191,
+          "y": 0.30053,
+          "w": 0.0868,
+          "h": 0.13227,
+          "selector": "#w-waiter > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "napkin",
+      "zh": "餐巾",
+      "id": "napkin",
+      "sticker": "assets/stickers-l1/napkin.svg",
+      "audio": "assets/audio-l1/napkin.mp3",
+      "audioZh": "assets/audio-l1/napkin-zh.mp3",
+      "instances": [
+        {
+          "x": 0.38577,
+          "y": 0.31362,
+          "w": 0.0868,
+          "h": 0.10609,
+          "selector": "#w-napkin > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "tray",
+      "zh": "托盘",
+      "id": "tray",
+      "sticker": "assets/stickers-l1/tray.svg",
+      "audio": "assets/audio-l1/tray.mp3",
+      "audioZh": "assets/audio-l1/tray-zh.mp3",
+      "instances": [
+        {
+          "x": 0.54623,
+          "y": 0.32671,
+          "w": 0.0992,
+          "h": 0.07991,
+          "selector": "#w-tray > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "bill",
+      "zh": "账单",
+      "id": "bill",
+      "sticker": "assets/stickers-l1/bill.svg",
+      "audio": "assets/audio-l1/bill.mp3",
+      "audioZh": "assets/audio-l1/bill-zh.mp3",
+      "instances": [
+        {
+          "x": 0.72323,
+          "y": 0.31224,
+          "w": 0.07853,
+          "h": 0.10884,
+          "selector": "#w-bill > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "chef",
+      "zh": "厨师",
+      "id": "chef",
+      "sticker": "assets/stickers-l1/chef.svg",
+      "audio": "assets/audio-l1/chef.mp3",
+      "audioZh": "assets/audio-l1/chef-zh.mp3",
+      "instances": [
+        {
+          "x": 0.88473,
+          "y": 0.29916,
+          "w": 0.08887,
+          "h": 0.13502,
+          "selector": "#w-chef > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "pepper",
+      "zh": "胡椒瓶",
+      "id": "pepper",
+      "sticker": "assets/stickers-l1/pepper.svg",
+      "audio": "assets/audio-l1/pepper.mp3",
+      "audioZh": "assets/audio-l1/pepper-zh.mp3",
+      "instances": [
+        {
+          "x": 0.05083,
+          "y": 0.74231,
+          "w": 0.09,
+          "h": 0.1376,
+          "selector": "#w-pepper > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "sauce",
+      "zh": "酱汁",
+      "id": "sauce",
+      "sticker": "assets/stickers-l1/sauce.svg",
+      "audio": "assets/audio-l1/sauce.mp3",
+      "audioZh": "assets/audio-l1/sauce-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2175,
+          "y": 0.74471,
+          "w": 0.09,
+          "h": 0.1328,
+          "selector": "#w-sauce > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "ketchup",
+      "zh": "番茄酱",
+      "id": "ketchup",
+      "sticker": "assets/stickers-l1/ketchup.svg",
+      "audio": "assets/audio-l1/ketchup.mp3",
+      "audioZh": "assets/audio-l1/ketchup-zh.mp3",
+      "instances": [
+        {
+          "x": 0.38597,
+          "y": 0.74231,
+          "w": 0.0864,
+          "h": 0.1376,
+          "selector": "#w-ketchup > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "mustard",
+      "zh": "芥末酱",
+      "id": "mustard",
+      "sticker": "assets/stickers-l1/mustard.svg",
+      "audio": "assets/audio-l1/mustard.mp3",
+      "audioZh": "assets/audio-l1/mustard-zh.mp3",
+      "instances": [
+        {
+          "x": 0.55263,
+          "y": 0.74231,
+          "w": 0.0864,
+          "h": 0.1376,
+          "selector": "#w-mustard > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "tablecloth",
+      "zh": "桌布",
+      "id": "tablecloth",
+      "sticker": "assets/stickers-l1/tablecloth.svg",
+      "audio": "assets/audio-l1/tablecloth.mp3",
+      "audioZh": "assets/audio-l1/tablecloth-zh.mp3",
+      "instances": [
+        {
+          "x": 0.7001,
+          "y": 0.75271,
+          "w": 0.1248,
+          "h": 0.1168,
+          "selector": "#w-tablecloth > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "dessert",
+      "zh": "甜点",
+      "id": "dessert",
+      "sticker": "assets/stickers-l1/dessert.svg",
+      "audio": "assets/audio-l1/dessert.mp3",
+      "audioZh": "assets/audio-l1/dessert-zh.mp3",
+      "instances": [
+        {
+          "x": 0.87697,
+          "y": 0.75031,
+          "w": 0.1044,
+          "h": 0.1216,
+          "selector": "#w-dessert > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}
