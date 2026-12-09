@@ -1,25 +1,37 @@
 import { existsSync, readFileSync } from 'node:fs';
-import { fileURLToPath } from 'node:url';
 import { validateSceneData } from './validate.mjs';
 
-const dataPath = new URL('../data/scene-airport.json', import.meta.url);
-const data = JSON.parse(readFileSync(dataPath, 'utf8'));
-const errors = validateSceneData(data);
+const registry = JSON.parse(readFileSync(new URL('../data/scenes.json', import.meta.url), 'utf8'));
+const errors = [];
+let words = 0;
+let files = 0;
 
-for (const word of data.words) {
-  for (const relative of [word.sticker, word.audio]) {
-    if (!existsSync(new URL(`../${relative}`, import.meta.url))) {
-      errors.push(`缺文件: ${relative}`);
+for (const scene of registry.scenes) {
+  const data = JSON.parse(readFileSync(new URL(`../data/scene-${scene.id}.json`, import.meta.url), 'utf8'));
+  errors.push(...validateSceneData(data).map(error => `[${scene.id}] ${error}`));
+
+  if (!existsSync(new URL(`../${data.image}`, import.meta.url))) {
+    errors.push(`[${scene.id}] 缺场景文件: ${data.image}`);
+  }
+
+  for (const word of data.words) {
+    words += 1;
+    for (const key of ['sticker', 'audio', 'audioZh']) {
+      if (!word[key]) {
+        errors.push(`[${scene.id}] ${word.id} 缺少 ${key}`);
+        continue;
+      }
+      if (!existsSync(new URL(`../${word[key]}`, import.meta.url))) {
+        errors.push(`[${scene.id}] 缺文件: ${word[key]}`);
+      } else {
+        files += 1;
+      }
     }
   }
-}
-if (!existsSync(new URL(`../${data.image}`, import.meta.url))) {
-  errors.push(`缺文件: ${data.image}`);
 }
 
 if (errors.length > 0) {
   console.error(errors.join('\n'));
   process.exit(1);
 }
-const instanceCount = data.words.reduce((sum, word) => sum + word.instances.length, 0);
-console.log(`OK ${data.words.length} words / ${instanceCount} instances`);
+console.log(`OK ${registry.scenes.length} scenes · ${words} words · ${files} files`);

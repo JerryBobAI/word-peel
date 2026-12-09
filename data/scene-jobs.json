@@ -1,0 +1,121 @@
+{
+  "id": "jobs",
+  "title": "职业",
+  "image": "./assets/scenes/jobs.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "doctor",
+      "zh": "医生",
+      "id": "doctor",
+      "sticker": "assets/stickers-l1/doctor.svg",
+      "audio": "assets/audio-l1/doctor.mp3",
+      "audioZh": "assets/audio-l1/doctor-zh.mp3",
+      "instances": [
+        {
+          "x": 0.09021,
+          "y": 0.73583,
+          "w": 0.08625,
+          "h": 0.21722,
+          "selector": "#w-doctor > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.75417,
+          "y": 0.77222,
+          "w": 0.075,
+          "h": 0.18889,
+          "selector": "#w-doctor > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "nurse",
+      "zh": "护士",
+      "id": "nurse",
+      "sticker": "assets/stickers-l1/nurse.svg",
+      "audio": "assets/audio-l1/nurse.mp3",
+      "audioZh": "assets/audio-l1/nurse-zh.mp3",
+      "instances": [
+        {
+          "x": 0.24133,
+          "y": 0.73867,
+          "w": 0.084,
+          "h": 0.21156,
+          "selector": "#w-nurse > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "cook",
+      "zh": "厨师",
+      "id": "cook",
+      "sticker": "assets/stickers-l1/cook.svg",
+      "audio": "assets/audio-l1/cook.mp3",
+      "audioZh": "assets/audio-l1/cook-zh.mp3",
+      "instances": [
+        {
+          "x": 0.39021,
+          "y": 0.73583,
+          "w": 0.08625,
+          "h": 0.21722,
+          "selector": "#w-cook > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "driver",
+      "zh": "司机",
+      "id": "driver",
+      "sticker": "assets/stickers-l1/driver.svg",
+      "audio": "assets/audio-l1/driver.mp3",
+      "audioZh": "assets/audio-l1/driver-zh.mp3",
+      "instances": [
+        {
+          "x": 0.533,
+          "y": 0.74978,
+          "w": 0.084,
+          "h": 0.21156,
+          "selector": "#w-driver > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "farmer",
+      "zh": "农民",
+      "id": "farmer",
+      "sticker": "assets/stickers-l1/farmer.svg",
+      "audio": "assets/audio-l1/farmer.mp3",
+      "audioZh": "assets/audio-l1/farmer-zh.mp3",
+      "instances": [
+        {
+          "x": 0.65042,
+          "y": 0.76278,
+          "w": 0.0825,
+          "h": 0.20778,
+          "selector": "#w-farmer > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "aunt",
+      "zh": "阿姨",
+      "id": "aunt",
+      "sticker": "assets/stickers-l1/aunt.svg",
+      "audio": "assets/audio-l1/aunt.mp3",
+      "audioZh": "assets/audio-l1/aunt-zh.mp3",
+      "instances": [
+        {
+          "x": 0.87542,
+          "y": 0.76278,
+          "w": 0.0825,
+          "h": 0.20778,
+          "selector": "#w-aunt > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

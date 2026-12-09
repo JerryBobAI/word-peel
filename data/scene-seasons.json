@@ -1,0 +1,176 @@
+{
+  "id": "seasons",
+  "title": "季节",
+  "image": "./assets/scenes/seasons.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "summer",
+      "zh": "夏天",
+      "id": "summer",
+      "sticker": "assets/stickers-l1/summer.svg",
+      "audio": "assets/audio-l1/summer.mp3",
+      "audioZh": "assets/audio-l1/summer-zh.mp3",
+      "instances": [
+        {
+          "x": 0.68333,
+          "y": 0.1625,
+          "w": 0.16667,
+          "h": 0.20833,
+          "selector": "#w-summer > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.58,
+          "y": 0.04444,
+          "w": 0.10667,
+          "h": 0.13333,
+          "selector": "#w-summer > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "autumn",
+      "zh": "秋天",
+      "id": "autumn",
+      "sticker": "assets/stickers-l1/autumn.svg",
+      "audio": "assets/audio-l1/autumn.mp3",
+      "audioZh": "assets/audio-l1/autumn-zh.mp3",
+      "instances": [
+        {
+          "x": 0.15188,
+          "y": 0.70889,
+          "w": 0.16292,
+          "h": 0.20444,
+          "selector": "#w-autumn > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.01,
+          "y": 0.55111,
+          "w": 0.11333,
+          "h": 0.14222,
+          "selector": "#w-autumn > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "winter",
+      "zh": "冬天",
+      "id": "winter",
+      "sticker": "assets/stickers-l1/winter.svg",
+      "audio": "assets/audio-l1/winter.mp3",
+      "audioZh": "assets/audio-l1/winter-zh.mp3",
+      "instances": [
+        {
+          "x": 0.68333,
+          "y": 0.71111,
+          "w": 0.1,
+          "h": 0.13333,
+          "selector": "#w-winter > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "christmas",
+      "zh": "圣诞节",
+      "id": "christmas",
+      "sticker": "assets/stickers-l1/christmas.svg",
+      "audio": "assets/audio-l1/christmas.mp3",
+      "audioZh": "assets/audio-l1/christmas-zh.mp3",
+      "instances": [
+        {
+          "x": 0.52083,
+          "y": 0.56667,
+          "w": 0.125,
+          "h": 0.2,
+          "selector": "#w-christmas > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "snowman",
+      "zh": "雪人",
+      "id": "snowman",
+      "sticker": "assets/stickers-l1/snowman.svg",
+      "audio": "assets/audio-l1/snowman.mp3",
+      "audioZh": "assets/audio-l1/snowman-zh.mp3",
+      "instances": [
+        {
+          "x": 0.81917,
+          "y": 0.70222,
+          "w": 0.12833,
+          "h": 0.19556,
+          "selector": "#w-snowman > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "picnic",
+      "zh": "野餐",
+      "id": "picnic",
+      "sticker": "assets/stickers-l1/picnic.svg",
+      "audio": "assets/audio-l1/picnic.mp3",
+      "audioZh": "assets/audio-l1/picnic-zh.mp3",
+      "instances": [
+        {
+          "x": 0.04229,
+          "y": 0.37444,
+          "w": 0.14875,
+          "h": 0.14,
+          "selector": "#w-picnic > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.36958,
+          "y": 0.87333,
+          "w": 0.1275,
+          "h": 0.12,
+          "selector": "#w-picnic > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "vacation",
+      "zh": "假期",
+      "id": "vacation",
+      "sticker": "assets/stickers-l1/vacation.svg",
+      "audio": "assets/audio-l1/vacation.mp3",
+      "audioZh": "assets/audio-l1/vacation-zh.mp3",
+      "instances": [
+        {
+          "x": 0.28646,
+          "y": 0.33917,
+          "w": 0.14375,
+          "h": 0.16611,
+          "selector": "#w-vacation > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "leaf",
+      "zh": "叶子",
+      "id": "leaf",
+      "sticker": "assets/stickers-l1/leaf.svg",
+      "audio": "assets/audio-l1/leaf.mp3",
+      "audioZh": "assets/audio-l1/leaf-zh.mp3",
+      "instances": [
+        {
+          "x": 0.04125,
+          "y": 0.76612,
+          "w": 0.11749,
+          "h": 0.15665,
+          "selector": "#w-leaf > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.34574,
+          "y": 0.56098,
+          "w": 0.09186,
+          "h": 0.12247,
+          "selector": "#w-leaf > use:nth-of-type(2)"
+        }
+      ]
+    }
+  ]
+}

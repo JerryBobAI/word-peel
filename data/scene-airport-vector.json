@@ -1,0 +1,248 @@
+{
+  "id": "airport-vector",
+  "title": "机场出发 · 手绘矢量",
+  "image": "./assets/scenes/airport-vector.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "id": "airplane",
+      "en": "airplane",
+      "zh": "飞机",
+      "syllables": [
+        "air",
+        "plane"
+      ],
+      "sticker": "assets/stickers-vector/airplane.png",
+      "audio": "assets/audio/airplane.mp3",
+      "sentence": "The airplane flies very fast.",
+      "sentenceZh": "飞机飞得很快。",
+      "instances": [
+        {
+          "x": 0.79407,
+          "y": 0.03043,
+          "w": 0.15627,
+          "h": 0.10442,
+          "selector": "#sky-planes > use:nth-of-type(4)"
+        },
+        {
+          "x": 0.35046,
+          "y": 0.04688,
+          "w": 0.19931,
+          "h": 0.12965,
+          "selector": "#sky-planes > use:nth-of-type(2)"
+        },
+        {
+          "x": 0.08936,
+          "y": 0.07137,
+          "w": 0.18168,
+          "h": 0.12772,
+          "selector": "#sky-planes > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.61235,
+          "y": 0.10117,
+          "w": 0.17739,
+          "h": 0.11853,
+          "selector": "#sky-planes > use:nth-of-type(3)"
+        },
+        {
+          "x": 0.36917,
+          "y": 0.59769,
+          "w": 0.20528,
+          "h": 0.12231,
+          "selector": "#ground-planes > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.59093,
+          "y": 0.72559,
+          "w": 0.21349,
+          "h": 0.12721,
+          "selector": "#ground-planes > use:nth-of-type(2)"
+        }
+      ],
+      "audioZh": "assets/audio/airplane-zh.mp3"
+    },
+    {
+      "id": "helicopter",
+      "en": "helicopter",
+      "zh": "直升机",
+      "syllables": [
+        "hel",
+        "i",
+        "co",
+        "pter"
+      ],
+      "sticker": "assets/stickers-vector/helicopter.png",
+      "audio": "assets/audio/helicopter.mp3",
+      "sentence": "The red helicopter flies over us.",
+      "sentenceZh": "红色直升机从我们头上飞过。",
+      "instances": [
+        {
+          "x": 0.47133,
+          "y": 0.23089,
+          "w": 0.126,
+          "h": 0.06378,
+          "selector": "#helicopters > use:nth-of-type(2)"
+        },
+        {
+          "x": 0.20353,
+          "y": 0.24769,
+          "w": 0.1404,
+          "h": 0.07107,
+          "selector": "#helicopters > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.69413,
+          "y": 0.26742,
+          "w": 0.1116,
+          "h": 0.05649,
+          "selector": "#helicopters > use:nth-of-type(3)"
+        }
+      ],
+      "audioZh": "assets/audio/helicopter-zh.mp3"
+    },
+    {
+      "id": "suitcase",
+      "en": "suitcase",
+      "zh": "行李箱",
+      "syllables": [
+        "suit",
+        "case"
+      ],
+      "sticker": "assets/stickers-vector/suitcase.png",
+      "audio": "assets/audio/suitcase.mp3",
+      "sentence": "My suitcase is very heavy.",
+      "sentenceZh": "我的行李箱很重。",
+      "instances": [
+        {
+          "x": 0.17858,
+          "y": 0.77938,
+          "w": 0.04443,
+          "h": 0.08887,
+          "selector": "#suitcases > use:nth-of-type(3)"
+        },
+        {
+          "x": 0.06192,
+          "y": 0.7816,
+          "w": 0.04443,
+          "h": 0.08887,
+          "selector": "#suitcases > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.12025,
+          "y": 0.80604,
+          "w": 0.04443,
+          "h": 0.08887,
+          "selector": "#suitcases > use:nth-of-type(2)"
+        },
+        {
+          "x": 0.23692,
+          "y": 0.81271,
+          "w": 0.04443,
+          "h": 0.08887,
+          "selector": "#suitcases > use:nth-of-type(4)"
+        },
+        {
+          "x": 0.08358,
+          "y": 0.89049,
+          "w": 0.04443,
+          "h": 0.08887,
+          "selector": "#suitcases > use:nth-of-type(5)"
+        },
+        {
+          "x": 0.15025,
+          "y": 0.90604,
+          "w": 0.04443,
+          "h": 0.08887,
+          "selector": "#suitcases > use:nth-of-type(6)"
+        }
+      ],
+      "audioZh": "assets/audio/suitcase-zh.mp3"
+    },
+    {
+      "id": "truck",
+      "en": "truck",
+      "zh": "卡车",
+      "syllables": [
+        "truck"
+      ],
+      "sticker": "assets/stickers-vector/truck.png",
+      "audio": "assets/audio/truck.mp3",
+      "sentence": "The big truck rumbles by.",
+      "sentenceZh": "大卡车隆隆开过。",
+      "instances": [
+        {
+          "x": 0.39453,
+          "y": 0.76196,
+          "w": 0.1376,
+          "h": 0.07644,
+          "selector": "#trucks > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.29973,
+          "y": 0.85191,
+          "w": 0.1472,
+          "h": 0.08178,
+          "selector": "#trucks > use:nth-of-type(2)"
+        }
+      ],
+      "audioZh": "assets/audio/truck-zh.mp3"
+    },
+    {
+      "id": "bus",
+      "en": "bus",
+      "zh": "巴士",
+      "syllables": [
+        "bus"
+      ],
+      "sticker": "assets/stickers-vector/bus.png",
+      "audio": "assets/audio/bus.mp3",
+      "sentence": "The bus is big.",
+      "sentenceZh": "巴士很大。",
+      "instances": [
+        {
+          "x": 0.635,
+          "y": 0.87778,
+          "w": 0.14917,
+          "h": 0.09444,
+          "selector": "#buses > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.79303,
+          "y": 0.89933,
+          "w": 0.14022,
+          "h": 0.08878,
+          "selector": "#buses > use:nth-of-type(2)"
+        }
+      ],
+      "audioZh": "assets/audio/bus-zh.mp3"
+    },
+    {
+      "id": "tower",
+      "en": "tower",
+      "zh": "塔",
+      "syllables": [
+        "tow",
+        "er"
+      ],
+      "sticker": "assets/stickers-vector/tower.png",
+      "audio": "assets/audio/tower.mp3",
+      "sentence": "The tower is very tall.",
+      "sentenceZh": "这座塔非常高。",
+      "instances": [
+        {
+          "x": 0.83167,
+          "y": 0.38444,
+          "w": 0.11167,
+          "h": 0.32667,
+          "selector": "#airport-tower"
+        }
+      ],
+      "audioZh": "assets/audio/tower-zh.mp3"
+    }
+  ]
+}

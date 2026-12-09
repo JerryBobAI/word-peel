@@ -1,0 +1,155 @@
+{
+  "id": "clothes",
+  "title": "服装店",
+  "image": "./assets/scenes/clothes.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "cap",
+      "zh": "帽子",
+      "id": "cap",
+      "sticker": "assets/stickers-l1/cap.svg",
+      "audio": "assets/audio-l1/cap.mp3",
+      "audioZh": "assets/audio-l1/cap-zh.mp3",
+      "instances": [
+        {
+          "x": 0.1325,
+          "y": 0.35411,
+          "w": 0.135,
+          "h": 0.114,
+          "selector": "#w-cap > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.56667,
+          "y": 0.35778,
+          "w": 0.1,
+          "h": 0.08444,
+          "selector": "#w-cap > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "dress",
+      "zh": "连衣裙",
+      "id": "dress",
+      "sticker": "assets/stickers-l1/dress.svg",
+      "audio": "assets/audio-l1/dress.mp3",
+      "audioZh": "assets/audio-l1/dress-zh.mp3",
+      "instances": [
+        {
+          "x": 0.27083,
+          "y": 0.37361,
+          "w": 0.125,
+          "h": 0.20833,
+          "selector": "#w-dress > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "skirt",
+      "zh": "裙子",
+      "id": "skirt",
+      "sticker": "assets/stickers-l1/skirt.svg",
+      "audio": "assets/audio-l1/skirt.mp3",
+      "audioZh": "assets/audio-l1/skirt-zh.mp3",
+      "instances": [
+        {
+          "x": 0.735,
+          "y": 0.39833,
+          "w": 0.13,
+          "h": 0.15889,
+          "selector": "#w-skirt > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "coat",
+      "zh": "大衣",
+      "id": "coat",
+      "sticker": "assets/stickers-l1/coat.svg",
+      "audio": "assets/audio-l1/coat.mp3",
+      "audioZh": "assets/audio-l1/coat-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45167,
+          "y": 0.37778,
+          "w": 0.13,
+          "h": 0.2,
+          "selector": "#w-coat > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "sweater",
+      "zh": "毛衣",
+      "id": "sweater",
+      "sticker": "assets/stickers-l1/sweater.svg",
+      "audio": "assets/audio-l1/sweater.mp3",
+      "audioZh": "assets/audio-l1/sweater-zh.mp3",
+      "instances": [
+        {
+          "x": 0.12667,
+          "y": 0.71333,
+          "w": 0.13,
+          "h": 0.17333,
+          "selector": "#w-sweater > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "sock",
+      "zh": "短袜",
+      "id": "sock",
+      "sticker": "assets/stickers-l1/sock.svg",
+      "audio": "assets/audio-l1/sock.mp3",
+      "audioZh": "assets/audio-l1/sock-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45917,
+          "y": 0.75889,
+          "w": 0.08167,
+          "h": 0.17111,
+          "selector": "#w-sock > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "jacket",
+      "zh": "夹克衫",
+      "id": "jacket",
+      "sticker": "assets/stickers-l1/jacket.svg",
+      "audio": "assets/audio-l1/jacket.mp3",
+      "audioZh": "assets/audio-l1/jacket-zh.mp3",
+      "instances": [
+        {
+          "x": 0.66833,
+          "y": 0.72889,
+          "w": 0.13,
+          "h": 0.18667,
+          "selector": "#w-jacket > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "shirt",
+      "zh": "衬衫",
+      "id": "shirt",
+      "sticker": "assets/stickers-l1/shirt.svg",
+      "audio": "assets/audio-l1/shirt.mp3",
+      "audioZh": "assets/audio-l1/shirt-zh.mp3",
+      "instances": [
+        {
+          "x": 0.84042,
+          "y": 0.73167,
+          "w": 0.11917,
+          "h": 0.15889,
+          "selector": "#w-shirt > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

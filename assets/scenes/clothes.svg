@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <title>服装店 · 单词贴贴</title>
+  <defs>
+    <clipPath id="frame"><rect x="2" y="2" width="1196" height="896" rx="32"/></clipPath>
+    <g id="sym-cap">
+      <path d="M18 48 Q18 12 60 12 Q102 12 102 48 Z" fill="#5f9fd6" stroke="#3f4a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M102 44 Q118 44 118 52 Q118 58 100 58 L100 48 Z" fill="#a9dcf2" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M60 14 L60 44" stroke="#a9dcf2" stroke-width="3" opacity="0.7"/>
+      <circle cx="60" cy="18" r="4" fill="#a9dcf2" stroke="#3f4a52" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-dress">
+      <path d="M34 16 L52 22 L60 34 L68 22 L86 16 L102 66 L80 74 L80 138 L40 138 L40 74 L18 66 Z" fill="#f19a94" stroke="#3f4a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M40 70 Q60 82 80 70" fill="none" stroke="#ffffff" stroke-width="3.4" opacity="0.8"/>
+      <circle cx="60" cy="100" r="4" fill="#ffffff" opacity="0.8"/>
+      <circle cx="60" cy="118" r="4" fill="#ffffff" opacity="0.8"/></g>
+    <g id="sym-skirt">
+      <rect x="34" y="8" width="52" height="16" rx="5" fill="#a48bd0" stroke="#3f4a52" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M34 24 L86 24 L104 94 L16 94 Z" fill="#a48bd0" stroke="#3f4a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M48 30 L40 90 M60 30 L60 90 M72 30 L80 90" stroke="#ffffff" stroke-width="2.6" opacity="0.7"/></g>
+    <g id="sym-coat">
+      <path d="M44 14 L58 24 L65 14 L72 24 L86 14 L104 36 L108 120 L96 120 L96 140 L34 140 L34 120 L22 120 L26 36 Z" fill="#a9744f" stroke="#3f4a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M65 24 L65 138" stroke="#3f4a52" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="65" cy="46" r="3" fill="#f7c948"/>
+      <circle cx="65" cy="70" r="3" fill="#f7c948"/>
+      <circle cx="65" cy="94" r="3" fill="#f7c948"/>
+      <path d="M22 120 L34 120 M96 120 L108 120" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-sweater">
+      <path d="M42 14 L60 24 L70 24 L88 14 L110 30 L102 72 L94 66 L94 118 L36 118 L36 66 L28 72 L20 30 Z" fill="#7cc47f" stroke="#3f4a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M36 100 L94 100 M36 110 L94 110" stroke="#4f8f5f" stroke-width="3" opacity="0.7"/>
+      <path d="M36 112 L94 112" stroke="#3f4a52" stroke-width="3" opacity="0.4"/></g>
+    <g id="sym-sock">
+      <path d="M20 12 L50 12 L50 64 Q50 76 64 80 Q78 82 76 94 Q74 103 62 102 L26 102 Q18 102 18 92 L18 12 Z" fill="#f19a42" stroke="#3f4a52" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M20 20 L50 20 M20 28 L50 28" stroke="#ffffff" stroke-width="3" opacity="0.8"/>
+      <path d="M18 90 Q40 96 72 94" stroke="#e8574f" stroke-width="4" fill="none"/></g>
+    <g id="sym-jacket">
+      <path d="M44 14 L60 26 L66 16 L72 26 L86 14 L108 32 L102 76 L96 70 L96 128 L34 128 L34 70 L28 76 L22 32 Z" fill="#5f9fd6" stroke="#3f4a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M66 26 L66 128" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M60 26 L46 44 L54 52 L66 40 Z" fill="#a9dcf2" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M72 26 L86 44 L78 52 L66 40 Z" fill="#a9dcf2" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="66" cy="66" r="3" fill="#f7c948"/></g>
+    <g id="sym-shirt">
+      <path d="M44 14 L58 24 L65 16 L72 24 L86 14 L106 30 L100 64 L94 60 L94 116 L36 116 L36 60 L30 64 L24 30 Z" fill="#ffffff" stroke="#3f4a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M58 24 L65 38 L72 24 Z" fill="#d9f1fb" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="65" cy="54" r="2.6" fill="#8a9aa0"/>
+      <circle cx="65" cy="72" r="2.6" fill="#8a9aa0"/>
+      <circle cx="65" cy="90" r="2.6" fill="#8a9aa0"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    
+    <rect width="1200" height="620" fill="#f8f1e2"/>
+    <rect y="620" width="1200" height="280" fill="#ddc6a4"/>
+    <rect y="604" width="1200" height="16" fill="#c9ae86"/>
+    
+    <path d="M0 650 Q600 610 1200 650" fill="none" stroke="#c9ae86" stroke-width="4" opacity="0.5"/><defs><clipPath id="awningClip"><rect x="30" y="50" width="1140" height="60"/></clipPath></defs><rect x="30" y="50" width="1140" height="60" fill="#ffffff"/><rect x="30" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="70" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="110" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="150" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="190" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="230" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="270" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="310" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="350" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="390" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="430" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="470" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="510" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="550" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="590" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="630" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="670" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="710" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="750" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="790" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="830" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="870" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="910" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="950" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="990" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="1030" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="1070" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="1110" y="50" width="22" height="60" fill="#4fb3a5"/><rect x="1150" y="50" width="22" height="60" fill="#4fb3a5"/><circle cx="40" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="60" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="80" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="100" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="120" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="140" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="160" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="180" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="200" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="220" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="240" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="260" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="280" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="300" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="320" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="340" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="360" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="380" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="400" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="420" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="440" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="460" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="480" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="500" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="520" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="540" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="560" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="580" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="600" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="620" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="640" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="660" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="680" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="700" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="720" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="740" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="760" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="780" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="800" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="820" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="840" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="860" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="880" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="900" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="920" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="940" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="960" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="980" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="1000" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="1020" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="1040" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="1060" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="1080" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="1100" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="1120" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="1140" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><circle cx="1160" cy="108" r="10" fill="#4fb3a5" stroke="#3f4a52" stroke-width="2"/><circle cx="1180" cy="108" r="10" fill="#ffffff" stroke="#3f4a52" stroke-width="2"/><rect x="30" y="50" width="1140" height="60" fill="none" stroke="#3f4a52" stroke-width="4"/><path d="M140 300 L480 300 M720 300 L1060 300" stroke="#8a9aa0" stroke-width="7" stroke-linecap="round"/>
+         <path d="M150 300 L150 600 M470 300 L470 600 M730 300 L730 600 M1050 300 L1050 600" stroke="#8a9aa0" stroke-width="7"/>
+         <path d="M150 296 L470 296 M730 296 L1050 296" stroke="#3f4a52" stroke-width="2" opacity="0.3"/>
+    
+    <g id="w-cap"><use href="#sym-cap" transform="translate(240 370) rotate(0) scale(1.35) translate(-60 -38)"/>
+      <use href="#sym-cap" transform="translate(740 360) rotate(0) scale(1) translate(-60 -38)"/></g>
+    <g id="w-dress"><use href="#sym-dress" transform="translate(400 430) rotate(0) scale(1.25) translate(-60 -75)"/></g>
+    <g id="w-skirt"><use href="#sym-skirt" transform="translate(960 430) rotate(0) scale(1.3) translate(-60 -55)"/></g>
+    <g id="w-coat"><use href="#sym-coat" transform="translate(620 430) rotate(0) scale(1.2) translate(-65 -75)"/></g>
+    <g id="w-sweater"><use href="#sym-sweater" transform="translate(230 720) rotate(0) scale(1.2) translate(-65 -65)"/></g>
+    <g id="w-sock"><use href="#sym-sock" transform="translate(600 760) rotate(0) scale(1.4) translate(-35 -55)"/></g>
+    <g id="w-jacket"><use href="#sym-jacket" transform="translate(880 740) rotate(0) scale(1.2) translate(-65 -70)"/></g>
+    <g id="w-shirt"><use href="#sym-shirt" transform="translate(1080 730) rotate(0) scale(1.1) translate(-65 -65)"/></g>
+  </g>
+</svg>

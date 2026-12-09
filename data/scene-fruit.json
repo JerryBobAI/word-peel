@@ -1,0 +1,197 @@
+{
+  "id": "fruit",
+  "title": "水果店",
+  "image": "./assets/scenes/fruit.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "apple",
+      "zh": "苹果",
+      "id": "apple",
+      "sticker": "assets/stickers-l1/apple.svg",
+      "audio": "assets/audio-l1/apple.mp3",
+      "audioZh": "assets/audio-l1/apple-zh.mp3",
+      "instances": [
+        {
+          "x": 0.086,
+          "y": 0.47156,
+          "w": 0.078,
+          "h": 0.10133,
+          "selector": "#w-apple > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.80267,
+          "y": 0.47156,
+          "w": 0.078,
+          "h": 0.10133,
+          "selector": "#w-apple > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "banana",
+      "zh": "香蕉",
+      "id": "banana",
+      "sticker": "assets/stickers-l1/banana.svg",
+      "audio": "assets/audio-l1/banana.mp3",
+      "audioZh": "assets/audio-l1/banana-zh.mp3",
+      "instances": [
+        {
+          "x": 0.20319,
+          "y": 0.48681,
+          "w": 0.09361,
+          "h": 0.09304,
+          "selector": "#w-banana > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.70402,
+          "y": 0.48864,
+          "w": 0.09196,
+          "h": 0.08938,
+          "selector": "#w-banana > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "pear",
+      "zh": "梨",
+      "id": "pear",
+      "sticker": "assets/stickers-l1/pear.svg",
+      "audio": "assets/audio-l1/pear.mp3",
+      "audioZh": "assets/audio-l1/pear-zh.mp3",
+      "instances": [
+        {
+          "x": 0.33767,
+          "y": 0.66556,
+          "w": 0.108,
+          "h": 0.18,
+          "selector": "#w-pear > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.104,
+          "y": 0.81222,
+          "w": 0.092,
+          "h": 0.15333,
+          "selector": "#w-pear > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "watermelon",
+      "zh": "西瓜",
+      "id": "watermelon",
+      "sticker": "assets/stickers-l1/watermelon.svg",
+      "audio": "assets/audio-l1/watermelon.mp3",
+      "audioZh": "assets/audio-l1/watermelon-zh.mp3",
+      "instances": [
+        {
+          "x": 0.44625,
+          "y": 0.75578,
+          "w": 0.14083,
+          "h": 0.13289,
+          "selector": "#w-watermelon > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.84604,
+          "y": 0.719,
+          "w": 0.12458,
+          "h": 0.11756,
+          "selector": "#w-watermelon > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "strawberry",
+      "zh": "草莓",
+      "id": "strawberry",
+      "sticker": "assets/stickers-l1/strawberry.svg",
+      "audio": "assets/audio-l1/strawberry.mp3",
+      "audioZh": "assets/audio-l1/strawberry-zh.mp3",
+      "instances": [
+        {
+          "x": 0.31717,
+          "y": 0.47511,
+          "w": 0.08233,
+          "h": 0.13867,
+          "selector": "#w-strawberry > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.59692,
+          "y": 0.83867,
+          "w": 0.07283,
+          "h": 0.12267,
+          "selector": "#w-strawberry > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "grape",
+      "zh": "葡萄",
+      "id": "grape",
+      "sticker": "assets/stickers-l1/grape.svg",
+      "audio": "assets/audio-l1/grape.mp3",
+      "audioZh": "assets/audio-l1/grape-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45433,
+          "y": 0.45744,
+          "w": 0.108,
+          "h": 0.174,
+          "selector": "#w-grape > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.42467,
+          "y": 0.83233,
+          "w": 0.084,
+          "h": 0.13533,
+          "selector": "#w-grape > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "orange",
+      "zh": "橙子",
+      "id": "orange",
+      "sticker": "assets/stickers-l1/orange.svg",
+      "audio": "assets/audio-l1/orange.mp3",
+      "audioZh": "assets/audio-l1/orange-zh.mp3",
+      "instances": [
+        {
+          "x": 0.755,
+          "y": 0.66644,
+          "w": 0.09,
+          "h": 0.12267,
+          "selector": "#w-orange > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.78375,
+          "y": 0.83267,
+          "w": 0.0825,
+          "h": 0.11244,
+          "selector": "#w-orange > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "fruit",
+      "zh": "水果",
+      "id": "fruit",
+      "sticker": "assets/stickers-l1/fruit.svg",
+      "audio": "assets/audio-l1/fruit.mp3",
+      "audioZh": "assets/audio-l1/fruit-zh.mp3",
+      "instances": [
+        {
+          "x": 0.60333,
+          "y": 0.61333,
+          "w": 0.16,
+          "h": 0.17333,
+          "selector": "#w-fruit > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

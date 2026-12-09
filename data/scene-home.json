@@ -1,0 +1,114 @@
+{
+  "id": "home",
+  "title": "家居",
+  "image": "./assets/scenes/home.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "sofa",
+      "zh": "沙发",
+      "id": "sofa",
+      "sticker": "assets/stickers-l1/sofa.svg",
+      "audio": "assets/audio-l1/sofa.mp3",
+      "audioZh": "assets/audio-l1/sofa-zh.mp3",
+      "instances": [
+        {
+          "x": 0.54708,
+          "y": 0.50111,
+          "w": 0.1725,
+          "h": 0.15333,
+          "selector": "#w-sofa > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "table",
+      "zh": "桌子",
+      "id": "table",
+      "sticker": "assets/stickers-l1/table.svg",
+      "audio": "assets/audio-l1/table.mp3",
+      "audioZh": "assets/audio-l1/table-zh.mp3",
+      "instances": [
+        {
+          "x": 0.315,
+          "y": 0.70111,
+          "w": 0.15333,
+          "h": 0.15333,
+          "selector": "#w-table > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "fridge",
+      "zh": "冰箱",
+      "id": "fridge",
+      "sticker": "assets/stickers-l1/fridge.svg",
+      "audio": "assets/audio-l1/fridge.mp3",
+      "audioZh": "assets/audio-l1/fridge-zh.mp3",
+      "instances": [
+        {
+          "x": 0.83667,
+          "y": 0.44556,
+          "w": 0.11,
+          "h": 0.22,
+          "selector": "#w-fridge > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "tv",
+      "zh": "电视",
+      "id": "tv",
+      "sticker": "assets/stickers-l1/tv.svg",
+      "audio": "assets/audio-l1/tv.mp3",
+      "audioZh": "assets/audio-l1/tv-zh.mp3",
+      "instances": [
+        {
+          "x": 0.31833,
+          "y": 0.32911,
+          "w": 0.14667,
+          "h": 0.14178,
+          "selector": "#w-tv > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "lamp",
+      "zh": "灯",
+      "id": "lamp",
+      "sticker": "assets/stickers-l1/lamp.svg",
+      "audio": "assets/audio-l1/lamp.mp3",
+      "audioZh": "assets/audio-l1/lamp-zh.mp3",
+      "instances": [
+        {
+          "x": 0.06667,
+          "y": 0.60444,
+          "w": 0.1,
+          "h": 0.21333,
+          "selector": "#w-lamp > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "house",
+      "zh": "房子",
+      "id": "house",
+      "sticker": "assets/stickers-l1/house.svg",
+      "audio": "assets/audio-l1/house.mp3",
+      "audioZh": "assets/audio-l1/house-zh.mp3",
+      "instances": [
+        {
+          "x": 0.12917,
+          "y": 0.80556,
+          "w": 0.14167,
+          "h": 0.16667,
+          "selector": "#w-house > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

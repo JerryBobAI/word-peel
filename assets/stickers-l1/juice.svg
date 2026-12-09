@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="124" viewBox="0 0 92 124">
+      <path d="M16 30 L76 30 L70 112 Q69 118 62 118 L30 118 Q23 118 22 112 Z" fill="#dfeff5" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M20 46 L72 46 L67 108 Q66 114 60 114 L32 114 Q26 114 25 108 Z" fill="#f19a42"/>
+      <path d="M58 8 L48 44"  stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke="#e8574f"/>
+      <path d="M58 8 L66 6 L54 46"  stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke="#f19a94"/>
+      <ellipse cx="46" cy="30" rx="27" ry="5" fill="#ffffff" opacity="0.6"/></svg>

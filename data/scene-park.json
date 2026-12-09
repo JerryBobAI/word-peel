@@ -1,0 +1,149 @@
+{
+  "id": "park",
+  "title": "公园",
+  "image": "./assets/scenes/park.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "basketball",
+      "zh": "篮球",
+      "id": "basketball",
+      "sticker": "assets/stickers-l1/basketball.svg",
+      "audio": "assets/audio-l1/basketball.mp3",
+      "audioZh": "assets/audio-l1/basketball-zh.mp3",
+      "instances": [
+        {
+          "x": 0.2875,
+          "y": 0.78333,
+          "w": 0.09167,
+          "h": 0.12222,
+          "selector": "#w-basketball > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.79167,
+          "y": 0.82222,
+          "w": 0.08333,
+          "h": 0.11111,
+          "selector": "#w-basketball > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "playground",
+      "zh": "操场",
+      "id": "playground",
+      "sticker": "assets/stickers-l1/playground.svg",
+      "audio": "assets/audio-l1/playground.mp3",
+      "audioZh": "assets/audio-l1/playground-zh.mp3",
+      "instances": [
+        {
+          "x": 0.06771,
+          "y": 0.60694,
+          "w": 0.19792,
+          "h": 0.20833,
+          "selector": "#w-playground > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.62167,
+          "y": 0.63333,
+          "w": 0.19,
+          "h": 0.2,
+          "selector": "#w-playground > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "park",
+      "zh": "公园",
+      "id": "park",
+      "sticker": "assets/stickers-l1/park.svg",
+      "audio": "assets/audio-l1/park.mp3",
+      "audioZh": "assets/audio-l1/park-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45833,
+          "y": 0.7,
+          "w": 0.15,
+          "h": 0.15556,
+          "selector": "#w-park > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.86583,
+          "y": 0.70778,
+          "w": 0.135,
+          "h": 0.14,
+          "selector": "#w-park > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "game",
+      "zh": "游戏",
+      "id": "game",
+      "sticker": "assets/stickers-l1/game.svg",
+      "audio": "assets/audio-l1/game.mp3",
+      "audioZh": "assets/audio-l1/game-zh.mp3",
+      "instances": [
+        {
+          "x": 0.3875,
+          "y": 0.87222,
+          "w": 0.125,
+          "h": 0.12222,
+          "selector": "#w-game > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "sport",
+      "zh": "体育运动",
+      "id": "sport",
+      "sticker": "assets/stickers-l1/sport.svg",
+      "audio": "assets/audio-l1/sport.mp3",
+      "audioZh": "assets/audio-l1/sport-zh.mp3",
+      "instances": [
+        {
+          "x": 0.24583,
+          "y": 0.88889,
+          "w": 0.10833,
+          "h": 0.11111,
+          "selector": "#w-sport > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.68729,
+          "y": 0.88611,
+          "w": 0.09208,
+          "h": 0.09444,
+          "selector": "#w-sport > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "picnic",
+      "zh": "野餐",
+      "id": "picnic",
+      "sticker": "assets/stickers-l1/picnic.svg",
+      "audio": "assets/audio-l1/picnic.mp3",
+      "audioZh": "assets/audio-l1/picnic-zh.mp3",
+      "instances": [
+        {
+          "x": 0.04583,
+          "y": 0.82222,
+          "w": 0.14167,
+          "h": 0.13333,
+          "selector": "#w-picnic > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.56604,
+          "y": 0.84778,
+          "w": 0.13458,
+          "h": 0.12667,
+          "selector": "#w-picnic > use:nth-of-type(2)"
+        }
+      ]
+    }
+  ]
+}

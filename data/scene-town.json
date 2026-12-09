@@ -1,0 +1,114 @@
+{
+  "id": "town",
+  "title": "小镇街道",
+  "image": "./assets/scenes/town.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "supermarket",
+      "zh": "超市",
+      "id": "supermarket",
+      "sticker": "assets/stickers-l1/supermarket.svg",
+      "audio": "assets/audio-l1/supermarket.mp3",
+      "audioZh": "assets/audio-l1/supermarket-zh.mp3",
+      "instances": [
+        {
+          "x": 0.055,
+          "y": 0.61556,
+          "w": 0.19,
+          "h": 0.21333,
+          "selector": "#w-supermarket > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "bookstore",
+      "zh": "书店",
+      "id": "bookstore",
+      "sticker": "assets/stickers-l1/bookstore.svg",
+      "audio": "assets/audio-l1/bookstore.mp3",
+      "audioZh": "assets/audio-l1/bookstore-zh.mp3",
+      "instances": [
+        {
+          "x": 0.40542,
+          "y": 0.61917,
+          "w": 0.1725,
+          "h": 0.21722,
+          "selector": "#w-bookstore > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "cinema",
+      "zh": "电影院",
+      "id": "cinema",
+      "sticker": "assets/stickers-l1/cinema.svg",
+      "audio": "assets/audio-l1/cinema.mp3",
+      "audioZh": "assets/audio-l1/cinema-zh.mp3",
+      "instances": [
+        {
+          "x": 0.68396,
+          "y": 0.61361,
+          "w": 0.18208,
+          "h": 0.21722,
+          "selector": "#w-cinema > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "museum",
+      "zh": "博物馆",
+      "id": "museum",
+      "sticker": "assets/stickers-l1/museum.svg",
+      "audio": "assets/audio-l1/museum.mp3",
+      "audioZh": "assets/audio-l1/museum-zh.mp3",
+      "instances": [
+        {
+          "x": 0.22042,
+          "y": 0.54278,
+          "w": 0.1425,
+          "h": 0.17,
+          "selector": "#w-museum > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "hospital",
+      "zh": "医院",
+      "id": "hospital",
+      "sticker": "assets/stickers-l1/hospital.svg",
+      "audio": "assets/audio-l1/hospital.mp3",
+      "audioZh": "assets/audio-l1/hospital-zh.mp3",
+      "instances": [
+        {
+          "x": 0.55375,
+          "y": 0.54778,
+          "w": 0.1425,
+          "h": 0.16,
+          "selector": "#w-hospital > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "library",
+      "zh": "图书馆",
+      "id": "library",
+      "sticker": "assets/stickers-l1/library.svg",
+      "audio": "assets/audio-l1/library.mp3",
+      "audioZh": "assets/audio-l1/library-zh.mp3",
+      "instances": [
+        {
+          "x": 0.86604,
+          "y": 0.55083,
+          "w": 0.13458,
+          "h": 0.16056,
+          "selector": "#w-library > use:nth-of-type(1)"
+        }
+      ]
+    }
+  ]
+}

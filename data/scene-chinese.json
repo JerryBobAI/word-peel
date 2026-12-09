@@ -1,0 +1,204 @@
+{
+  "id": "chinese",
+  "title": "中餐",
+  "image": "./assets/scenes/chinese.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "beef",
+      "zh": "牛肉",
+      "id": "beef",
+      "sticker": "assets/stickers-l1/beef.svg",
+      "audio": "assets/audio-l1/beef.mp3",
+      "audioZh": "assets/audio-l1/beef-zh.mp3",
+      "instances": [
+        {
+          "x": 0.14917,
+          "y": 0.64711,
+          "w": 0.15167,
+          "h": 0.15022,
+          "selector": "#w-beef > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.58042,
+          "y": 0.78378,
+          "w": 0.1225,
+          "h": 0.12133,
+          "selector": "#w-beef > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "chicken",
+      "zh": "鸡肉",
+      "id": "chicken",
+      "sticker": "assets/stickers-l1/chicken.svg",
+      "audio": "assets/audio-l1/chicken.mp3",
+      "audioZh": "assets/audio-l1/chicken-zh.mp3",
+      "instances": [
+        {
+          "x": 0.335,
+          "y": 0.65378,
+          "w": 0.13,
+          "h": 0.11467,
+          "selector": "#w-chicken > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.57917,
+          "y": 0.88556,
+          "w": 0.10833,
+          "h": 0.09556,
+          "selector": "#w-chicken > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "noodles",
+      "zh": "面条",
+      "id": "noodles",
+      "sticker": "assets/stickers-l1/noodles.svg",
+      "audio": "assets/audio-l1/noodles.mp3",
+      "audioZh": "assets/audio-l1/noodles-zh.mp3",
+      "instances": [
+        {
+          "x": 0.49688,
+          "y": 0.63056,
+          "w": 0.15625,
+          "h": 0.16111,
+          "selector": "#w-noodles > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.25938,
+          "y": 0.85456,
+          "w": 0.13125,
+          "h": 0.13533,
+          "selector": "#w-noodles > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "soup",
+      "zh": "汤",
+      "id": "soup",
+      "sticker": "assets/stickers-l1/soup.svg",
+      "audio": "assets/audio-l1/soup.mp3",
+      "audioZh": "assets/audio-l1/soup-zh.mp3",
+      "instances": [
+        {
+          "x": 0.66333,
+          "y": 0.63778,
+          "w": 0.14,
+          "h": 0.14667,
+          "selector": "#w-soup > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.825,
+          "y": 0.85,
+          "w": 0.11667,
+          "h": 0.12222,
+          "selector": "#w-soup > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "vegetable",
+      "zh": "蔬菜",
+      "id": "vegetable",
+      "sticker": "assets/stickers-l1/vegetable.svg",
+      "audio": "assets/audio-l1/vegetable.mp3",
+      "audioZh": "assets/audio-l1/vegetable-zh.mp3",
+      "instances": [
+        {
+          "x": 0.83417,
+          "y": 0.64044,
+          "w": 0.115,
+          "h": 0.16356,
+          "selector": "#w-vegetable > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.0975,
+          "y": 0.83644,
+          "w": 0.105,
+          "h": 0.14933,
+          "selector": "#w-vegetable > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "tomato",
+      "zh": "西红柿",
+      "id": "tomato",
+      "sticker": "assets/stickers-l1/tomato.svg",
+      "audio": "assets/audio-l1/tomato.mp3",
+      "audioZh": "assets/audio-l1/tomato-zh.mp3",
+      "instances": [
+        {
+          "x": 0.31033,
+          "y": 0.48044,
+          "w": 0.096,
+          "h": 0.128,
+          "selector": "#w-tomato > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.83933,
+          "y": 0.49689,
+          "w": 0.088,
+          "h": 0.11733,
+          "selector": "#w-tomato > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "potato",
+      "zh": "马铃薯",
+      "id": "potato",
+      "sticker": "assets/stickers-l1/potato.svg",
+      "audio": "assets/audio-l1/potato.mp3",
+      "audioZh": "assets/audio-l1/potato-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45867,
+          "y": 0.49956,
+          "w": 0.116,
+          "h": 0.112,
+          "selector": "#w-potato > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.21942,
+          "y": 0.50189,
+          "w": 0.11117,
+          "h": 0.10733,
+          "selector": "#w-potato > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "carrot",
+      "zh": "胡萝卜",
+      "id": "carrot",
+      "sticker": "assets/stickers-l1/carrot.svg",
+      "audio": "assets/audio-l1/carrot.mp3",
+      "audioZh": "assets/audio-l1/carrot-zh.mp3",
+      "instances": [
+        {
+          "x": 0.61492,
+          "y": 0.46267,
+          "w": 0.1035,
+          "h": 0.16356,
+          "selector": "#w-carrot > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.13158,
+          "y": 0.47378,
+          "w": 0.1035,
+          "h": 0.16356,
+          "selector": "#w-carrot > use:nth-of-type(2)"
+        }
+      ]
+    }
+  ]
+}

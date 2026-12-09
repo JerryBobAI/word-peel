@@ -1,0 +1,156 @@
+{
+  "id": "shop",
+  "title": "商店",
+  "image": "./assets/scenes/shop.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "bottle",
+      "zh": "瓶子",
+      "id": "bottle",
+      "sticker": "assets/stickers-l1/bottle.svg",
+      "audio": "assets/audio-l1/bottle.mp3",
+      "audioZh": "assets/audio-l1/bottle-zh.mp3",
+      "instances": [
+        {
+          "x": 0.14325,
+          "y": 0.34622,
+          "w": 0.08017,
+          "h": 0.19644,
+          "selector": "#w-bottle > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.73275,
+          "y": 0.42244,
+          "w": 0.06783,
+          "h": 0.16622,
+          "selector": "#w-bottle > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "chocolate",
+      "zh": "巧克力",
+      "id": "chocolate",
+      "sticker": "assets/stickers-l1/chocolate.svg",
+      "audio": "assets/audio-l1/chocolate.mp3",
+      "audioZh": "assets/audio-l1/chocolate-zh.mp3",
+      "instances": [
+        {
+          "x": 0.29,
+          "y": 0.36933,
+          "w": 0.12,
+          "h": 0.128,
+          "selector": "#w-chocolate > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.46417,
+          "y": 0.744,
+          "w": 0.105,
+          "h": 0.112,
+          "selector": "#w-chocolate > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "juice",
+      "zh": "果汁",
+      "id": "juice",
+      "sticker": "assets/stickers-l1/juice.svg",
+      "audio": "assets/audio-l1/juice.mp3",
+      "audioZh": "assets/audio-l1/juice-zh.mp3",
+      "instances": [
+        {
+          "x": 0.15592,
+          "y": 0.49856,
+          "w": 0.08817,
+          "h": 0.15844,
+          "selector": "#w-juice > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.36167,
+          "y": 0.79778,
+          "w": 0.07667,
+          "h": 0.13778,
+          "selector": "#w-juice > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "tea",
+      "zh": "茶",
+      "id": "tea",
+      "sticker": "assets/stickers-l1/tea.svg",
+      "audio": "assets/audio-l1/tea.mp3",
+      "audioZh": "assets/audio-l1/tea-zh.mp3",
+      "instances": [
+        {
+          "x": 0.82229,
+          "y": 0.37672,
+          "w": 0.10542,
+          "h": 0.13544,
+          "selector": "#w-tea > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.5875,
+          "y": 0.79667,
+          "w": 0.09167,
+          "h": 0.11778,
+          "selector": "#w-tea > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "dollar",
+      "zh": "美元",
+      "id": "dollar",
+      "sticker": "assets/stickers-l1/dollar.svg",
+      "audio": "assets/audio-l1/dollar.mp3",
+      "audioZh": "assets/audio-l1/dollar-zh.mp3",
+      "instances": [
+        {
+          "x": 0.66083,
+          "y": 0.56967,
+          "w": 0.12833,
+          "h": 0.10511,
+          "selector": "#w-dollar > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.18583,
+          "y": 0.75856,
+          "w": 0.12833,
+          "h": 0.10511,
+          "selector": "#w-dollar > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "sale",
+      "zh": "特价销售",
+      "id": "sale",
+      "sticker": "assets/stickers-l1/sale.svg",
+      "audio": "assets/audio-l1/sale.mp3",
+      "audioZh": "assets/audio-l1/sale-zh.mp3",
+      "instances": [
+        {
+          "x": 0.83333,
+          "y": 0.72533,
+          "w": 0.1,
+          "h": 0.14933,
+          "selector": "#w-sale > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.08125,
+          "y": 0.64578,
+          "w": 0.0875,
+          "h": 0.13067,
+          "selector": "#w-sale > use:nth-of-type(2)"
+        }
+      ]
+    }
+  ]
+}

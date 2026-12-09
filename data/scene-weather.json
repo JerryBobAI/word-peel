@@ -1,0 +1,156 @@
+{
+  "id": "weather",
+  "title": "天气",
+  "image": "./assets/scenes/weather.svg",
+  "imageSize": [
+    1200,
+    900
+  ],
+  "svgScene": true,
+  "words": [
+    {
+      "en": "sunny",
+      "zh": "晴朗的",
+      "id": "sunny",
+      "sticker": "assets/stickers-l1/sunny.svg",
+      "audio": "assets/audio-l1/sunny.mp3",
+      "audioZh": "assets/audio-l1/sunny-zh.mp3",
+      "instances": [
+        {
+          "x": 0.175,
+          "y": 0.26667,
+          "w": 0.15,
+          "h": 0.2,
+          "selector": "#w-sunny > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.695,
+          "y": 0.24889,
+          "w": 0.11,
+          "h": 0.14667,
+          "selector": "#w-sunny > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "cloudy",
+      "zh": "多云的",
+      "id": "cloudy",
+      "sticker": "assets/stickers-l1/cloudy.svg",
+      "audio": "assets/audio-l1/cloudy.mp3",
+      "audioZh": "assets/audio-l1/cloudy-zh.mp3",
+      "instances": [
+        {
+          "x": 0.43229,
+          "y": 0.31028,
+          "w": 0.16875,
+          "h": 0.135,
+          "selector": "#w-cloudy > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.10417,
+          "y": 0.66111,
+          "w": 0.125,
+          "h": 0.1,
+          "selector": "#w-cloudy > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "windy",
+      "zh": "多风的",
+      "id": "windy",
+      "sticker": "assets/stickers-l1/windy.svg",
+      "audio": "assets/audio-l1/windy.mp3",
+      "audioZh": "assets/audio-l1/windy-zh.mp3",
+      "instances": [
+        {
+          "x": 0.65833,
+          "y": 0.62444,
+          "w": 0.15,
+          "h": 0.17333,
+          "selector": "#w-windy > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.35417,
+          "y": 0.65,
+          "w": 0.125,
+          "h": 0.14444,
+          "selector": "#w-windy > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "rainy",
+      "zh": "下雨的",
+      "id": "rainy",
+      "sticker": "assets/stickers-l1/rainy.svg",
+      "audio": "assets/audio-l1/rainy.mp3",
+      "audioZh": "assets/audio-l1/rainy-zh.mp3",
+      "instances": [
+        {
+          "x": 0.81979,
+          "y": 0.58361,
+          "w": 0.14375,
+          "h": 0.16611,
+          "selector": "#w-rainy > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.20729,
+          "y": 0.8425,
+          "w": 0.11875,
+          "h": 0.13722,
+          "selector": "#w-rainy > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "snowy",
+      "zh": "下雪的",
+      "id": "snowy",
+      "sticker": "assets/stickers-l1/snowy.svg",
+      "audio": "assets/audio-l1/snowy.mp3",
+      "audioZh": "assets/audio-l1/snowy-zh.mp3",
+      "instances": [
+        {
+          "x": 0.45417,
+          "y": 0.83889,
+          "w": 0.125,
+          "h": 0.14444,
+          "selector": "#w-snowy > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.83021,
+          "y": 0.86083,
+          "w": 0.10625,
+          "h": 0.12278,
+          "selector": "#w-snowy > use:nth-of-type(2)"
+        }
+      ]
+    },
+    {
+      "en": "degree",
+      "zh": "度",
+      "id": "degree",
+      "sticker": "assets/stickers-l1/degree.svg",
+      "audio": "assets/audio-l1/degree.mp3",
+      "audioZh": "assets/audio-l1/degree-zh.mp3",
+      "instances": [
+        {
+          "x": 0.03833,
+          "y": 0.39333,
+          "w": 0.09,
+          "h": 0.21333,
+          "selector": "#w-degree > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.8875,
+          "y": 0.35556,
+          "w": 0.075,
+          "h": 0.17778,
+          "selector": "#w-degree > use:nth-of-type(2)"
+        }
+      ]
+    }
+  ]
+}
