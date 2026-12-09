@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import { withApp, drag } from './harness.mjs';
+
+await withApp(async page => {
+  await drag(page, 'airplane', 'airplane');
+  await page.locator('.word-card .done').click();
+  await page.locator('.word-card').waitFor({ state: 'detached' });
+  assert.match(await page.locator('.counter').textContent(), /1\s*\/\s*6/);
+
+  await page.reload();
+  await page.waitForSelector('.stage');
+  assert.equal(await page.locator('.slot.filled[data-word="airplane"]').count(), 1, '刷新后底框应回填');
+  assert.ok(await page.locator('.hotspot[data-word="airplane"]:disabled').count() > 0, '刷新后同类热点应禁用');
+  assert.match(await page.locator('.counter').textContent(), /1\s*\/\s*6/);
+  console.log('restore-smoke OK');
+});
