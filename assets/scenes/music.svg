@@ -121,17 +121,18 @@
       <path d="M0 0 L130 0 Q96 310 140 620 L0 620 Z" fill="#6b2f47"/>
       <path d="M1200 0 L1070 0 Q1104 310 1060 620 L1200 620 Z" fill="#6b2f47"/>
     
-    <g id="w-piano"><use href="#sym-piano" transform="translate(115 330) rotate(0) scale(0.62) translate(-111 -77)"/></g>
-    <g id="w-guitar"><use href="#sym-guitar" transform="translate(315 330) rotate(0) scale(0.62) translate(-87 -97)"/></g>
-    <g id="w-violin"><use href="#sym-violin" transform="translate(515 330) rotate(0) scale(0.62) translate(-81 -93)"/></g>
-    <g id="w-flute"><use href="#sym-flute" transform="translate(715 330) rotate(0) scale(0.62) translate(-99 -43)"/></g>
-    <g id="w-trumpet"><use href="#sym-trumpet" transform="translate(915 330) rotate(0) scale(0.62) translate(-97 -57)"/></g>
-    <g id="w-harp"><use href="#sym-harp" transform="translate(1115 330) rotate(0) scale(0.62) translate(-77 -94)"/></g>
-    <g id="w-microphone"><use href="#sym-microphone" transform="translate(115 730) rotate(0) scale(0.72) translate(-62 -87)"/></g>
-    <g id="w-headphones"><use href="#sym-headphones" transform="translate(315 730) rotate(0) scale(0.72) translate(-87 -83)"/></g>
-    <g id="w-speaker"><use href="#sym-speaker" transform="translate(515 730) rotate(0) scale(0.72) translate(-72 -86)"/></g>
-    <g id="w-xylophone"><use href="#sym-xylophone" transform="translate(715 730) rotate(0) scale(0.72) translate(-99 -63)"/></g>
-    <g id="w-keyboard"><use href="#sym-keyboard" transform="translate(915 730) rotate(0) scale(0.72) translate(-103 -63)"/></g>
-    <g id="w-tambourine"><use href="#sym-tambourine" transform="translate(1115 730) rotate(0) scale(0.72) translate(-77 -77)"/></g>
+    <g id="w-piano"><use href="#sym-piano" transform="translate(1110 574) rotate(0) scale(0.6) translate(-111 -77)"/></g>
+    <g id="w-guitar"><use href="#sym-guitar" transform="translate(250 560) rotate(0) scale(0.62) translate(-87 -97)"/></g>
+    <g id="w-violin"><use href="#sym-violin" transform="translate(430 562) rotate(0) scale(0.62) translate(-81 -93)"/></g>
+    <g id="w-flute"><use href="#sym-flute" transform="translate(780 590) rotate(0) scale(0.6) translate(-99 -43)"/></g>
+    <g id="w-trumpet"><use href="#sym-trumpet" transform="translate(600 586) rotate(0) scale(0.6) translate(-97 -57)"/></g>
+    <g id="w-harp"><use href="#sym-harp" transform="translate(960 558) rotate(0) scale(0.66) translate(-77 -94)"/></g>
+    <g id="w-microphone"><use href="#sym-microphone" transform="translate(150 800) rotate(0) scale(0.6) translate(-62 -87)"/></g>
+    <g id="w-headphones"><use href="#sym-headphones" transform="translate(330 815) rotate(0) scale(0.55) translate(-87 -83)"/></g>
+    <g id="w-speaker"><use href="#sym-speaker" transform="translate(500 815) rotate(0) scale(0.55) translate(-72 -86)"/>
+      <use href="#sym-speaker" transform="translate(1150 830) rotate(0) scale(0.4) translate(-72 -86)"/></g>
+    <g id="w-xylophone"><use href="#sym-xylophone" transform="translate(680 825) rotate(0) scale(0.55) translate(-99 -63)"/></g>
+    <g id="w-keyboard"><use href="#sym-keyboard" transform="translate(870 822) rotate(0) scale(0.55) translate(-103 -63)"/></g>
+    <g id="w-tambourine"><use href="#sym-tambourine" transform="translate(1040 820) rotate(0) scale(0.55) translate(-77 -77)"/></g>
   </g>
 </svg>

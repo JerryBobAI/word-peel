@@ -875,6 +875,7 @@ export const BACKGROUNDS = {
           }).join('')}
         </g>
         <path d="M0 600 L1200 600" stroke="${C.brownDark}" stroke-width="4" opacity="0.3" stroke-dasharray="16 20"/>
+        <path d="M118 668 Q200 790 168 900" fill="none" stroke="#d9c79a" stroke-width="56" opacity="0.55"/>
         <g fill="${C.white}" opacity="0.7"><ellipse cx="260" cy="130" rx="70" ry="22"/><ellipse cx="318" cy="118" rx="50" ry="18"/></g>
         <g fill="${C.white}" opacity="0.55"><ellipse cx="940" cy="190" rx="60" ry="20"/><ellipse cx="992" cy="180" rx="44" ry="16"/></g>`,
     };
@@ -902,14 +903,19 @@ export const BACKGROUNDS = {
             return `<rect x="${x}" y="${330 + (i % 3) * 44}" width="26" height="34" rx="3"/>`;
           }).join('')}
         </g>
-        <rect y="560" width="1200" height="26" fill="#e3ddce"/>
-        <rect y="586" width="1200" height="314" fill="#8f9aa0"/>
+        <rect y="552" width="1200" height="34" fill="#e3ddce"/>
+        <rect y="586" width="1200" height="184" fill="#8f9aa0"/>
         <path d="M0 586 L1200 586" stroke="${C.white}" stroke-width="5" opacity="0.55"/>
-        <g stroke="${C.white}" stroke-width="9" stroke-linecap="round" opacity="0.75">
-          ${Array.from({ length: 6 }, (_, i) => `<path d="M${60 + i * 200} 696 L${160 + i * 200} 696"/>`).join('')}
+        <g stroke="${C.white}" stroke-width="9" stroke-linecap="round" opacity="0.7">
+          ${Array.from({ length: 6 }, (_, i) => `<path d="M${40 + i * 200} 688 L${140 + i * 200} 688"/>`).join('')}
         </g>
-        <g stroke="${C.white}" stroke-width="9" stroke-linecap="round" opacity="0.55">
-          ${Array.from({ length: 5 }, (_, i) => `<path d="M${180 + i * 200} 862 L${280 + i * 200} 862"/>`).join('')}
+        <rect y="770" width="1200" height="130" fill="#8fc6de"/>
+        <path d="M0 770 L1200 770" stroke="#6ea9c4" stroke-width="6"/>
+        <g stroke="${C.white}" stroke-width="4" opacity="0.6">
+          <path d="M90 822 Q140 810 190 822 T290 822"/>
+          <path d="M420 862 Q470 850 520 862 T620 862"/>
+          <path d="M760 812 Q810 800 860 812 T960 812"/>
+          <path d="M1000 866 Q1050 854 1100 866 T1200 866"/>
         </g>`,
     };
   },
@@ -1037,10 +1043,17 @@ export const BACKGROUNDS = {
       body: base.body + `
         ${fenceArt(520, C.white)}
         <g fill="none" stroke="${C.white}" stroke-width="5" opacity="0.85">
-          <path d="M470 690 L550 690 L550 750 L470 750 Z"/>
-          <path d="M500 750 L580 750 L580 810 L500 810 Z"/>
-          <path d="M470 810 L550 810 L550 870 L470 870 Z"/>
-          <path d="M550 690 L630 690 L630 750 L550 750 Z"/>
+          <path d="M720 690 L800 690 L800 750 L720 750 Z"/>
+          <path d="M750 750 L830 750 L830 810 L750 810 Z"/>
+          <path d="M720 810 L800 810 L800 870 L720 870 Z"/>
+          <path d="M800 690 L880 690 L880 750 L800 750 Z"/>
+        </g>
+        <g stroke="${C.inkSoft}" stroke-width="3">
+          <rect x="420" y="628" width="600" height="16" rx="4" fill="${C.wood}"/>
+          <path d="M448 644 L448 690 M992 644 L992 690" stroke="${C.brownDark}" stroke-width="7"/>
+          <rect x="60" y="784" width="620" height="16" rx="4" fill="${C.wood}"/>
+          <path d="M88 800 L88 876 M652 800 L652 876" stroke="${C.brownDark}" stroke-width="7"/>
+          <path d="M60 846 L680 846" stroke="${C.wood}" stroke-width="10"/>
         </g>
         ${cloudArt(300, 140, 1.1)}${cloudArt(880, 100, 0.9)}
         ${grassTufts([[120, 870], [300, 890], [900, 880], [1080, 860]])}`,

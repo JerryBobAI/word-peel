@@ -119,17 +119,17 @@
     <radialGradient id="spaceBg" cx="50%" cy="30%" r="80%">
       <stop offset="0" stop-color="#1d2b52"/><stop offset="1" stop-color="#0c1330"/>
     </radialGradient>
-    <g id="w-moon"><use href="#sym-moon" transform="translate(115 330) rotate(0) scale(0.62) translate(-82 -82)"/></g>
-    <g id="w-earth"><use href="#sym-earth" transform="translate(315 330) rotate(0) scale(0.62) translate(-84 -84)"/></g>
-    <g id="w-mars"><use href="#sym-mars" transform="translate(515 330) rotate(0) scale(0.62) translate(-83 -83)"/></g>
-    <g id="w-planet"><use href="#sym-planet" transform="translate(715 330) rotate(0) scale(0.62) translate(-89 -76)"/></g>
-    <g id="w-spaceship"><use href="#sym-spaceship" transform="translate(915 330) rotate(0) scale(0.62) translate(-108 -71)"/></g>
-    <g id="w-telescope"><use href="#sym-telescope" transform="translate(1115 330) rotate(0) scale(0.62) translate(-103 -77)"/></g>
-    <g id="w-astronaut"><use href="#sym-astronaut" transform="translate(115 730) rotate(0) scale(0.72) translate(-86 -98)"/></g>
-    <g id="w-alien"><use href="#sym-alien" transform="translate(315 730) rotate(0) scale(0.72) translate(-83 -90)"/></g>
-    <g id="w-comet"><use href="#sym-comet" transform="translate(515 730) rotate(0) scale(0.72) translate(-99 -69)"/></g>
-    <g id="w-satellite"><use href="#sym-satellite" transform="translate(715 730) rotate(0) scale(0.72) translate(-104 -71)"/></g>
-    <g id="w-ufo"><use href="#sym-ufo" transform="translate(915 730) rotate(0) scale(0.72) translate(-103 -62)"/></g>
-    <g id="w-galaxy"><use href="#sym-galaxy" transform="translate(1115 730) rotate(0) scale(0.72) translate(-87 -87)"/></g>
+    <g id="w-moon"><use href="#sym-moon" transform="translate(100 280) rotate(0) scale(0.62) translate(-82 -82)"/></g>
+    <g id="w-earth"><use href="#sym-earth" transform="translate(290 250) rotate(0) scale(0.62) translate(-84 -84)"/></g>
+    <g id="w-mars"><use href="#sym-mars" transform="translate(480 320) rotate(0) scale(0.62) translate(-83 -83)"/></g>
+    <g id="w-planet"><use href="#sym-planet" transform="translate(680 255) rotate(0) scale(0.62) translate(-89 -76)"/></g>
+    <g id="w-spaceship"><use href="#sym-spaceship" transform="translate(900 330) rotate(0) scale(0.62) translate(-108 -71)"/></g>
+    <g id="w-telescope"><use href="#sym-telescope" transform="translate(1100 280) rotate(0) scale(0.62) translate(-103 -77)"/></g>
+    <g id="w-astronaut"><use href="#sym-astronaut" transform="translate(110 700) rotate(0) scale(0.62) translate(-86 -98)"/></g>
+    <g id="w-alien"><use href="#sym-alien" transform="translate(290 720) rotate(0) scale(0.62) translate(-83 -90)"/></g>
+    <g id="w-comet"><use href="#sym-comet" transform="translate(470 730) rotate(0) scale(0.62) translate(-99 -69)"/></g>
+    <g id="w-satellite"><use href="#sym-satellite" transform="translate(660 700) rotate(0) scale(0.62) translate(-104 -71)"/></g>
+    <g id="w-ufo"><use href="#sym-ufo" transform="translate(860 730) rotate(0) scale(0.62) translate(-103 -62)"/></g>
+    <g id="w-galaxy"><use href="#sym-galaxy" transform="translate(1080 710) rotate(0) scale(0.62) translate(-87 -87)"/></g>
   </g>
 </svg>

@@ -17,10 +17,10 @@
       "audioZh": "assets/audio-l1/chalk-zh.mp3",
       "instances": [
         {
-          "x": 0.05708,
-          "y": 0.33291,
-          "w": 0.0775,
-          "h": 0.06751,
+          "x": 0.62083,
+          "y": 0.63289,
+          "w": 0.075,
+          "h": 0.06533,
           "selector": "#w-chalk > use:nth-of-type(1)"
         }
       ]
@@ -34,10 +34,10 @@
       "audioZh": "assets/audio-l1/school-zh.mp3",
       "instances": [
         {
-          "x": 0.2005,
-          "y": 0.30811,
-          "w": 0.124,
-          "h": 0.11711,
+          "x": 0.065,
+          "y": 0.54194,
+          "w": 0.17,
+          "h": 0.16056,
           "selector": "#w-school > use:nth-of-type(1)"
         }
       ]
@@ -51,10 +51,10 @@
       "audioZh": "assets/audio-l1/uniform-zh.mp3",
       "instances": [
         {
-          "x": 0.38215,
-          "y": 0.30811,
-          "w": 0.09403,
-          "h": 0.11711,
+          "x": 0.83935,
+          "y": 0.54189,
+          "w": 0.08797,
+          "h": 0.10956,
           "selector": "#w-uniform > use:nth-of-type(1)"
         }
       ]
@@ -68,11 +68,18 @@
       "audioZh": "assets/audio-l1/notebook-zh.mp3",
       "instances": [
         {
-          "x": 0.55398,
-          "y": 0.3026,
-          "w": 0.0837,
-          "h": 0.12813,
+          "x": 0.36625,
+          "y": 0.59389,
+          "w": 0.0675,
+          "h": 0.10333,
           "selector": "#w-notebook > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.40296,
+          "y": 0.77794,
+          "w": 0.06075,
+          "h": 0.093,
+          "selector": "#w-notebook > use:nth-of-type(2)"
         }
       ]
     },
@@ -85,10 +92,10 @@
       "audioZh": "assets/audio-l1/marker-zh.mp3",
       "instances": [
         {
-          "x": 0.72323,
-          "y": 0.33222,
-          "w": 0.07853,
-          "h": 0.06889,
+          "x": 0.4466,
+          "y": 0.63333,
+          "w": 0.07347,
+          "h": 0.06444,
           "selector": "#w-marker > use:nth-of-type(1)"
         }
       ]
@@ -102,10 +109,10 @@
       "audioZh": "assets/audio-l1/scissors-zh.mp3",
       "instances": [
         {
-          "x": 0.88473,
-          "y": 0.32396,
-          "w": 0.08887,
-          "h": 0.08542,
+          "x": 0.53558,
+          "y": 0.62211,
+          "w": 0.07883,
+          "h": 0.07578,
           "selector": "#w-scissors > use:nth-of-type(1)"
         }
       ]
@@ -119,10 +126,10 @@
       "audioZh": "assets/audio-l1/glue-zh.mp3",
       "instances": [
         {
-          "x": 0.05323,
-          "y": 0.74391,
-          "w": 0.0852,
-          "h": 0.1344,
+          "x": 0.09542,
+          "y": 0.77,
+          "w": 0.05917,
+          "h": 0.09333,
           "selector": "#w-glue > use:nth-of-type(1)"
         }
       ]
@@ -136,10 +143,10 @@
       "audioZh": "assets/audio-l1/bell-zh.mp3",
       "instances": [
         {
-          "x": 0.2163,
-          "y": 0.75111,
-          "w": 0.0924,
-          "h": 0.12,
+          "x": 0.71792,
+          "y": 0.60722,
+          "w": 0.06417,
+          "h": 0.08333,
           "selector": "#w-bell > use:nth-of-type(1)"
         }
       ]
@@ -153,10 +160,10 @@
       "audioZh": "assets/audio-l1/locker-zh.mp3",
       "instances": [
         {
-          "x": 0.38297,
-          "y": 0.73671,
-          "w": 0.0924,
-          "h": 0.1488,
+          "x": 0.25317,
+          "y": 0.55467,
+          "w": 0.077,
+          "h": 0.124,
           "selector": "#w-locker > use:nth-of-type(1)"
         }
       ]
@@ -170,10 +177,10 @@
       "audioZh": "assets/audio-l1/globe-zh.mp3",
       "instances": [
         {
-          "x": 0.54603,
-          "y": 0.74391,
-          "w": 0.0996,
-          "h": 0.1344,
+          "x": 0.19875,
+          "y": 0.77333,
+          "w": 0.06917,
+          "h": 0.09333,
           "selector": "#w-globe > use:nth-of-type(1)"
         }
       ]
@@ -187,10 +194,10 @@
       "audioZh": "assets/audio-l1/map-zh.mp3",
       "instances": [
         {
-          "x": 0.7091,
-          "y": 0.75591,
-          "w": 0.1068,
-          "h": 0.1104,
+          "x": 0.4769,
+          "y": 0.79098,
+          "w": 0.0712,
+          "h": 0.0736,
           "selector": "#w-map > use:nth-of-type(1)"
         }
       ]
@@ -204,10 +211,10 @@
       "audioZh": "assets/audio-l1/homework-zh.mp3",
       "instances": [
         {
-          "x": 0.88057,
-          "y": 0.73831,
-          "w": 0.0972,
-          "h": 0.1456,
+          "x": 0.30792,
+          "y": 0.76167,
+          "w": 0.0675,
+          "h": 0.10111,
           "selector": "#w-homework > use:nth-of-type(1)"
         }
       ]

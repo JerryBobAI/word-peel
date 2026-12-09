@@ -17,10 +17,10 @@
       "audioZh": "assets/audio-l1/soccer-zh.mp3",
       "instances": [
         {
-          "x": 0.05088,
-          "y": 0.30673,
-          "w": 0.0899,
-          "h": 0.11987,
+          "x": 0.11229,
+          "y": 0.66639,
+          "w": 0.10875,
+          "h": 0.145,
           "selector": "#w-soccer > use:nth-of-type(1)"
         }
       ]
@@ -34,10 +34,10 @@
       "audioZh": "assets/audio-l1/tennis-zh.mp3",
       "instances": [
         {
-          "x": 0.21755,
-          "y": 0.30811,
-          "w": 0.0899,
-          "h": 0.11711,
+          "x": 0.28621,
+          "y": 0.68861,
+          "w": 0.09425,
+          "h": 0.12278,
           "selector": "#w-tennis > use:nth-of-type(1)"
         }
       ]
@@ -51,10 +51,10 @@
       "audioZh": "assets/audio-l1/baseball-zh.mp3",
       "instances": [
         {
-          "x": 0.38732,
-          "y": 0.31087,
-          "w": 0.0837,
-          "h": 0.1116,
+          "x": 0.42279,
+          "y": 0.69372,
+          "w": 0.08775,
+          "h": 0.117,
           "selector": "#w-baseball > use:nth-of-type(1)"
         }
       ]
@@ -68,10 +68,10 @@
       "audioZh": "assets/audio-l1/volleyball-zh.mp3",
       "instances": [
         {
-          "x": 0.55295,
-          "y": 0.30949,
-          "w": 0.08577,
-          "h": 0.11436,
+          "x": 0.55504,
+          "y": 0.69117,
+          "w": 0.08992,
+          "h": 0.11989,
           "selector": "#w-volleyball > use:nth-of-type(1)"
         }
       ]
@@ -85,10 +85,10 @@
       "audioZh": "assets/audio-l1/badminton-zh.mp3",
       "instances": [
         {
-          "x": 0.71652,
-          "y": 0.30536,
-          "w": 0.09197,
-          "h": 0.12262,
+          "x": 0.68512,
+          "y": 0.68239,
+          "w": 0.09642,
+          "h": 0.12856,
           "selector": "#w-badminton > use:nth-of-type(1)"
         }
       ]
@@ -102,10 +102,10 @@
       "audioZh": "assets/audio-l1/helmet-zh.mp3",
       "instances": [
         {
-          "x": 0.88112,
-          "y": 0.31362,
-          "w": 0.0961,
-          "h": 0.10609,
+          "x": 0.81629,
+          "y": 0.69994,
+          "w": 0.10075,
+          "h": 0.11122,
           "selector": "#w-helmet > use:nth-of-type(1)"
         }
       ]
@@ -119,10 +119,10 @@
       "audioZh": "assets/audio-l1/trophy-zh.mp3",
       "instances": [
         {
-          "x": 0.04603,
-          "y": 0.73671,
-          "w": 0.0996,
-          "h": 0.1488,
+          "x": 0.29183,
+          "y": 0.84911,
+          "w": 0.083,
+          "h": 0.124,
           "selector": "#w-trophy > use:nth-of-type(1)"
         }
       ]
@@ -136,10 +136,10 @@
       "audioZh": "assets/audio-l1/medal-zh.mp3",
       "instances": [
         {
-          "x": 0.2199,
-          "y": 0.73671,
-          "w": 0.0852,
-          "h": 0.1488,
+          "x": 0.43117,
+          "y": 0.84911,
+          "w": 0.071,
+          "h": 0.124,
           "selector": "#w-medal > use:nth-of-type(1)"
         }
       ]
@@ -153,10 +153,10 @@
       "audioZh": "assets/audio-l1/whistle-zh.mp3",
       "instances": [
         {
-          "x": 0.37997,
-          "y": 0.76551,
-          "w": 0.0984,
-          "h": 0.0912,
+          "x": 0.54233,
+          "y": 0.90089,
+          "w": 0.082,
+          "h": 0.076,
           "selector": "#w-whistle > use:nth-of-type(1)"
         }
       ]
@@ -170,10 +170,10 @@
       "audioZh": "assets/audio-l1/skateboard-zh.mp3",
       "instances": [
         {
-          "x": 0.53463,
-          "y": 0.76551,
-          "w": 0.1224,
-          "h": 0.0912,
+          "x": 0.67808,
+          "y": 0.89439,
+          "w": 0.1105,
+          "h": 0.08233,
           "selector": "#w-skateboard > use:nth-of-type(1)"
         }
       ]
@@ -187,10 +187,10 @@
       "audioZh": "assets/audio-l1/goal-zh.mp3",
       "instances": [
         {
-          "x": 0.7067,
-          "y": 0.74631,
-          "w": 0.1116,
-          "h": 0.1296,
+          "x": 0.10467,
+          "y": 0.828,
+          "w": 0.124,
+          "h": 0.144,
           "selector": "#w-goal > use:nth-of-type(1)"
         }
       ]
@@ -204,10 +204,10 @@
       "audioZh": "assets/audio-l1/bowling-zh.mp3",
       "instances": [
         {
-          "x": 0.87697,
-          "y": 0.74951,
-          "w": 0.1044,
-          "h": 0.1232,
+          "x": 0.84817,
+          "y": 0.87311,
+          "w": 0.087,
+          "h": 0.10267,
           "selector": "#w-bowling > use:nth-of-type(1)"
         }
       ]

@@ -140,6 +140,7 @@
           <path d="M0 660 Q300 636 600 660 T1200 660"/><path d="M0 700 Q300 676 600 700 T1200 700"/><path d="M0 740 Q300 716 600 740 T1200 740"/><path d="M0 780 Q300 756 600 780 T1200 780"/><path d="M0 820 Q300 796 600 820 T1200 820"/><path d="M0 860 Q300 836 600 860 T1200 860"/><path d="M0 900 Q300 876 600 900 T1200 900"/>
         </g>
         <path d="M0 600 L1200 600" stroke="#8a6b4f" stroke-width="4" opacity="0.3" stroke-dasharray="16 20"/>
+        <path d="M118 668 Q200 790 168 900" fill="none" stroke="#d9c79a" stroke-width="56" opacity="0.55"/>
         <g fill="#ffffff" opacity="0.7"><ellipse cx="260" cy="130" rx="70" ry="22"/><ellipse cx="318" cy="118" rx="50" ry="18"/></g>
         <g fill="#ffffff" opacity="0.55"><ellipse cx="940" cy="190" rx="60" ry="20"/><ellipse cx="992" cy="180" rx="44" ry="16"/></g>
     
@@ -147,17 +148,18 @@
         <stop offset="0" stop-color="#a9dcf2"/><stop offset="1" stop-color="#d9f1fb"/>
       </linearGradient>
     
-    <g id="w-barn"><use href="#sym-barn" transform="translate(120 560) rotate(0) scale(0.6) translate(-118 -98)"/></g>
-    <g id="w-scarecrow"><use href="#sym-scarecrow" transform="translate(320 560) rotate(0) scale(0.6) translate(-83 -98)"/></g>
-    <g id="w-wheat"><use href="#sym-wheat" transform="translate(520 560) rotate(0) scale(0.6) translate(-75 -89)"/></g>
-    <g id="w-hay"><use href="#sym-hay" transform="translate(720 560) rotate(0) scale(0.6) translate(-88 -66)"/></g>
-    <g id="w-fence"><use href="#sym-fence" transform="translate(920 560) rotate(0) scale(0.6) translate(-123 -61)"/></g>
-    <g id="w-donkey"><use href="#sym-donkey" transform="translate(1120 560) rotate(0) scale(0.6) translate(-94 -82)"/></g>
-    <g id="w-tractor"><use href="#sym-tractor" transform="translate(120 800) rotate(0) scale(0.72) translate(-109 -79)"/></g>
-    <g id="w-rooster"><use href="#sym-rooster" transform="translate(320 800) rotate(0) scale(0.72) translate(-86 -86)"/></g>
-    <g id="w-goose"><use href="#sym-goose" transform="translate(520 800) rotate(0) scale(0.72) translate(-88 -84)"/></g>
-    <g id="w-turkey"><use href="#sym-turkey" transform="translate(720 800) rotate(0) scale(0.72) translate(-94 -84)"/></g>
-    <g id="w-rabbit"><use href="#sym-rabbit" transform="translate(920 800) rotate(0) scale(0.72) translate(-78 -81)"/></g>
-    <g id="w-chick"><use href="#sym-chick" transform="translate(1120 800) rotate(0) scale(0.72) translate(-63 -53)"/></g>
+    <g id="w-barn"><use href="#sym-barn" transform="translate(230 585) rotate(0) scale(0.85) translate(-118 -98)"/></g>
+    <g id="w-scarecrow"><use href="#sym-scarecrow" transform="translate(760 545) rotate(0) scale(0.8) translate(-83 -98)"/></g>
+    <g id="w-wheat"><use href="#sym-wheat" transform="translate(500 560) rotate(0) scale(0.75) translate(-75 -89)"/>
+      <use href="#sym-wheat" transform="translate(640 585) rotate(0) scale(0.55) translate(-75 -89)"/></g>
+    <g id="w-hay"><use href="#sym-hay" transform="translate(960 640) rotate(0) scale(0.7) translate(-88 -66)"/></g>
+    <g id="w-fence"><use href="#sym-fence" transform="translate(1120 640) rotate(0) scale(0.6) translate(-123 -61)"/></g>
+    <g id="w-donkey"><use href="#sym-donkey" transform="translate(1060 780) rotate(0) scale(0.7) translate(-94 -82)"/></g>
+    <g id="w-tractor"><use href="#sym-tractor" transform="translate(180 800) rotate(0) scale(0.78) translate(-109 -79)"/></g>
+    <g id="w-rooster"><use href="#sym-rooster" transform="translate(390 765) rotate(0) scale(0.6) translate(-86 -86)"/></g>
+    <g id="w-goose"><use href="#sym-goose" transform="translate(520 790) rotate(0) scale(0.62) translate(-88 -84)"/></g>
+    <g id="w-turkey"><use href="#sym-turkey" transform="translate(680 800) rotate(0) scale(0.6) translate(-94 -84)"/></g>
+    <g id="w-rabbit"><use href="#sym-rabbit" transform="translate(850 795) rotate(0) scale(0.62) translate(-78 -81)"/></g>
+    <g id="w-chick"><use href="#sym-chick" transform="translate(960 850) rotate(0) scale(0.55) translate(-63 -53)"/></g>
   </g>
 </svg>
