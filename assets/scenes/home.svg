@@ -81,34 +81,41 @@
   </defs>
   <g clip-path="url(#frame)">
     
-    <rect width="1200" height="610" fill="#f6ecdc"/>
-    <rect y="610" width="1200" height="290" fill="#d9b992"/>
-    <rect y="594" width="1200" height="16" fill="#c8a275"/>
+    <rect width="1200" height="620" fill="#f6ecdc"/>
+    <rect y="620" width="1200" height="280" fill="#d9b992"/>
+    <rect y="604" width="1200" height="16" fill="#c8a275"/>
     
-    <path d="M0 640 Q600 600 1200 640" fill="none" stroke="#c8a275" stroke-width="4" opacity="0.5"/>
-    <defs>
-      <linearGradient id="glass-home" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#a9dcf2"/>
-        <stop offset="1" stop-color="#d9f1fb"/>
-      </linearGradient>
-    </defs>
-    <rect x="60" y="100" width="250" height="190" rx="10" fill="#ffffff" stroke="#3f4a52" stroke-width="4"/>
-    <rect x="70" y="110" width="230" height="170" rx="4" fill="url(#glass-home)"/>
-    <circle cx="235.6" cy="157.6" r="20.4" fill="#f7c948"/>
-    <path d="M185 110 L185 280 M70 195 L300 195" stroke="#ffffff" stroke-width="6"/>
-    <path d="M0 0" /><rect x="860" y="90" width="250" height="16" rx="6" fill="#c47a4e" stroke="#3f4a52" stroke-width="3"/><ellipse cx="600" cy="760" rx="260" ry="50" fill="#f19a94" opacity="0.35"/>
+    <path d="M0 650 Q600 610 1200 650" fill="none" stroke="#c8a275" stroke-width="4" opacity="0.5"/><g>
+           <rect x="90" y="320" width="290" height="76" rx="6" fill="#e7c9a1" stroke="#3f4a52" stroke-width="3.2"/>
+           <rect x="90" y="320" width="290" height="16" rx="6" fill="#f2d9b0" stroke="#3f4a52" stroke-width="3"/>
+           <path d="M110 396 L110 430 M360 396 L360 430" stroke="#8a6b4f" stroke-width="5"/>
+         </g>
+         <rect x="325" y="440" width="130" height="180" rx="6" fill="none" stroke="#8a6b4f" stroke-width="7"/>
+         <g>
+           <rect x="470" y="430" width="150" height="16" rx="5" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.2"/>
+           <rect x="482" y="446" width="126" height="114" fill="#e7c9a1" stroke="#3f4a52" stroke-width="3"/>
+           <path d="M545 452 L545 554" stroke="#8a6b4f" stroke-width="2.6" opacity="0.45"/>
+           <path d="M490 560 L490 596 M610 560 L610 596" stroke="#8a6b4f" stroke-width="5"/>
+         </g>
+         <g>
+           <rect x="630" y="480" width="180" height="16" rx="5" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.2"/>
+           <rect x="642" y="496" width="156" height="118" fill="#e7c9a1" stroke="#3f4a52" stroke-width="3"/>
+           <path d="M702 502 L702 608 M762 502 L762 608" stroke="#8a6b4f" stroke-width="2.6" opacity="0.4"/>
+           <path d="M650 614 L650 640 M790 614 L790 640" stroke="#8a6b4f" stroke-width="5"/>
+         </g>
+         <ellipse cx="300" cy="790" rx="250" ry="58" fill="#f19a94" opacity="0.28"/>
     
-    <g id="w-sofa"><use href="#sym-sofa" transform="translate(760 520) rotate(0) scale(1.15) translate(-90 -60)"/></g>
-    <g id="w-table"><use href="#sym-table" transform="translate(470 700) rotate(0) scale(1.15) translate(-80 -60)"/></g>
-    <g id="w-fridge"><use href="#sym-fridge" transform="translate(1070 500) rotate(0) scale(1.1) translate(-60 -90)"/></g>
-    <g id="w-tv"><use href="#sym-tv" transform="translate(470 360) rotate(0) scale(1.1) translate(-80 -58)"/></g>
-    <g id="w-lamp"><use href="#sym-lamp" transform="translate(140 640) rotate(0) scale(1.2) translate(-50 -80)"/></g>
-    <g id="w-house"><use href="#sym-house" transform="translate(240 800) rotate(0) scale(1) translate(-85 -75)"/></g>
-    <g id="w-bed"><use href="#sym-bed" transform="translate(900 760) rotate(0) scale(0.9) translate(-95 -60)"/></g>
-    <g id="w-door"><use href="#sym-door" transform="translate(52 520) rotate(0) scale(0.7) translate(-60 -85)"/></g>
-    <g id="w-window"><use href="#sym-window" transform="translate(1000 300) rotate(0) scale(0.7) translate(-75 -70)"/></g>
-    <g id="w-mirror"><use href="#sym-mirror" transform="translate(250 380) rotate(0) scale(0.55) translate(-55 -75)"/></g>
-    <g id="w-pillow"><use href="#sym-pillow" transform="translate(850 735) rotate(0) scale(0.5) translate(-75 -50)"/></g>
-    <g id="w-wardrobe"><use href="#sym-wardrobe" transform="translate(1120 760) rotate(0) scale(0.65) translate(-70 -90)"/></g>
+    <g id="w-sofa"><use href="#sym-sofa" transform="translate(240 700) rotate(0) scale(0.9) translate(-90 -60)"/></g>
+    <g id="w-table"><use href="#sym-table" transform="translate(460 730) rotate(0) scale(0.8) translate(-80 -60)"/></g>
+    <g id="w-fridge"><use href="#sym-fridge" transform="translate(1160 566) rotate(0) scale(0.6) translate(-60 -90)"/></g>
+    <g id="w-tv"><use href="#sym-tv" transform="translate(720 434) rotate(0) scale(0.8) translate(-80 -58)"/></g>
+    <g id="w-lamp"><use href="#sym-lamp" transform="translate(85 570) rotate(0) scale(0.9) translate(-50 -80)"/></g>
+    <g id="w-house"><use href="#sym-house" transform="translate(545 389) rotate(0) scale(0.55) translate(-85 -75)"/></g>
+    <g id="w-bed"><use href="#sym-bed" transform="translate(950 740) rotate(0) scale(0.9) translate(-95 -60)"/></g>
+    <g id="w-door"><use href="#sym-door" transform="translate(390 535) rotate(0) scale(0.95) translate(-60 -85)"/></g>
+    <g id="w-window"><use href="#sym-window" transform="translate(180 230) rotate(0) scale(0.9) translate(-75 -70)"/></g>
+    <g id="w-mirror"><use href="#sym-mirror" transform="translate(545 250) rotate(0) scale(0.65) translate(-55 -75)"/></g>
+    <g id="w-pillow"><use href="#sym-pillow" transform="translate(310 303) rotate(0) scale(0.55) translate(-75 -50)"/></g>
+    <g id="w-wardrobe"><use href="#sym-wardrobe" transform="translate(1090 700) rotate(0) scale(0.7) translate(-70 -90)"/></g>
   </g>
 </svg>

@@ -410,45 +410,173 @@ export const BACKGROUNDS = {
 
   chinese: id => ({
     defs: '',
-    body: roomBase({ wall: '#f2e0cc', floor: '#b98a62', base: '#a97a52', y: 640 })
-      + `<g fill="${C.red}" stroke="${ink}" stroke-width="3">
-           <ellipse cx="260" cy="150" rx="34" ry="42"/><rect x="252" y="100" width="16" height="18"/>
-           <ellipse cx="600" cy="130" rx="34" ry="42"/><rect x="592" y="80" width="16" height="18"/>
-           <ellipse cx="940" cy="150" rx="34" ry="42"/><rect x="932" y="100" width="16" height="18"/>
+    body: roomBase({ wall: '#f4e2cb', floor: '#a9784f', base: '#96683f', y: 640 })
+      + `<g>
+           <rect x="60" y="100" width="240" height="200" rx="6" fill="#fdf3e0" stroke="${C.brownDark}" stroke-width="5"/>
+           <g stroke="${C.brownDark}" stroke-width="3" opacity="0.75" fill="none">
+             <path d="M120 100 L120 300 M180 100 L180 300 M240 100 L240 300"/>
+             <path d="M60 150 L300 150 M60 200 L300 200 M60 250 L300 250"/>
+           </g>
          </g>
-         <g stroke="${C.sand}" stroke-width="3" opacity="0.7">
-           <path d="M226 128 L294 128 M234 150 L286 150 M226 172 L294 172"/>
-           <path d="M566 108 L634 108 M574 130 L626 130 M566 152 L634 152"/>
-           <path d="M906 128 L974 128 M914 150 L966 150 M906 172 L974 172"/>
+         <g stroke="${ink}" stroke-width="3" fill="none">
+           <path d="M480 60 L480 106 M640 60 L640 86 M800 60 L800 106"/>
          </g>
-         <ellipse cx="600" cy="690" rx="430" ry="90" fill="#c98a58" stroke="${ink}" stroke-width="4"/>`,
+         <g fill="${C.red}" stroke="${ink}" stroke-width="3">
+           <ellipse cx="480" cy="150" rx="34" ry="42"/><rect x="472" y="102" width="16" height="18"/>
+           <ellipse cx="640" cy="130" rx="34" ry="42"/><rect x="632" y="82" width="16" height="18"/>
+           <ellipse cx="800" cy="150" rx="34" ry="42"/><rect x="792" y="102" width="16" height="18"/>
+         </g>
+         <g stroke="${C.sand}" stroke-width="3" opacity="0.7" fill="none">
+           <path d="M446 128 L514 128 M454 150 L506 150 M446 172 L514 172"/>
+           <path d="M606 108 L674 108 M614 130 L666 130 M606 152 L674 152"/>
+           <path d="M766 128 L834 128 M774 150 L826 150 M766 172 L834 172"/>
+         </g>
+         <!-- 备餐柜 + 蒸笼 -->
+         <g>
+           <rect x="40" y="470" width="390" height="18" rx="6" fill="${C.wood}" stroke="${ink}" stroke-width="3.4"/>
+           <rect x="56" y="488" width="358" height="140" fill="#e7c9a1" stroke="${ink}" stroke-width="3.2"/>
+           <path d="M56 522 L414 522 M235 488 L235 628" stroke="${C.brownDark}" stroke-width="2.6" opacity="0.45"/>
+           <g fill="#e3c79b" stroke="${ink}" stroke-width="2.6">
+             <rect x="66" y="396" width="86" height="24" rx="6"/>
+             <rect x="66" y="421" width="86" height="24" rx="6"/>
+             <rect x="66" y="446" width="86" height="24" rx="6"/>
+           </g>
+           <rect x="228" y="452" width="104" height="18" rx="5" fill="#e8d6b8" stroke="${ink}" stroke-width="2.6"/>
+         </g>
+         <!-- 地面菜筐 -->
+         <g>
+           <rect x="40" y="760" width="240" height="84" rx="8" fill="#b98a62" stroke="${ink}" stroke-width="3.4"/>
+           <path d="M52 782 L268 782 M52 806 L268 806" stroke="${C.brownDark}" stroke-width="2.4" opacity="0.5"/>
+           <rect x="300" y="760" width="210" height="84" rx="8" fill="#c99a6e" stroke="${ink}" stroke-width="3.4"/>
+           <path d="M312 782 L498 782 M312 806 L498 806" stroke="${C.brownDark}" stroke-width="2.4" opacity="0.5"/>
+         </g>
+         <!-- 椅子与圆桌 -->
+         <g>
+           <rect x="552" y="508" width="78" height="16" rx="8" fill="${C.wood}" stroke="${ink}" stroke-width="3.2"/>
+           <rect x="980" y="508" width="78" height="16" rx="8" fill="${C.wood}" stroke="${ink}" stroke-width="3.2"/>
+           <rect x="560" y="518" width="62" height="100" rx="8" fill="${C.wood}" stroke="${ink}" stroke-width="3.4"/>
+           <rect x="988" y="518" width="62" height="100" rx="8" fill="${C.wood}" stroke="${ink}" stroke-width="3.4"/>
+           <g stroke="${C.brownDark}" stroke-width="3" opacity="0.5">
+             <path d="M578 534 L578 606 M604 534 L604 606 M1006 534 L1006 606 M1032 534 L1032 606"/>
+           </g>
+         </g>
+         <ellipse cx="600" cy="830" rx="290" ry="54" fill="${C.redSoft}" opacity="0.3"/>
+         <path d="M770 792 L830 792 L810 872 L790 872 Z" fill="${C.brownDark}" stroke="${ink}" stroke-width="3"/>
+         <ellipse cx="800" cy="680" rx="290" ry="115" fill="${C.wood}" stroke="${ink}" stroke-width="4"/>
+         <ellipse cx="800" cy="665" rx="150" ry="52" fill="#e9cda8" stroke="${ink}" stroke-width="3"/>`,
   }),
 
   western: id => ({
     defs: '',
     body: roomBase({ wall: '#eef1ea', floor: '#c9b49a', base: '#b59f85', y: 640 })
-      + `<g stroke="${C.redSoft}" stroke-width="3" opacity="0.4">
-           ${Array.from({ length: 9 }, (_, i) => `<path d="M${i * 150} 640 L${i * 150 + 120} 640 L${i * 150 + 60} 700 L${i * 150 - 60} 700 Z"/>`).join('')}
+      + `<g>
+           <rect x="60" y="140" width="300" height="140" rx="6" fill="${C.board}" stroke="${C.brownDark}" stroke-width="6"/>
+           <g stroke="#e8f2ec" stroke-width="3" opacity="0.8" stroke-linecap="round" fill="none">
+             <path d="M84 172 L190 172 M84 194 L220 194 M84 216 L160 216 M84 238 L204 238"/>
+             <path d="M240 168 L332 168 M240 190 L306 190"/>
+           </g>
          </g>
-         <ellipse cx="600" cy="690" rx="430" ry="90" fill="#e8dcc8" stroke="${ink}" stroke-width="4"/>
-         <g stroke="${C.blue}" stroke-width="3" opacity="0.35">${Array.from({ length: 9 }, (_, i) => `<path d="M${180 + i * 90} 620 L${210 + i * 90} 760"/>`).join('')}</g>`,
+         <g>
+           <rect x="60" y="330" width="280" height="14" rx="4" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>
+           <path d="M96 344 L96 372 M304 344 L304 372" stroke="${C.brownDark}" stroke-width="4"/>
+         </g>
+         <g stroke="${ink}" stroke-width="3" fill="none"><path d="M430 60 L430 132 M660 60 L660 118 M890 60 L890 132"/></g>
+         <g>
+           <path d="M404 132 L456 132 L466 172 L394 172 Z" fill="${C.teal}" stroke="${ink}" stroke-width="3.4"/>
+           <path d="M634 118 L686 118 L696 158 L624 158 Z" fill="${C.orange}" stroke="${ink}" stroke-width="3.4"/>
+           <path d="M864 132 L916 132 L926 172 L854 172 Z" fill="${C.redSoft}" stroke="${ink}" stroke-width="3.4"/>
+           <circle cx="430" cy="180" r="8" fill="${C.yellow}" stroke="${ink}" stroke-width="2.4"/>
+           <circle cx="660" cy="166" r="8" fill="${C.yellow}" stroke="${ink}" stroke-width="2.4"/>
+           <circle cx="890" cy="180" r="8" fill="${C.yellow}" stroke="${ink}" stroke-width="2.4"/>
+         </g>
+         <!-- 柜台：展示柜 + 咖啡机 -->
+         <g>
+           <rect x="560" y="470" width="580" height="18" rx="6" fill="${C.wood}" stroke="${ink}" stroke-width="3.4"/>
+           <rect x="576" y="488" width="548" height="132" fill="#e7c9a1" stroke="${ink}" stroke-width="3.2"/>
+           <path d="M576 520 L1124 520 M760 488 L760 620 M940 488 L940 620" stroke="${C.brownDark}" stroke-width="2.6" opacity="0.4"/>
+           <rect x="688" y="356" width="272" height="114" rx="6" fill="${C.bluePale}" opacity="0.35" stroke="${ink}" stroke-width="3"/>
+           <path d="M688 414 L960 414" stroke="${ink}" stroke-width="2.6" opacity="0.5"/>
+           <g fill="${C.greyDark}" stroke="${ink}" stroke-width="2.8">
+             <rect x="996" y="392" width="108" height="78" rx="6"/>
+             <rect x="1010" y="376" width="80" height="18" rx="4"/>
+             <rect x="1014" y="440" width="72" height="10" rx="3"/>
+           </g>
+           <circle cx="1022" cy="422" r="6" fill="${C.redSoft}"/>
+           <circle cx="1078" cy="422" r="6" fill="${C.white}"/>
+         </g>
+         <!-- 两张小圆桌 -->
+         <g>
+           <rect x="184" y="586" width="72" height="14" rx="7" fill="${C.teal}" stroke="${ink}" stroke-width="3.2"/>
+           <rect x="324" y="586" width="72" height="14" rx="7" fill="${C.teal}" stroke="${ink}" stroke-width="3.2"/>
+           <rect x="192" y="596" width="56" height="72" rx="8" fill="${C.teal}" stroke="${ink}" stroke-width="3.4"/>
+           <rect x="332" y="596" width="56" height="72" rx="8" fill="${C.teal}" stroke="${ink}" stroke-width="3.4"/>
+           <g stroke="${C.board}" stroke-width="3" opacity="0.5">
+             <path d="M208 612 L208 660 M232 612 L232 660 M348 612 L348 660 M372 612 L372 660"/>
+           </g>
+         </g>
+         <ellipse cx="280" cy="730" rx="180" ry="65" fill="${C.wood}" stroke="${ink}" stroke-width="3.6"/>
+         <path d="M262 782 L298 782 L290 852 L270 852 Z" fill="${C.brownDark}" stroke="${ink}" stroke-width="3"/>
+         <ellipse cx="620" cy="815" rx="175" ry="60" fill="${C.wood}" stroke="${ink}" stroke-width="3.6"/>
+         <path d="M602 865 L638 865 L630 890 L610 890 Z" fill="${C.brownDark}" stroke="${ink}" stroke-width="3"/>`,
   }),
 
   home: id => ({
     defs: '',
-    body: roomBase({ wall: '#f6ecdc', floor: '#d9b992', base: '#c8a275', y: 610 })
-      + windowArt({ x: 70, y: 110, w: 230, h: 170, id })
-      + `<rect x="860" y="90" width="250" height="16" rx="6" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>`
-      + `<ellipse cx="600" cy="760" rx="260" ry="50" fill="${C.redSoft}" opacity="0.35"/>`,
+    body: roomBase({ wall: '#f6ecdc', floor: '#d9b992', base: '#c8a275', y: 620 })
+      + `<g>
+           <rect x="90" y="320" width="290" height="76" rx="6" fill="#e7c9a1" stroke="${ink}" stroke-width="3.2"/>
+           <rect x="90" y="320" width="290" height="16" rx="6" fill="#f2d9b0" stroke="${ink}" stroke-width="3"/>
+           <path d="M110 396 L110 430 M360 396 L360 430" stroke="${C.brownDark}" stroke-width="5"/>
+         </g>
+         <rect x="325" y="440" width="130" height="180" rx="6" fill="none" stroke="${C.brownDark}" stroke-width="7"/>
+         <g>
+           <rect x="470" y="430" width="150" height="16" rx="5" fill="${C.wood}" stroke="${ink}" stroke-width="3.2"/>
+           <rect x="482" y="446" width="126" height="114" fill="#e7c9a1" stroke="${ink}" stroke-width="3"/>
+           <path d="M545 452 L545 554" stroke="${C.brownDark}" stroke-width="2.6" opacity="0.45"/>
+           <path d="M490 560 L490 596 M610 560 L610 596" stroke="${C.brownDark}" stroke-width="5"/>
+         </g>
+         <g>
+           <rect x="630" y="480" width="180" height="16" rx="5" fill="${C.wood}" stroke="${ink}" stroke-width="3.2"/>
+           <rect x="642" y="496" width="156" height="118" fill="#e7c9a1" stroke="${ink}" stroke-width="3"/>
+           <path d="M702 502 L702 608 M762 502 L762 608" stroke="${C.brownDark}" stroke-width="2.6" opacity="0.4"/>
+           <path d="M650 614 L650 640 M790 614 L790 640" stroke="${C.brownDark}" stroke-width="5"/>
+         </g>
+         <ellipse cx="300" cy="790" rx="250" ry="58" fill="${C.redSoft}" opacity="0.28"/>`,
   }),
 
   clothes: () => ({
     defs: '',
     body: roomBase({ wall: '#f8f1e2', floor: '#ddc6a4', base: '#c9ae86', y: 620 })
       + awning(30, 50, 1140, [C.teal, C.white])
-      + `<path d="M140 300 L480 300 M720 300 L1060 300" stroke="${C.greyDark}" stroke-width="7" stroke-linecap="round"/>
-         <path d="M150 300 L150 600 M470 300 L470 600 M730 300 L730 600 M1050 300 L1050 600" stroke="${C.greyDark}" stroke-width="7"/>
-         <path d="M150 296 L470 296 M730 296 L1050 296" stroke="${ink}" stroke-width="2" opacity="0.3"/>`,
+      + `<g>
+           <rect x="60" y="300" width="200" height="14" rx="4" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>
+           <path d="M86 314 L86 344 M234 314 L234 344" stroke="${C.brownDark}" stroke-width="4"/>
+           <rect x="940" y="300" width="200" height="14" rx="4" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>
+           <path d="M966 314 L966 344 M1114 314 L1114 344" stroke="${C.brownDark}" stroke-width="4"/>
+         </g>
+         <g>
+           <path d="M340 330 L900 330" stroke="${C.greyDark}" stroke-width="7" stroke-linecap="round"/>
+           <g stroke="${ink}" stroke-width="2.4" opacity="0.55"><path d="M340 330 L900 330"/></g>
+         </g>
+         <!-- 挂手套的墙钩 -->
+         <g>
+           <rect x="248" y="196" width="110" height="12" rx="4" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>
+           <g stroke="${C.brownDark}" stroke-width="3"><path d="M270 208 L270 218 M300 208 L300 218 M330 208 L330 218"/></g>
+         </g>
+         <!-- 折叠桌 -->
+         <g>
+           <rect x="60" y="650" width="320" height="16" rx="5" fill="${C.wood}" stroke="${ink}" stroke-width="3.2"/>
+           <rect x="74" y="666" width="292" height="94" fill="#e7c9a1" stroke="${ink}" stroke-width="3"/>
+           <path d="M170 672 L170 758 M270 672 L270 758" stroke="${C.brownDark}" stroke-width="2.6" opacity="0.4"/>
+           <path d="M84 760 L84 790 M356 760 L356 790" stroke="${C.brownDark}" stroke-width="5"/>
+         </g>
+         <!-- 换鞋凳 -->
+         <g>
+           <rect x="850" y="700" width="310" height="16" rx="5" fill="${C.wood}" stroke="${ink}" stroke-width="3.2"/>
+           <rect x="864" y="716" width="282" height="62" fill="#e7c9a1" stroke="${ink}" stroke-width="3"/>
+           <path d="M876 778 L876 806 M1134 778 L1134 806" stroke="${C.brownDark}" stroke-width="5"/>
+         </g>
+         <ellipse cx="600" cy="850" rx="300" ry="40" fill="${C.teal}" opacity="0.15"/>`,
   }),
 
   shop: () => ({

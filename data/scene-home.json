@@ -17,10 +17,10 @@
       "audioZh": "assets/audio-l1/sofa-zh.mp3",
       "instances": [
         {
-          "x": 0.54708,
-          "y": 0.50111,
-          "w": 0.1725,
-          "h": 0.15333,
+          "x": 0.1325,
+          "y": 0.71778,
+          "w": 0.135,
+          "h": 0.12,
           "selector": "#w-sofa > use:nth-of-type(1)"
         }
       ]
@@ -34,10 +34,10 @@
       "audioZh": "assets/audio-l1/table-zh.mp3",
       "instances": [
         {
-          "x": 0.315,
-          "y": 0.70111,
-          "w": 0.15333,
-          "h": 0.15333,
+          "x": 0.33,
+          "y": 0.75778,
+          "w": 0.10667,
+          "h": 0.10667,
           "selector": "#w-table > use:nth-of-type(1)"
         }
       ]
@@ -51,10 +51,10 @@
       "audioZh": "assets/audio-l1/fridge-zh.mp3",
       "instances": [
         {
-          "x": 0.83667,
-          "y": 0.44556,
-          "w": 0.11,
-          "h": 0.22,
+          "x": 0.93667,
+          "y": 0.56889,
+          "w": 0.06,
+          "h": 0.12,
           "selector": "#w-fridge > use:nth-of-type(1)"
         }
       ]
@@ -68,10 +68,10 @@
       "audioZh": "assets/audio-l1/tv-zh.mp3",
       "instances": [
         {
-          "x": 0.31833,
-          "y": 0.32911,
-          "w": 0.14667,
-          "h": 0.14178,
+          "x": 0.54667,
+          "y": 0.43067,
+          "w": 0.10667,
+          "h": 0.10311,
           "selector": "#w-tv > use:nth-of-type(1)"
         }
       ]
@@ -85,10 +85,10 @@
       "audioZh": "assets/audio-l1/lamp-zh.mp3",
       "instances": [
         {
-          "x": 0.06667,
-          "y": 0.60444,
-          "w": 0.1,
-          "h": 0.21333,
+          "x": 0.03333,
+          "y": 0.55333,
+          "w": 0.075,
+          "h": 0.16,
           "selector": "#w-lamp > use:nth-of-type(1)"
         }
       ]
@@ -102,10 +102,10 @@
       "audioZh": "assets/audio-l1/house-zh.mp3",
       "instances": [
         {
-          "x": 0.12917,
-          "y": 0.80556,
-          "w": 0.14167,
-          "h": 0.16667,
+          "x": 0.41521,
+          "y": 0.38639,
+          "w": 0.07792,
+          "h": 0.09167,
           "selector": "#w-house > use:nth-of-type(1)"
         }
       ]
@@ -119,8 +119,8 @@
       "audioZh": "assets/audio-l1/bed-zh.mp3",
       "instances": [
         {
-          "x": 0.67875,
-          "y": 0.78444,
+          "x": 0.72042,
+          "y": 0.76222,
           "w": 0.1425,
           "h": 0.12,
           "selector": "#w-bed > use:nth-of-type(1)"
@@ -136,10 +136,10 @@
       "audioZh": "assets/audio-l1/door-zh.mp3",
       "instances": [
         {
-          "x": 0.00833,
-          "y": 0.51167,
-          "w": 0.07,
-          "h": 0.13222,
+          "x": 0.2775,
+          "y": 0.50472,
+          "w": 0.095,
+          "h": 0.17944,
           "selector": "#w-door > use:nth-of-type(1)"
         }
       ]
@@ -153,10 +153,10 @@
       "audioZh": "assets/audio-l1/window-zh.mp3",
       "instances": [
         {
-          "x": 0.78958,
-          "y": 0.27889,
-          "w": 0.0875,
-          "h": 0.10889,
+          "x": 0.09375,
+          "y": 0.18556,
+          "w": 0.1125,
+          "h": 0.14,
           "selector": "#w-window > use:nth-of-type(1)"
         }
       ]
@@ -170,10 +170,10 @@
       "audioZh": "assets/audio-l1/mirror-zh.mp3",
       "instances": [
         {
-          "x": 0.18313,
-          "y": 0.37639,
-          "w": 0.05042,
-          "h": 0.09167,
+          "x": 0.42438,
+          "y": 0.22361,
+          "w": 0.05958,
+          "h": 0.10833,
           "selector": "#w-mirror > use:nth-of-type(1)"
         }
       ]
@@ -187,10 +187,10 @@
       "audioZh": "assets/audio-l1/pillow-zh.mp3",
       "instances": [
         {
-          "x": 0.67708,
-          "y": 0.78889,
-          "w": 0.0625,
-          "h": 0.05556,
+          "x": 0.22396,
+          "y": 0.30611,
+          "w": 0.06875,
+          "h": 0.06111,
           "selector": "#w-pillow > use:nth-of-type(1)"
         }
       ]
@@ -204,10 +204,10 @@
       "audioZh": "assets/audio-l1/wardrobe-zh.mp3",
       "instances": [
         {
-          "x": 0.89542,
-          "y": 0.77944,
-          "w": 0.07583,
-          "h": 0.13,
+          "x": 0.8675,
+          "y": 0.70778,
+          "w": 0.08167,
+          "h": 0.14,
           "selector": "#w-wardrobe > use:nth-of-type(1)"
         }
       ]
