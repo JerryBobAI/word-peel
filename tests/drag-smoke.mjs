@@ -75,6 +75,8 @@ await withApp(async page => {
 
   await drag(page, 'airplane', 'airplane');
   assert.equal(await page.locator('.slot.filled[data-word="airplane"]').count(), 1, '放对应填充');
+  assert.equal(await page.locator('.slot-sticker').count(), 1, '放对后槽内应有一张贴纸');
+  assert.equal(await page.locator('.slot-badge').first().textContent(), '1', '角标应显示已抠次数 1');
   assert.equal(await page.locator('.hole').count(), 1, '放对应保留空洞');
   const airplaneTotal = await page.locator('.hotspot[data-word="airplane"]').count();
   const remaining = await page.locator('.hotspot[data-word="airplane"]:not(:disabled)').count();
@@ -92,5 +94,23 @@ await withApp(async page => {
   assert.match(await page.locator('.counter').textContent(), /1\s*\/\s*6/, '同词重复抠不增加计数');
   const remainingAfter = await page.locator('.hotspot[data-word="airplane"]:not(:disabled)').count();
   assert.equal(remainingAfter, airplaneTotal - 2, '每次只禁用被抠的那一处');
+  assert.equal(await page.locator('.slot-sticker').count(), 2, '重复抠应再叠一张贴纸');
+  assert.equal(await page.locator('.slot-badge').first().textContent(), '2', '角标应累加到 2');
+
+  // 朝向：抠场景里镜像的实例，槽内贴纸应保留镜像
+  const flippedHotspot = page.locator('.hotspot[data-word="airplane"][data-flip="1"]:not(:disabled)').first();
+  const flippedBox = await flippedHotspot.boundingBox();
+  const airplaneSlot = await page.locator('.slot[data-word="airplane"]').first().boundingBox();
+  assert.ok(flippedBox && airplaneSlot, '镜像实例与底框应有布局盒子');
+  await page.mouse.move(flippedBox.x + flippedBox.width / 2, flippedBox.y + flippedBox.height / 2);
+  await page.mouse.down();
+  await page.mouse.move(airplaneSlot.x + airplaneSlot.width / 2, airplaneSlot.y + airplaneSlot.height / 2, { steps: 8 });
+  await page.mouse.up();
+  await page.waitForTimeout(350);
+  assert.equal(await page.locator('.slot-badge').first().textContent(), '3', '镜像实例也应计入角标');
+  const lastStickerTransform = await page.locator('.slot-sticker').last().evaluate(el => el.style.transform);
+  assert.ok(lastStickerTransform.includes('scaleX(-1)'), `镜像实例的槽内贴纸应保留翻转，实际 ${lastStickerTransform}`);
+  const mirroredHole = await page.locator('.hole').last().evaluate(el => el.style.transform);
+  assert.ok(mirroredHole.includes('scaleX(-1)'), `镜像实例的原地贴纸应保留翻转，实际 ${mirroredHole}`);
   console.log('drag-smoke OK');
 });

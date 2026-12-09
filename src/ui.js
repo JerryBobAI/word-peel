@@ -31,32 +31,42 @@ export function createUI(root, data, game, handlers) {
 
   const hotspots = [];
   const slots = [];
+  const slotByWord = new Map();
 
   for (const word of data.words) {
-    for (const instance of word.instances) {
+    word.instances.forEach((instance, index) => {
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'hotspot';
       button.dataset.word = word.id;
+      button.dataset.index = String(index);
       button.dataset.sticker = word.sticker;
       button.setAttribute('aria-label', word.zh);
       button.style.left = `${instance.x * 100}%`;
       button.style.top = `${instance.y * 100}%`;
       button.style.width = `${instance.w * 100}%`;
       button.style.height = `${instance.h * 100}%`;
-      if (instance.rot) button.style.transform = `rotate(${instance.rot}deg)`;
+      if (instance.flip) button.dataset.flip = '1';
+      if (instance.rot) {
+        button.dataset.rot = String(instance.rot);
+        button.style.transform = `rotate(${instance.rot}deg)`;
+      }
       hotspotLayer.append(button);
       hotspots.push(button);
-    }
+    });
 
     const slot = document.createElement('button');
     slot.type = 'button';
     slot.className = 'slot';
     slot.dataset.word = word.id;
     slot.setAttribute('aria-label', word.zh);
-    slot.innerHTML = `<img src="${word.sticker}" alt="" draggable="false">`;
+    slot.innerHTML = `
+      <img class="slot-base" src="${word.sticker}" alt="" draggable="false">
+      <span class="slot-stack"></span>
+      <span class="slot-badge" hidden></span>`;
     slotsEl.append(slot);
     slots.push(slot);
+    slotByWord.set(word.id, slot);
   }
 
   function updateHud() {
@@ -64,7 +74,56 @@ export function createUI(root, data, game, handlers) {
   }
 
   function markCollected(wordId) {
-    slots.find(slot => slot.dataset.word === wordId)?.classList.add('filled');
+    slotByWord.get(wordId)?.classList.add('filled');
+  }
+
+  const STACK_ANGLES = [0, -10, 9, -14, 12, -7, 15, -11];
+  const STACK_OFFSETS = [[0, 0], [13, -9], [-13, 9], [15, 11], [-16, -10], [8, 13], [-8, -13], [14, -12]];
+
+  function createHole(wordId, index) {
+    const word = wordById.get(wordId);
+    const instance = word.instances[index];
+    const hole = document.createElement('img');
+    hole.className = 'hole';
+    hole.src = word.sticker;
+    hole.alt = '';
+    hole.draggable = false;
+    hole.style.left = `${instance.x * 100}%`;
+    hole.style.top = `${instance.y * 100}%`;
+    hole.style.width = `${instance.w * 100}%`;
+    hole.style.height = `${instance.h * 100}%`;
+    const parts = ['scale(1.12)'];
+    if (instance.flip) parts.unshift('scaleX(-1)');
+    if (instance.rot) parts.push(`rotate(${instance.rot}deg)`);
+    hole.style.transform = parts.join(' ');
+    holeLayer.append(hole);
+    return hole;
+  }
+
+  function addPeel(wordId, index) {
+    const word = wordById.get(wordId);
+    const instance = word.instances[index];
+    const slot = slotByWord.get(wordId);
+    if (!instance || !slot) return 0;
+    const stack = slot.querySelector('.slot-stack');
+    const badge = slot.querySelector('.slot-badge');
+    const count = stack.children.length;
+    const sticker = document.createElement('img');
+    sticker.className = 'slot-sticker';
+    sticker.src = word.sticker;
+    sticker.alt = '';
+    sticker.draggable = false;
+    const [dx, dy] = STACK_OFFSETS[count % STACK_OFFSETS.length];
+    const angle = STACK_ANGLES[count % STACK_ANGLES.length];
+    const flip = instance.flip ? ' scaleX(-1)' : '';
+    const rot = instance.rot ? ` rotate(${instance.rot}deg)` : '';
+    sticker.style.transform = `translate(${dx}%, ${dy}%) rotate(${angle}deg)${flip}${rot}`;
+    sticker.style.zIndex = String(count + 1);
+    stack.append(sticker);
+    slot.classList.add('filled', 'has-stack');
+    badge.textContent = String(count + 1);
+    badge.hidden = false;
+    return count + 1;
   }
 
   function showWordCard(wordId) {
@@ -143,7 +202,13 @@ export function createUI(root, data, game, handlers) {
 
   function renderAll() {
     clearOverlay();
-    for (const slot of slots) slot.classList.remove('filled');
+    for (const slot of slots) {
+      slot.classList.remove('filled', 'has-stack');
+      slot.querySelector('.slot-stack').innerHTML = '';
+      const badge = slot.querySelector('.slot-badge');
+      badge.hidden = true;
+      badge.textContent = '';
+    }
     for (const hotspot of hotspots) {
       hotspot.disabled = false;
       hotspot.classList.remove('picked');
@@ -166,6 +231,8 @@ export function createUI(root, data, game, handlers) {
     slots,
     updateHud,
     markCollected,
+    addPeel,
+    createHole,
     showWordCard,
     clearOverlay,
     showReview,
