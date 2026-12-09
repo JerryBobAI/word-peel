@@ -166,16 +166,21 @@ body {
 .slot-stack {
   position: absolute;
   inset: 0;
-  display: grid;
-  place-items: center;
   pointer-events: none;
 }
 
 .slot-sticker {
-  position: relative;
-  grid-area: 1 / 1;
-  width: 76%;
-  height: 76%;
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: auto;
+  height: auto;
+  max-width: 78%;
+  max-height: 78%;
+  border: 3px solid #fff;
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.22);
   transform-origin: center;
 }
 
