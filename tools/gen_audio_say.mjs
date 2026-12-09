@@ -25,11 +25,15 @@ for (const scene of registry.scenes) {
 }
 console.log(`unique words: ${words.size}`);
 
-const jobs = [];
+const allJobs = [];
 for (const [en, zh] of words) {
-  jobs.push({ file: `${OUT}/${en}.mp3`, text: en, language: 'en' });
-  jobs.push({ file: `${OUT}/${en}-zh.mp3`, text: zh, language: 'zh' });
+  allJobs.push({ file: `${OUT}/${en}.mp3`, text: en, language: 'en' });
+  allJobs.push({ file: `${OUT}/${en}-zh.mp3`, text: zh, language: 'zh' });
 }
+// ONLY_MISSING=1 只补缺的读音（新增单词时用），避免整包重生成
+const ONLY_MISSING = process.env.ONLY_MISSING === '1';
+const jobs = ONLY_MISSING ? allJobs.filter(job => !existsSync(job.file)) : allJobs;
+console.log(`jobs: ${jobs.length}${ONLY_MISSING ? ' (only missing)' : ''}`);
 
 function probe(file) {
   const out = execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file]).toString().trim();

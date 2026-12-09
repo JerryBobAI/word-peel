@@ -725,6 +725,62 @@ export const OBJECTS = {
       <circle cx="48" cy="146" r="5" fill="${C.yellow}" ${S(1.6)}/>`,
   },
 
+  // —— 校园扩充 ——
+  tree: {
+    w: 150,
+    h: 190,
+    art: `
+      <rect x="66" y="126" width="18" height="60" rx="6" fill="${C.brown}" ${S(3.4)}/>
+      <path d="M75 132 Q62 120 54 104" fill="none" stroke="${C.brownDark}" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="75" cy="74" r="50" fill="${C.green}" ${S(3.6)}/>
+      <circle cx="36" cy="98" r="28" fill="${C.greenDark}" ${S(3)}/>
+      <circle cx="116" cy="98" r="26" fill="${C.greenDark}" ${S(3)}/>
+      <circle cx="92" cy="48" r="22" fill="${C.green}" opacity="0.9"/>
+      <circle cx="58" cy="60" r="8" fill="${C.redSoft}" opacity="0.85"/>
+      <circle cx="96" cy="82" r="7" fill="${C.yellow}" opacity="0.9"/>
+      <circle cx="42" cy="86" r="6" fill="${C.yellow}" opacity="0.85"/>`,
+  },
+
+  flower: {
+    w: 100,
+    h: 150,
+    art: `
+      <path d="M50 146 Q46 108 50 72" fill="none" stroke="${C.greenDark}" stroke-width="6" stroke-linecap="round"/>
+      <path d="M50 112 Q30 104 24 88 Q44 88 52 104 Z" fill="${C.green}" ${S(3)}/>
+      <path d="M50 126 Q70 120 78 104 Q58 102 48 118 Z" fill="${C.green}" ${S(3)}/>
+      <g fill="${C.redSoft}" ${S(3)}>
+        <circle cx="50" cy="20" r="15"/>
+        <circle cx="70" cy="34" r="15"/>
+        <circle cx="62" cy="58" r="15"/>
+        <circle cx="38" cy="58" r="15"/>
+        <circle cx="30" cy="34" r="15"/>
+      </g>
+      <circle cx="50" cy="42" r="13" fill="${C.yellow}" ${S(3)}/>`,
+  },
+
+  bench: {
+    w: 190,
+    h: 110,
+    art: `
+      <rect x="10" y="14" width="170" height="12" rx="6" fill="${C.wood}" ${S(3.4)}/>
+      <rect x="14" y="28" width="162" height="10" rx="5" fill="${C.brown}" ${S(3)}/>
+      <rect x="10" y="50" width="170" height="14" rx="7" fill="${C.wood}" ${S(3.4)}/>
+      <path d="M24 64 L18 102 M46 64 L52 102 M144 64 L138 102 M166 64 L172 102" stroke="${ink}" stroke-width="6" stroke-linecap="round"/>
+      <path d="M16 16 L16 62 M174 16 L174 62" stroke="${ink}" stroke-width="4.6" stroke-linecap="round"/>
+      <rect x="12" y="98" width="166" height="8" rx="4" fill="${C.greyDark}" opacity="0.6"/>`,
+  },
+
+  flag: {
+    w: 110,
+    h: 190,
+    art: `
+      <rect x="52" y="12" width="6" height="176" rx="3" fill="${C.greyDark}" ${S(2.4)}/>
+      <circle cx="55" cy="10" r="6" fill="${C.yellow}" ${S(2.4)}/>
+      <path d="M58 18 Q80 10 102 22 Q80 34 58 30 Z" fill="none" stroke="${ink}" stroke-width="2.6"/>
+      <path d="M58 22 Q82 12 102 24 Q82 34 58 38 Q70 30 58 22 Z" fill="${C.red}" ${S(3.4)}/>
+      <circle cx="68" cy="29" r="4" fill="${C.yellow}"/>`,
+  },
+
   vacation: {
     w: 150,
     h: 130,

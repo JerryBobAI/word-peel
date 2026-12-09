@@ -166,6 +166,31 @@
     <circle cx="29" cy="40" r="2" fill="#f19a94" opacity="0.7"/>
     <circle cx="61" cy="40" r="2" fill="#f19a94" opacity="0.7"/><path d="M25 36 Q24 13 45 13 Q66 13 65 36 Q58 24 45 24 Q32 24 25 36 Z" fill="#4a3b32" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round"/>
       <circle cx="45" cy="9" r="8" fill="#4a3b32" stroke="#3f4a52" stroke-width="2.4"/></g>
+    <g id="sym-sofa">
+      <rect x="14" y="26" width="152" height="44" rx="14" fill="#4fb3a5" stroke="#3f4a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="6" y="52" width="30" height="50" rx="12" fill="#4fb3a5" stroke="#3f4a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="144" y="52" width="30" height="50" rx="12" fill="#4fb3a5" stroke="#3f4a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="28" y="60" width="124" height="38" rx="10" fill="#cfe7dd" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M60 60 L60 98 M120 60 L120 98" stroke="#3f4a52" stroke-width="2.4" opacity="0.4"/>
+      <rect x="24" y="98" width="10" height="12" rx="3" fill="#8a6b4f"/>
+      <rect x="146" y="98" width="10" height="12" rx="3" fill="#8a6b4f"/></g>
+    <g id="sym-tv">
+      <rect x="8" y="6" width="144" height="86" rx="8" fill="#5c6a72" stroke="#3f4a52" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="16" y="14" width="128" height="70" rx="4" fill="#d9f1fb"/>
+      <path d="M16 70 L48 40 L72 62 L96 28 L144 70 Z" fill="#5f9fd6" opacity="0.6"/>
+      <path d="M70 92 L58 108 M90 92 L102 108" stroke="#3f4a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="46" y="104" width="68" height="8" rx="4" fill="#5c6a72" stroke="#3f4a52" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></g>
+    <g id="sym-lamp">
+      <path d="M22 28 L14 60 L86 60 L78 28 Z" fill="#f7c948" stroke="#3f4a52" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M50 60 L50 142"  stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke="#5c6a72"/>
+      <ellipse cx="50" cy="146" rx="26" ry="9" fill="#5c6a72" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M34 60 Q34 76 50 78 Q66 76 66 60" fill="#f7c948" opacity="0.5"/></g>
+    <g id="sym-picture">
+      <rect x="4" y="4" width="108" height="88" rx="5" fill="#f7c948" stroke="#3f4a52" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="13" y="13" width="90" height="70" fill="#d9f1fb"/>
+      <circle cx="82" cy="30" r="9" fill="#f7c948"/>
+      <path d="M13 83 L44 40 L66 68 L78 54 L103 83 Z" fill="#7cc47f"/>
+      <path d="M13 83 L36 56 L52 78 L13 78 Z" fill="#4f8f5f" opacity="0.7"/></g>
   </defs>
   <g clip-path="url(#frame)">
     
@@ -173,13 +198,34 @@
     <rect y="610" width="1200" height="290" fill="#dbb893"/>
     <rect y="594" width="1200" height="16" fill="#cfa57b"/>
     <g fill="#e8cbb0" opacity="0.5"><circle cx="80" cy="90" r="3"/><circle cx="175" cy="90" r="3"/><circle cx="270" cy="90" r="3"/><circle cx="365" cy="90" r="3"/><circle cx="460" cy="90" r="3"/><circle cx="555" cy="90" r="3"/><circle cx="650" cy="90" r="3"/><circle cx="745" cy="90" r="3"/><circle cx="840" cy="90" r="3"/><circle cx="935" cy="90" r="3"/><circle cx="1030" cy="90" r="3"/><circle cx="1125" cy="90" r="3"/><circle cx="80" cy="140" r="3"/><circle cx="175" cy="140" r="3"/><circle cx="270" cy="140" r="3"/><circle cx="365" cy="140" r="3"/><circle cx="460" cy="140" r="3"/><circle cx="555" cy="140" r="3"/><circle cx="650" cy="140" r="3"/><circle cx="745" cy="140" r="3"/><circle cx="840" cy="140" r="3"/><circle cx="935" cy="140" r="3"/><circle cx="1030" cy="140" r="3"/><circle cx="1125" cy="140" r="3"/><circle cx="80" cy="190" r="3"/><circle cx="175" cy="190" r="3"/><circle cx="270" cy="190" r="3"/><circle cx="365" cy="190" r="3"/><circle cx="460" cy="190" r="3"/><circle cx="555" cy="190" r="3"/><circle cx="650" cy="190" r="3"/><circle cx="745" cy="190" r="3"/><circle cx="840" cy="190" r="3"/><circle cx="935" cy="190" r="3"/><circle cx="1030" cy="190" r="3"/><circle cx="1125" cy="190" r="3"/><circle cx="80" cy="240" r="3"/><circle cx="175" cy="240" r="3"/><circle cx="270" cy="240" r="3"/><circle cx="365" cy="240" r="3"/><circle cx="460" cy="240" r="3"/><circle cx="555" cy="240" r="3"/><circle cx="650" cy="240" r="3"/><circle cx="745" cy="240" r="3"/><circle cx="840" cy="240" r="3"/><circle cx="935" cy="240" r="3"/><circle cx="1030" cy="240" r="3"/><circle cx="1125" cy="240" r="3"/><circle cx="80" cy="290" r="3"/><circle cx="175" cy="290" r="3"/><circle cx="270" cy="290" r="3"/><circle cx="365" cy="290" r="3"/><circle cx="460" cy="290" r="3"/><circle cx="555" cy="290" r="3"/><circle cx="650" cy="290" r="3"/><circle cx="745" cy="290" r="3"/><circle cx="840" cy="290" r="3"/><circle cx="935" cy="290" r="3"/><circle cx="1030" cy="290" r="3"/><circle cx="1125" cy="290" r="3"/><circle cx="80" cy="340" r="3"/><circle cx="175" cy="340" r="3"/><circle cx="270" cy="340" r="3"/><circle cx="365" cy="340" r="3"/><circle cx="460" cy="340" r="3"/><circle cx="555" cy="340" r="3"/><circle cx="650" cy="340" r="3"/><circle cx="745" cy="340" r="3"/><circle cx="840" cy="340" r="3"/><circle cx="935" cy="340" r="3"/><circle cx="1030" cy="340" r="3"/><circle cx="1125" cy="340" r="3"/><circle cx="80" cy="390" r="3"/><circle cx="175" cy="390" r="3"/><circle cx="270" cy="390" r="3"/><circle cx="365" cy="390" r="3"/><circle cx="460" cy="390" r="3"/><circle cx="555" cy="390" r="3"/><circle cx="650" cy="390" r="3"/><circle cx="745" cy="390" r="3"/><circle cx="840" cy="390" r="3"/><circle cx="935" cy="390" r="3"/><circle cx="1030" cy="390" r="3"/><circle cx="1125" cy="390" r="3"/><circle cx="80" cy="440" r="3"/><circle cx="175" cy="440" r="3"/><circle cx="270" cy="440" r="3"/><circle cx="365" cy="440" r="3"/><circle cx="460" cy="440" r="3"/><circle cx="555" cy="440" r="3"/><circle cx="650" cy="440" r="3"/><circle cx="745" cy="440" r="3"/><circle cx="840" cy="440" r="3"/><circle cx="935" cy="440" r="3"/><circle cx="1030" cy="440" r="3"/><circle cx="1125" cy="440" r="3"/><circle cx="80" cy="490" r="3"/><circle cx="175" cy="490" r="3"/><circle cx="270" cy="490" r="3"/><circle cx="365" cy="490" r="3"/><circle cx="460" cy="490" r="3"/><circle cx="555" cy="490" r="3"/><circle cx="650" cy="490" r="3"/><circle cx="745" cy="490" r="3"/><circle cx="840" cy="490" r="3"/><circle cx="935" cy="490" r="3"/><circle cx="1030" cy="490" r="3"/><circle cx="1125" cy="490" r="3"/></g>
-    <path d="M0 640 Q600 600 1200 640" fill="none" stroke="#cfa57b" stroke-width="4" opacity="0.5"/><rect x="120" y="360" width="250" height="16" rx="6" fill="#c47a4e" stroke="#3f4a52" stroke-width="3"/>
+    <path d="M0 640 Q600 600 1200 640" fill="none" stroke="#cfa57b" stroke-width="4" opacity="0.5"/><ellipse cx="600" cy="826" rx="520" ry="70" fill="#eed7bd" opacity="0.9"/>
+         <ellipse cx="600" cy="826" rx="480" ry="56" fill="none" stroke="#ffffff" stroke-width="6" stroke-dasharray="30 22" opacity="0.8"/>
+    <defs>
+      <linearGradient id="glass-family" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#a9dcf2"/>
+        <stop offset="1" stop-color="#d9f1fb"/>
+      </linearGradient>
+    </defs>
+    <rect x="820" y="86" width="220" height="180" rx="10" fill="#ffffff" stroke="#3f4a52" stroke-width="4"/>
+    <rect x="830" y="96" width="200" height="160" rx="4" fill="url(#glass-family)"/>
+    <circle cx="974" cy="140.8" r="19.2" fill="#f7c948"/>
+    <path d="M930 96 L930 256 M830 176 L1030 176" stroke="#ffffff" stroke-width="6"/>
+    <path d="M0 0" /><rect x="800" y="78" width="270" height="10" rx="5" fill="#8a6b4f" stroke="#3f4a52" stroke-width="2.6"/>
+         <path d="M806 84 Q792 190 806 300 L836 300 Q824 190 836 84 Z" fill="#a48bd0" opacity="0.5"/>
+         <path d="M1064 84 Q1078 190 1064 300 L1034 300 Q1046 190 1034 84 Z" fill="#a48bd0" opacity="0.5"/>
+         <rect x="18" y="498" width="124" height="112" rx="7" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.2"/>
+         <path d="M80 504 L80 604" stroke="#8a6b4f" stroke-width="3"/>
+         <circle cx="68" cy="556" r="4" fill="#8a6b4f"/><circle cx="92" cy="556" r="4" fill="#8a6b4f"/>
+         <rect x="170" y="140" width="70" height="56" rx="4" fill="#d9f1fb" stroke="#3f4a52" stroke-width="2.8"/>
+         <path d="M180 184 L198 158 L212 174 L222 164 L232 184 Z" fill="#7cc47f" opacity="0.8"/>
+         <rect x="1080" y="150" width="64" height="52" rx="4" fill="#f6e2c8" stroke="#3f4a52" stroke-width="2.8"/>
+         <circle cx="1112" cy="176" r="12" fill="#f7c948" opacity="0.9"/>
+         <rect x="120" y="360" width="250" height="16" rx="6" fill="#c47a4e" stroke="#3f4a52" stroke-width="3"/>
          <rect x="140" y="332" width="20" height="28" fill="#5f9fd6"/>
          <rect x="168" y="328" width="18" height="32" fill="#7cc47f"/>
          <rect x="194" y="334" width="22" height="26" fill="#f7c948"/>
          <ellipse cx="300" cy="342" rx="22" ry="18" fill="#7cc47f" stroke="#3f4a52" stroke-width="3"/>
          <rect x="288" y="340" width="24" height="20" rx="4" fill="#c47a4e" stroke="#3f4a52" stroke-width="2.6"/>
-         <path d="M100 70 L100 300 M1100 70 L1100 300" stroke="#a48bd0" stroke-width="8" opacity="0.35"/>
     
     <g id="w-father"><use href="#sym-father" transform="translate(150 760) rotate(0) scale(1.12) translate(-45 -85)"/></g>
     <g id="w-mother"><use href="#sym-mother" transform="translate(300 760) rotate(0) scale(1.1) translate(-45 -85)"/></g>
@@ -189,5 +235,9 @@
     <g id="w-cousin"><use href="#sym-cousin" transform="translate(1040 790) rotate(0) scale(0.85) translate(-45 -85)"/></g>
     <g id="w-uncle"><use href="#sym-uncle" transform="translate(1130 770) rotate(0) scale(0.9) translate(-45 -85)"/></g>
     <g id="w-aunt"><use href="#sym-aunt" transform="translate(940 780) rotate(0) scale(0.95) translate(-45 -85)"/></g>
+    <g id="w-sofa"><use href="#sym-sofa" transform="translate(900 544) rotate(0) scale(1.1) translate(-90 -60)"/></g>
+    <g id="w-tv"><use href="#sym-tv" transform="translate(640 300) rotate(0) scale(1.15) translate(-80 -58)"/></g>
+    <g id="w-lamp"><use href="#sym-lamp" transform="translate(1090 530) rotate(0) scale(1) translate(-50 -80)"/></g>
+    <g id="w-picture"><use href="#sym-picture" transform="translate(420 260) rotate(0) scale(1.1) translate(-58 -48)"/></g>
   </g>
 </svg>

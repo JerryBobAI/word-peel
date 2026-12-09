@@ -31,7 +31,8 @@ await withApp(async page => {
   // 场景栏切换：点击校园 chip 整页重载到 ?scene=campus
   await page.locator('.scene-chip[href*="scene=campus"]').click();
   await page.waitForFunction(() => window.__sceneWords?.data.id === 'campus');
-  assert.equal(await page.locator('.slot').count(), 6, '校园场景应有 6 个底框');
+  const campusWords = await page.evaluate(() => window.__sceneWords.data.words.length);
+  assert.equal(await page.locator('.slot').count(), campusWords, '校园场景每个单词一个底框');
   assert.match(await page.title(), /校园/);
   assert.match(await page.locator('.scene-chip.active').textContent(), /校园/);
   console.log(`render-smoke OK ${info.total} hotspots / 19 scenes / switch OK`);

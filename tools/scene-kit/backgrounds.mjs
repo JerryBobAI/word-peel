@@ -76,6 +76,47 @@ function awning(x, y, w, colors = [C.red, C.white], scallop = true) {
   return art;
 }
 
+// —— 背景装饰（无描边、低对比，保证可撕贴纸仍是视觉主角）——
+function cloudArt(x, y, s = 1) {
+  return `<g transform="translate(${x} ${y}) scale(${s})" fill="#ffffff" opacity="0.92">
+    <ellipse cx="-44" cy="6" rx="30" ry="20"/>
+    <ellipse cx="0" cy="-8" rx="42" ry="28"/>
+    <ellipse cx="44" cy="4" rx="32" ry="20"/>
+    <rect x="-72" y="4" width="144" height="24" rx="12"/>
+  </g>`;
+}
+
+function birdArt(x, y, s = 1) {
+  return `<g transform="translate(${x} ${y}) scale(${s})" fill="none" stroke="${C.inkSoft}" stroke-width="3" stroke-linecap="round" opacity="0.5">
+    <path d="M-18 0 Q-9 -10 0 0 Q9 -10 18 0"/>
+  </g>`;
+}
+
+function bushArt(x, y, s = 1) {
+  return `<g transform="translate(${x} ${y}) scale(${s})">
+    <ellipse cx="0" cy="18" rx="60" ry="9" fill="${C.ink}" opacity="0.08"/>
+    <ellipse cx="-28" cy="4" rx="28" ry="19" fill="${C.greenDark}"/>
+    <ellipse cx="4" cy="-6" rx="32" ry="24" fill="${C.green}"/>
+    <ellipse cx="36" cy="6" rx="24" ry="16" fill="${C.greenDark}"/>
+    <circle cx="-10" cy="-16" r="3" fill="${C.redSoft}" opacity="0.8"/>
+    <circle cx="22" cy="-14" r="3" fill="${C.yellow}" opacity="0.8"/>
+  </g>`;
+}
+
+function grassTufts(points) {
+  return `<g stroke="${C.greenDark}" stroke-width="2.4" stroke-linecap="round" opacity="0.4" fill="none">
+    ${points.map(([x, y]) => `<path d="M${x} ${y} q-4 -10 -8 -14 M${x} ${y} q0 -12 2 -18 M${x} ${y} q5 -9 10 -12"/>`).join('')}
+  </g>`;
+}
+
+function streetLamp(x, y) {
+  return `<g fill="none" stroke="${C.greyDark}" stroke-linecap="round">
+    <path d="M${x} ${y} L${x} ${y - 250}" stroke-width="7"/>
+    <path d="M${x} ${y - 250} Q${x + 2} ${y - 282} ${x + 22} ${y - 282}" stroke-width="6"/>
+    <circle cx="${x + 26}" cy="${y - 278}" r="14" fill="${C.yellow}" stroke="${ink}" stroke-width="2.6" opacity="0.9"/>
+  </g>`;
+}
+
 export const BACKGROUNDS = {
   classroom: id => ({
     defs: '',
@@ -92,13 +133,27 @@ export const BACKGROUNDS = {
       body: base.body + `
         <rect x="700" y="330" width="380" height="240" fill="#f1e2c8" stroke="${ink}" stroke-width="4"/>
         <path d="M680 330 L1080 330 L1050 286 L710 286 Z" fill="${C.redSoft}" stroke="${ink}" stroke-width="4"/>
+        <g stroke="#d98a84" stroke-width="2" opacity="0.55">
+          <path d="M745 290 L740 328 M805 290 L800 328 M865 290 L860 328 M925 290 L920 328 M985 290 L980 328 M1045 290 L1040 328"/>
+          <path d="M700 310 L1066 310"/>
+        </g>
         <g fill="${C.bluePale}" stroke="${ink}" stroke-width="2.6">
           <rect x="730" y="360" width="56" height="44"/><rect x="810" y="360" width="56" height="44"/>
           <rect x="890" y="360" width="56" height="44"/><rect x="970" y="360" width="56" height="44"/>
           <rect x="730" y="440" width="56" height="44"/><rect x="970" y="440" width="56" height="44"/>
         </g>
         <rect x="850" y="452" width="60" height="118" fill="${C.brownDark}" stroke="${ink}" stroke-width="3"/>
+        <circle cx="898" cy="512" r="4" fill="${C.yellow}" stroke="${ink}" stroke-width="1.8"/>
+        <rect x="838" y="566" width="84" height="12" rx="4" fill="${C.grey}" stroke="${ink}" stroke-width="2.4"/>
         <path d="M60 640 L1140 640" stroke="${C.greyDark}" stroke-width="6" stroke-dasharray="26 18" opacity="0.5"/>
+        <g fill="${C.greyDark}" opacity="0.3">
+          <ellipse cx="380" cy="652" rx="10" ry="4"/><ellipse cx="560" cy="658" rx="8" ry="3.5"/>
+          <ellipse cx="760" cy="650" rx="9" ry="4"/><ellipse cx="1000" cy="656" rx="8" ry="3.5"/>
+        </g>
+        ${cloudArt(220, 150, 1.1)}${cloudArt(470, 110, 0.8)}${cloudArt(900, 215, 0.9)}
+        ${birdArt(980, 330)}${birdArt(1030, 300, 0.8)}
+        ${bushArt(230, 660, 0.9)}${bushArt(690, 660, 0.8)}${bushArt(930, 660, 0.75)}
+        ${grassTufts([[40, 690], [600, 700], [1010, 705], [330, 745], [1080, 735]])}
         ${treeArt(120, 640, 0.9)}${treeArt(300, 660, 0.7)}`,
     };
   },
@@ -106,21 +161,51 @@ export const BACKGROUNDS = {
   family: id => ({
     defs: '',
     body: roomBase({ wall: '#f6e7d8', floor: '#dbb893', base: '#cfa57b', y: 610, dots: '#e8cbb0' })
-      + `<rect x="120" y="360" width="250" height="16" rx="6" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>
+      + `<ellipse cx="600" cy="826" rx="520" ry="70" fill="#eed7bd" opacity="0.9"/>
+         <ellipse cx="600" cy="826" rx="480" ry="56" fill="none" stroke="${C.white}" stroke-width="6" stroke-dasharray="30 22" opacity="0.8"/>`
+      + windowArt({ x: 830, y: 96, w: 200, h: 160, id })
+      + `<rect x="800" y="78" width="270" height="10" rx="5" fill="${C.brownDark}" stroke="${ink}" stroke-width="2.6"/>
+         <path d="M806 84 Q792 190 806 300 L836 300 Q824 190 836 84 Z" fill="${C.lilac}" opacity="0.5"/>
+         <path d="M1064 84 Q1078 190 1064 300 L1034 300 Q1046 190 1034 84 Z" fill="${C.lilac}" opacity="0.5"/>
+         <rect x="18" y="498" width="124" height="112" rx="7" fill="${C.wood}" stroke="${ink}" stroke-width="3.2"/>
+         <path d="M80 504 L80 604" stroke="${C.brownDark}" stroke-width="3"/>
+         <circle cx="68" cy="556" r="4" fill="${C.brownDark}"/><circle cx="92" cy="556" r="4" fill="${C.brownDark}"/>
+         <rect x="170" y="140" width="70" height="56" rx="4" fill="${C.bluePale}" stroke="${ink}" stroke-width="2.8"/>
+         <path d="M180 184 L198 158 L212 174 L222 164 L232 184 Z" fill="${C.green}" opacity="0.8"/>
+         <rect x="1080" y="150" width="64" height="52" rx="4" fill="#f6e2c8" stroke="${ink}" stroke-width="2.8"/>
+         <circle cx="1112" cy="176" r="12" fill="${C.yellow}" opacity="0.9"/>
+         <rect x="120" y="360" width="250" height="16" rx="6" fill="${C.wood}" stroke="${ink}" stroke-width="3"/>
          <rect x="140" y="332" width="20" height="28" fill="${C.blue}"/>
          <rect x="168" y="328" width="18" height="32" fill="${C.green}"/>
          <rect x="194" y="334" width="22" height="26" fill="${C.yellow}"/>
          <ellipse cx="300" cy="342" rx="22" ry="18" fill="${C.green}" stroke="${ink}" stroke-width="3"/>
-         <rect x="288" y="340" width="24" height="20" rx="4" fill="${C.wood}" stroke="${ink}" stroke-width="2.6"/>
-         <path d="M100 70 L100 300 M1100 70 L1100 300" stroke="${C.lilac}" stroke-width="8" opacity="0.35"/>`,
+         <rect x="288" y="340" width="24" height="20" rx="4" fill="${C.wood}" stroke="${ink}" stroke-width="2.6"/>`,
   }),
 
   body: id => ({
     defs: '',
     body: roomBase({ wall: '#e9f5f0', floor: '#cfe3da', base: '#b7d2c7', y: 620 })
-      + `<ellipse cx="600" cy="800" rx="450" ry="108" fill="#d9e9e2" opacity="0.9"/>
+      + `<g stroke="${C.white}" stroke-width="2.4" opacity="0.55">
+           ${[120, 220, 320, 420, 520].map(y => `<line x1="0" y1="${y}" x2="1200" y2="${y}"/>`).join('')}
+           ${Array.from({ length: 13 }, (_, i) => `<line x1="${i * 100}" y1="80" x2="${i * 100}" y2="620"/>`).join('')}
+         </g>
+         <rect x="470" y="140" width="150" height="7" rx="3.5" fill="${C.greyDark}" stroke="${ink}" stroke-width="2"/>
+         <path d="M482 147 L482 226 Q482 234 490 234 L512 234 L512 147 Z" fill="${C.teal}" stroke="${ink}" stroke-width="2.6" opacity="0.9"/>
+         <path d="M488 166 L506 166 M488 184 L506 184" stroke="${C.white}" stroke-width="3" opacity="0.7"/>
+         <path d="M524 147 L524 214 Q524 222 532 222 L554 222 L554 147 Z" fill="${C.lilac}" stroke="${ink}" stroke-width="2.6" opacity="0.9"/>
+         <path d="M530 166 L548 166 M530 184 L548 184" stroke="${C.white}" stroke-width="3" opacity="0.7"/>
+         <g opacity="0.9">
+           <rect x="34" y="668" width="116" height="54" rx="10" fill="${C.white}" stroke="${ink}" stroke-width="3"/>
+           <ellipse cx="92" cy="694" rx="34" ry="11" fill="${C.bluePale}" stroke="${ink}" stroke-width="2.4"/>
+           <path d="M92 668 L92 634 Q92 622 104 622" fill="none" stroke="${C.greyDark}" stroke-width="6" stroke-linecap="round"/>
+           <rect x="52" y="722" width="10" height="66" fill="${C.greyDark}" opacity="0.7"/>
+           <rect x="122" y="722" width="10" height="66" fill="${C.greyDark}" opacity="0.7"/>
+         </g>
+         <ellipse cx="600" cy="800" rx="450" ry="108" fill="#d9e9e2" opacity="0.9"/>
          <ellipse cx="600" cy="800" rx="390" ry="86" fill="none" stroke="${C.white}" stroke-width="6" stroke-dasharray="26 18" opacity="0.8"/>
          <rect x="880" y="120" width="190" height="230" rx="18" fill="#eef7f3" stroke="${C.greyDark}" stroke-width="5" opacity="0.6"/>
+         <path d="M906 150 L946 300" stroke="${C.white}" stroke-width="10" opacity="0.45" stroke-linecap="round"/>
+         <path d="M930 152 L962 268" stroke="${C.white}" stroke-width="5" opacity="0.35" stroke-linecap="round"/>
          <path d="M975 350 L975 400" stroke="${C.greyDark}" stroke-width="8" opacity="0.4"/>`,
   }),
 
@@ -139,7 +224,26 @@ export const BACKGROUNDS = {
           <rect x="884" y="350" width="30" height="26"/><rect x="940" y="350" width="30" height="26"/>
           <rect x="1044" y="410" width="34" height="30"/><rect x="1104" y="410" width="34" height="30"/>
         </g>
-        <path d="M0 620 L1200 620" stroke="${C.greyDark}" stroke-width="4" opacity="0.4"/>`,
+        <g fill="${C.brownDark}" stroke="${ink}" stroke-width="2.6" opacity="0.85">
+          <rect x="88" y="540" width="54" height="80" rx="3"/>
+          <rect x="248" y="530" width="54" height="90" rx="3"/>
+          <rect x="892" y="536" width="76" height="84" rx="3"/>
+          <rect x="1074" y="540" width="54" height="80" rx="3"/>
+        </g>
+        ${awning(866, 486, 128, [C.orange, C.white])}
+        <path d="M0 620 L1200 620" stroke="${C.greyDark}" stroke-width="4" opacity="0.4"/>
+        <g stroke="${C.greenDark}" stroke-width="2.6" opacity="0.16">
+          <path d="M0 702 L1200 702 M0 784 L1200 784 M0 866 L1200 866"/>
+          <path d="M140 620 L140 702 M420 620 L420 702 M700 620 L700 702 M980 620 L980 702"/>
+          <path d="M280 702 L280 784 M560 702 L560 784 M840 702 L840 784 M1120 702 L1120 784"/>
+          <path d="M140 784 L140 866 M420 784 L420 866 M700 784 L700 866 M980 784 L980 866"/>
+        </g>
+        ${treeArt(400, 620, 0.9)}
+        ${bushArt(280, 628, 0.8)}${bushArt(750, 628, 0.8)}${bushArt(1180, 628, 0.7)}
+        ${streetLamp(345, 620)}${streetLamp(1105, 620)}
+        ${cloudArt(180, 140, 1.0)}${cloudArt(660, 90, 0.75)}${cloudArt(830, 220, 0.7)}
+        ${birdArt(560, 180)}${birdArt(600, 158, 0.8)}
+        ${grassTufts([[60, 690], [500, 700], [760, 690], [1160, 700]])}`,
     };
   },
 

@@ -65,7 +65,7 @@
           "selector": "#w-arm > use:nth-of-type(1)"
         },
         {
-          "x": 0.15221,
+          "x": 0.13554,
           "y": 0.60812,
           "w": 0.12891,
           "h": 0.11709,
@@ -91,6 +91,74 @@
       ]
     },
     {
+      "en": "hand",
+      "zh": "手",
+      "id": "hand",
+      "sticker": "assets/stickers-l1/hand.svg",
+      "audio": "assets/audio-l1/hand.mp3",
+      "audioZh": "assets/audio-l1/hand-zh.mp3",
+      "instances": [
+        {
+          "x": 0.62833,
+          "y": 0.57111,
+          "w": 0.11,
+          "h": 0.14667,
+          "selector": "#w-hand > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "foot",
+      "zh": "脚",
+      "id": "foot",
+      "sticker": "assets/stickers-l1/foot.svg",
+      "audio": "assets/audio-l1/foot.mp3",
+      "audioZh": "assets/audio-l1/foot-zh.mp3",
+      "instances": [
+        {
+          "x": 0.41417,
+          "y": 0.06,
+          "w": 0.105,
+          "h": 0.08,
+          "selector": "#w-foot > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "eye",
+      "zh": "眼睛",
+      "id": "eye",
+      "sticker": "assets/stickers-l1/eye.svg",
+      "audio": "assets/audio-l1/eye.mp3",
+      "audioZh": "assets/audio-l1/eye-zh.mp3",
+      "instances": [
+        {
+          "x": 0.05667,
+          "y": 0.14667,
+          "w": 0.12,
+          "h": 0.10667,
+          "selector": "#w-eye > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
+      "en": "ear",
+      "zh": "耳朵",
+      "id": "ear",
+      "sticker": "assets/stickers-l1/ear.svg",
+      "audio": "assets/audio-l1/ear.mp3",
+      "audioZh": "assets/audio-l1/ear-zh.mp3",
+      "instances": [
+        {
+          "x": 0.53,
+          "y": 0.10889,
+          "w": 0.09,
+          "h": 0.16,
+          "selector": "#w-ear > use:nth-of-type(1)"
+        }
+      ]
+    },
+    {
       "en": "glasses",
       "zh": "眼镜",
       "id": "glasses",
@@ -99,7 +167,7 @@
       "audioZh": "assets/audio-l1/glasses-zh.mp3",
       "instances": [
         {
-          "x": 0.27196,
+          "x": 0.26779,
           "y": 0.70134,
           "w": 0.15608,
           "h": 0.10842,
