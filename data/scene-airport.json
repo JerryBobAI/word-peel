@@ -1,0 +1,241 @@
+{
+  "id": "airport",
+  "title": "机场出发",
+  "image": "assets/scenes/airport.jpg",
+  "imageSize": [
+    950,
+    780
+  ],
+  "words": [
+    {
+      "id": "airplane",
+      "en": "airplane",
+      "zh": "飞机",
+      "syllables": [
+        "air",
+        "plane"
+      ],
+      "sticker": "assets/stickers/airplane.png",
+      "audio": "assets/audio/airplane.mp3",
+      "sentence": "The airplane flies very fast.",
+      "sentenceZh": "飞机飞得很快。",
+      "instances": [
+        {
+          "x": 0.2474,
+          "y": 0.0769,
+          "w": 0.1684,
+          "h": 0.0705,
+          "rot": 0
+        },
+        {
+          "x": 0.5579,
+          "y": 0.0897,
+          "w": 0.1316,
+          "h": 0.0705,
+          "rot": 0
+        },
+        {
+          "x": 0.7789,
+          "y": 0.0128,
+          "w": 0.1474,
+          "h": 0.0705,
+          "rot": 0
+        },
+        {
+          "x": 0.3368,
+          "y": 0.3718,
+          "w": 0.1474,
+          "h": 0.0705,
+          "rot": 0
+        },
+        {
+          "x": 0.4526,
+          "y": 0.3974,
+          "w": 0.2053,
+          "h": 0.0962,
+          "rot": 0
+        },
+        {
+          "x": 0.6421,
+          "y": 0.4359,
+          "w": 0.2211,
+          "h": 0.109,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "id": "helicopter",
+      "en": "helicopter",
+      "zh": "直升机",
+      "syllables": [
+        "hel",
+        "i",
+        "co",
+        "pter"
+      ],
+      "sticker": "assets/stickers/helicopter.png",
+      "audio": "assets/audio/helicopter.mp3",
+      "sentence": "The red helicopter flies over us.",
+      "sentenceZh": "红色直升机从我们头上飞过。",
+      "instances": [
+        {
+          "x": 0.0632,
+          "y": 0.0256,
+          "w": 0.1,
+          "h": 0.0705,
+          "rot": 0
+        },
+        {
+          "x": 0.4474,
+          "y": 0.0192,
+          "w": 0.0947,
+          "h": 0.0705,
+          "rot": 0
+        },
+        {
+          "x": 0.7316,
+          "y": 0.1154,
+          "w": 0.1,
+          "h": 0.0705,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "id": "suitcase",
+      "en": "suitcase",
+      "zh": "行李箱",
+      "syllables": [
+        "suit",
+        "case"
+      ],
+      "sticker": "assets/stickers/suitcase.png",
+      "audio": "assets/audio/suitcase.mp3",
+      "sentence": "My suitcase is very heavy.",
+      "sentenceZh": "我的行李箱很重。",
+      "instances": [
+        {
+          "x": 0.3558,
+          "y": 0.4718,
+          "w": 0.0368,
+          "h": 0.0577,
+          "rot": 0
+        },
+        {
+          "x": 0.3611,
+          "y": 0.5513,
+          "w": 0.0368,
+          "h": 0.0577,
+          "rot": 0
+        },
+        {
+          "x": 0.2768,
+          "y": 0.7026,
+          "w": 0.04,
+          "h": 0.0577,
+          "rot": 0
+        },
+        {
+          "x": 0.5505,
+          "y": 0.6897,
+          "w": 0.0368,
+          "h": 0.0577,
+          "rot": 0
+        },
+        {
+          "x": 0.7716,
+          "y": 0.5295,
+          "w": 0.0368,
+          "h": 0.0577,
+          "rot": 0
+        },
+        {
+          "x": 0.8926,
+          "y": 0.5679,
+          "w": 0.0368,
+          "h": 0.0577,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "id": "truck",
+      "en": "truck",
+      "zh": "卡车",
+      "syllables": [
+        "truck"
+      ],
+      "sticker": "assets/stickers/truck.png",
+      "audio": "assets/audio/truck.mp3",
+      "sentence": "The big truck rumbles by.",
+      "sentenceZh": "大卡车隆隆开过。",
+      "instances": [
+        {
+          "x": 0.4074,
+          "y": 0.5346,
+          "w": 0.0895,
+          "h": 0.0615,
+          "rot": 0
+        },
+        {
+          "x": 0.6916,
+          "y": 0.5859,
+          "w": 0.0947,
+          "h": 0.0615,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "id": "bus",
+      "en": "bus",
+      "zh": "巴士",
+      "syllables": [
+        "bus"
+      ],
+      "sticker": "assets/stickers/bus.png",
+      "audio": "assets/audio/bus.mp3",
+      "sentence": "The bus is big.",
+      "sentenceZh": "巴士很大。",
+      "instances": [
+        {
+          "x": 0.4916,
+          "y": 0.6705,
+          "w": 0.1947,
+          "h": 0.1346,
+          "rot": 0
+        },
+        {
+          "x": 0.7926,
+          "y": 0.6244,
+          "w": 0.1526,
+          "h": 0.0833,
+          "rot": 0
+        }
+      ]
+    },
+    {
+      "id": "tower",
+      "en": "tower",
+      "zh": "塔",
+      "syllables": [
+        "tow",
+        "er"
+      ],
+      "sticker": "assets/stickers/tower.png",
+      "audio": "assets/audio/tower.mp3",
+      "sentence": "The tower is very tall.",
+      "sentenceZh": "这座塔非常高。",
+      "instances": [
+        {
+          "x": 0.8389,
+          "y": 0.1474,
+          "w": 0.0842,
+          "h": 0.2244,
+          "rot": 0
+        }
+      ]
+    }
+  ]
+}
