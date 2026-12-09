@@ -122,7 +122,7 @@
     <g id="w-cap"><use href="#sym-cap" transform="translate(160 270) rotate(0) scale(0.8) translate(-60 -38)"/>
       <use href="#sym-cap" transform="translate(1040 277) rotate(0) scale(0.6) translate(-60 -38)"/></g>
     <g id="w-dress"><use href="#sym-dress" transform="translate(560 394) rotate(0) scale(0.85) translate(-60 -75)"/></g>
-    <g id="w-skirt"><use href="#sym-skirt" transform="translate(330 570) rotate(0) scale(0.55) translate(-60 -55)"/></g>
+    <g id="w-skirt"><use href="#sym-skirt" transform="translate(330 620) rotate(0) scale(0.55) translate(-60 -55)"/></g>
     <g id="w-coat"><use href="#sym-coat" transform="translate(430 398) rotate(0) scale(0.9) translate(-65 -75)"/></g>
     <g id="w-sweater"><use href="#sym-sweater" transform="translate(140 614) rotate(0) scale(0.55) translate(-65 -65)"/></g>
     <g id="w-sock"><use href="#sym-sock" transform="translate(1010 682) rotate(0) scale(0.5) translate(-35 -55)"/></g>

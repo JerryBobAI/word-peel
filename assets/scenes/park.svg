@@ -99,39 +99,39 @@
       <circle cx="1040" cy="120" r="54" fill="#f7c948" opacity="0.9"/><circle cx="1040" cy="120" r="76" fill="#f7c948" opacity="0.2"/>
       <path d="M0 610 Q180 500 360 570 Q520 630 700 560 Q900 480 1200 570 L1200 900 L0 900 Z" fill="#a9d79a" opacity="0.55"/>
       <path d="M0 600 Q300 570 600 600 T1200 600 L1200 900 L0 900 Z" fill="#a9d79a"/>
-        <path d="M150 900 Q420 640 660 640 Q900 640 1150 900" fill="none" stroke="#e8dcc2" stroke-width="120" stroke-linecap="round"/>
-        <path d="M150 900 Q420 640 660 640 Q900 640 1150 900" fill="none" stroke="#d8c9a8" stroke-width="100" stroke-linecap="round" stroke-dasharray="12 24"/>
-        <g transform="translate(1000 620) scale(1.1)">
-    <rect x="-9" y="-40" width="18" height="58" fill="#8a6b4f" stroke="#3f4a52" stroke-width="3"/>
-    <circle cx="0" cy="-70" r="46" fill="#7cc47f" stroke="#3f4a52" stroke-width="3.4"/>
-    <circle cx="-34" cy="-48" r="28" fill="#4f8f5f" stroke="#3f4a52" stroke-width="3"/>
-  </g><g transform="translate(220 600) scale(0.85)">
-    <rect x="-9" y="-40" width="18" height="58" fill="#8a6b4f" stroke="#3f4a52" stroke-width="3"/>
-    <circle cx="0" cy="-70" r="46" fill="#4f8f5f" stroke="#3f4a52" stroke-width="3.4"/>
-    <circle cx="-34" cy="-48" r="28" fill="#4f8f5f" stroke="#3f4a52" stroke-width="3"/>
+        <rect y="600" width="1200" height="86" fill="#e8dcc2"/>
+        <path d="M0 643 L1200 643" stroke="#d8c9a8" stroke-width="5" stroke-dasharray="18 22"/>
+        <path d="M0 600 L1200 600" stroke="#4f8f5f" stroke-width="4" opacity="0.25"/>
+        <!-- 篮球半场 -->
+        <rect x="40" y="742" width="390" height="158" rx="10" fill="#cbb894" opacity="0.85"/>
+        <path d="M40 806 L430 806" stroke="#ffffff" stroke-width="5" opacity="0.85"/>
+        <path d="M390 742 L390 580" stroke="#8a9aa0" stroke-width="9"/>
+        <rect x="342" y="540" width="96" height="58" rx="6" fill="#ffffff" stroke="#3f4a52" stroke-width="3.4"/>
+        <rect x="372" y="566" width="36" height="24" fill="none" stroke="#e8574f" stroke-width="3.4"/>
+        <path d="M364 622 L416 622" stroke="#f19a42" stroke-width="6" stroke-linecap="round"/>
+        <path d="M378 622 L386 646 M402 622 L394 646" stroke="#ffffff" stroke-width="2.4" opacity="0.8"/>
+        <!-- 游乐区沙地 -->
+        <ellipse cx="860" cy="812" rx="130" ry="40" fill="#e7d3a8" opacity="0.85"/>
+        <g stroke="#4f8f5f" stroke-width="2.4" stroke-linecap="round" opacity="0.4" fill="none">
+    <path d="M520 720 q-4 -10 -8 -14 M520 720 q0 -12 2 -18 M520 720 q5 -9 10 -12"/><path d="M1000 700 q-4 -10 -8 -14 M1000 700 q0 -12 2 -18 M1000 700 q5 -9 10 -12"/><path d="M300 880 q-4 -10 -8 -14 M300 880 q0 -12 2 -18 M300 880 q5 -9 10 -12"/><path d="M640 880 q-4 -10 -8 -14 M640 880 q0 -12 2 -18 M640 880 q5 -9 10 -12"/><path d="M1150 860 q-4 -10 -8 -14 M1150 860 q0 -12 2 -18 M1150 860 q5 -9 10 -12"/>
   </g>
-        <path d="M0 600 L1200 600" stroke="#4f8f5f" stroke-width="4" opacity="0.3"/>
     
       <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0" stop-color="#a9dcf2"/><stop offset="1" stop-color="#d9f1fb"/>
       </linearGradient>
     
-    <g id="w-basketball"><use href="#sym-basketball" transform="translate(400 760) rotate(0) scale(1.1) translate(-50 -50)"/>
-      <use href="#sym-basketball" transform="translate(1000 790) rotate(0) scale(1) translate(-50 -50)"/></g>
-    <g id="w-playground"><use href="#sym-playground" transform="translate(200 640) rotate(0) scale(1.25) translate(-95 -75)"/>
-      <use href="#sym-playground" transform="translate(860 660) rotate(0) scale(1.2) translate(-95 -75)"/></g>
-    <g id="w-park"><use href="#sym-park" transform="translate(640 700) rotate(0) scale(1) translate(-90 -70)"/>
-      <use href="#sym-park" transform="translate(1120 700) rotate(0) scale(0.9) translate(-90 -70)"/></g>
-    <g id="w-game"><use href="#sym-game" transform="translate(540 840) rotate(0) scale(1) translate(-75 -55)"/></g>
-    <g id="w-sport"><use href="#sym-sport" transform="translate(360 850) rotate(0) scale(1) translate(-65 -50)"/>
-      <use href="#sym-sport" transform="translate(880 840) rotate(0) scale(0.85) translate(-65 -50)"/></g>
-    <g id="w-picnic"><use href="#sym-picnic" transform="translate(140 800) rotate(0) scale(1) translate(-85 -60)"/>
-      <use href="#sym-picnic" transform="translate(760 820) rotate(0) scale(0.95) translate(-85 -60)"/></g>
+    <g id="w-basketball"><use href="#sym-basketball" transform="translate(250 812) rotate(0) scale(0.75) translate(-50 -50)"/>
+      <use href="#sym-basketball" transform="translate(120 858) rotate(0) scale(0.6) translate(-50 -50)"/></g>
+    <g id="w-playground"><use href="#sym-playground" transform="translate(860 760) rotate(0) scale(0.95) translate(-95 -75)"/></g>
+    <g id="w-park"><use href="#sym-park" transform="translate(1100 760) rotate(0) scale(0.6) translate(-90 -70)"/></g>
+    <g id="w-game"><use href="#sym-game" transform="translate(500 720) rotate(0) scale(0.4) translate(-75 -55)"/></g>
+    <g id="w-sport"><use href="#sym-sport" transform="translate(350 782) rotate(0) scale(0.6) translate(-65 -50)"/></g>
+    <g id="w-picnic"><use href="#sym-picnic" transform="translate(520 800) rotate(0) scale(0.8) translate(-85 -60)"/></g>
     <g id="w-kite"><use href="#sym-kite" transform="translate(900 300) rotate(0) scale(0.8) translate(-65 -85)"/></g>
-    <g id="w-tree"><use href="#sym-tree" transform="translate(1020 585) rotate(0) scale(0.5) translate(-75 -95)"/></g>
-    <g id="w-flower"><use href="#sym-flower" transform="translate(1130 860) rotate(0) scale(0.5) translate(-50 -75)"/></g>
+    <g id="w-tree"><use href="#sym-tree" transform="translate(1080 537) rotate(0) scale(0.85) translate(-75 -95)"/></g>
+    <g id="w-flower"><use href="#sym-flower" transform="translate(700 862) rotate(0) scale(0.4) translate(-50 -75)"/></g>
     <g id="w-balloon"><use href="#sym-balloon" transform="translate(150 300) rotate(0) scale(0.7) translate(-50 -80)"/></g>
     <g id="w-bird"><use href="#sym-bird" transform="translate(300 320) rotate(0) scale(0.7) translate(-60 -45)"/></g>
-    <g id="w-seesaw"><use href="#sym-seesaw" transform="translate(680 560) rotate(0) scale(0.5) translate(-95 -45)"/></g>
+    <g id="w-seesaw"><use href="#sym-seesaw" transform="translate(640 770) rotate(0) scale(0.5) translate(-95 -45)"/></g>
   </g>
 </svg>

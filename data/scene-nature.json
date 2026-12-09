@@ -17,17 +17,17 @@
       "audioZh": "assets/audio-l1/forest-zh.mp3",
       "instances": [
         {
-          "x": 0.06667,
-          "y": 0.67111,
-          "w": 0.2,
-          "h": 0.21333,
+          "x": 0.08333,
+          "y": 0.54556,
+          "w": 0.13333,
+          "h": 0.14222,
           "selector": "#w-forest > use:nth-of-type(1)"
         },
         {
-          "x": 0.78333,
-          "y": 0.68889,
-          "w": 0.16667,
-          "h": 0.17778,
+          "x": 0.775,
+          "y": 0.54333,
+          "w": 0.11667,
+          "h": 0.12444,
           "selector": "#w-forest > use:nth-of-type(2)"
         }
       ]
@@ -41,17 +41,17 @@
       "audioZh": "assets/audio-l1/lake-zh.mp3",
       "instances": [
         {
-          "x": 0.40896,
-          "y": 0.76389,
-          "w": 0.18208,
-          "h": 0.12778,
+          "x": 0.28271,
+          "y": 0.73056,
+          "w": 0.13458,
+          "h": 0.09444,
           "selector": "#w-lake > use:nth-of-type(1)"
         },
         {
-          "x": 0.76604,
-          "y": 0.84167,
-          "w": 0.13458,
-          "h": 0.09444,
+          "x": 0.76521,
+          "y": 0.775,
+          "w": 0.10292,
+          "h": 0.07222,
           "selector": "#w-lake > use:nth-of-type(2)"
         }
       ]
@@ -65,17 +65,17 @@
       "audioZh": "assets/audio-l1/hill-zh.mp3",
       "instances": [
         {
-          "x": 0.24229,
-          "y": 0.64083,
-          "w": 0.18208,
-          "h": 0.14056,
+          "x": 0.42875,
+          "y": 0.56167,
+          "w": 0.1425,
+          "h": 0.11,
           "selector": "#w-hill > use:nth-of-type(1)"
         },
         {
-          "x": 0.60813,
-          "y": 0.64194,
-          "w": 0.15042,
-          "h": 0.11611,
+          "x": 0.61125,
+          "y": 0.61278,
+          "w": 0.11083,
+          "h": 0.08556,
           "selector": "#w-hill > use:nth-of-type(2)"
         }
       ]
@@ -89,10 +89,10 @@
       "audioZh": "assets/audio-l1/island-zh.mp3",
       "instances": [
         {
-          "x": 0.43792,
-          "y": 0.54639,
-          "w": 0.1575,
-          "h": 0.15167,
+          "x": 0.42917,
+          "y": 0.73056,
+          "w": 0.075,
+          "h": 0.07222,
           "selector": "#w-island > use:nth-of-type(1)"
         }
       ]
@@ -106,17 +106,17 @@
       "audioZh": "assets/audio-l1/cave-zh.mp3",
       "instances": [
         {
-          "x": 0.12083,
-          "y": 0.5,
-          "w": 0.15833,
-          "h": 0.15556,
+          "x": 0.2275,
+          "y": 0.57556,
+          "w": 0.095,
+          "h": 0.09333,
           "selector": "#w-cave > use:nth-of-type(1)"
         },
         {
-          "x": 0.70375,
-          "y": 0.48556,
-          "w": 0.1425,
-          "h": 0.14,
+          "x": 0.16083,
+          "y": 0.79778,
+          "w": 0.095,
+          "h": 0.09333,
           "selector": "#w-cave > use:nth-of-type(2)"
         }
       ]
@@ -130,17 +130,17 @@
       "audioZh": "assets/audio-l1/bamboo-zh.mp3",
       "instances": [
         {
-          "x": 0.87354,
-          "y": 0.62722,
-          "w": 0.10292,
-          "h": 0.19,
+          "x": 0.90375,
+          "y": 0.63,
+          "w": 0.07583,
+          "h": 0.14,
           "selector": "#w-bamboo > use:nth-of-type(1)"
         },
         {
-          "x": 0.05667,
-          "y": 0.47556,
-          "w": 0.08667,
-          "h": 0.16,
+          "x": 0.00625,
+          "y": 0.72778,
+          "w": 0.05417,
+          "h": 0.1,
           "selector": "#w-bamboo > use:nth-of-type(2)"
         }
       ]
@@ -154,17 +154,17 @@
       "audioZh": "assets/audio-l1/leaf-zh.mp3",
       "instances": [
         {
-          "x": 0.34724,
-          "y": 0.35188,
-          "w": 0.13885,
-          "h": 0.18514,
+          "x": 0.30728,
+          "y": 0.4097,
+          "w": 0.08545,
+          "h": 0.11393,
           "selector": "#w-leaf > use:nth-of-type(1)"
         },
         {
-          "x": 0.53739,
-          "y": 0.33874,
-          "w": 0.12522,
-          "h": 0.16696,
+          "x": 0.51124,
+          "y": 0.39276,
+          "w": 0.07752,
+          "h": 0.10336,
           "selector": "#w-leaf > use:nth-of-type(2)"
         }
       ]
@@ -178,17 +178,17 @@
       "audioZh": "assets/audio-l1/plant-zh.mp3",
       "instances": [
         {
-          "x": 0.23542,
-          "y": 0.837,
-          "w": 0.09583,
-          "h": 0.14822,
+          "x": 0.04583,
+          "y": 0.866,
+          "w": 0.05833,
+          "h": 0.09022,
           "selector": "#w-plant > use:nth-of-type(1)"
         },
         {
-          "x": 0.68958,
-          "y": 0.84344,
-          "w": 0.0875,
-          "h": 0.13533,
+          "x": 0.77083,
+          "y": 0.87711,
+          "w": 0.05833,
+          "h": 0.09022,
           "selector": "#w-plant > use:nth-of-type(2)"
         }
       ]
@@ -202,10 +202,10 @@
       "audioZh": "assets/audio-l1/river-zh.mp3",
       "instances": [
         {
-          "x": 0.4375,
-          "y": 0.89222,
-          "w": 0.125,
-          "h": 0.1,
+          "x": 0.41667,
+          "y": 0.86667,
+          "w": 0.16667,
+          "h": 0.13333,
           "selector": "#w-river > use:nth-of-type(1)"
         }
       ]
@@ -219,10 +219,10 @@
       "audioZh": "assets/audio-l1/rock-zh.mp3",
       "instances": [
         {
-          "x": 0.09167,
-          "y": 0.9,
-          "w": 0.1,
-          "h": 0.08889,
+          "x": 0.23125,
+          "y": 0.90556,
+          "w": 0.0875,
+          "h": 0.07778,
           "selector": "#w-rock > use:nth-of-type(1)"
         }
       ]
@@ -236,10 +236,10 @@
       "audioZh": "assets/audio-l1/sky-zh.mp3",
       "instances": [
         {
-          "x": 0.76042,
-          "y": 0.2875,
-          "w": 0.1125,
-          "h": 0.09167,
+          "x": 0.80875,
+          "y": 0.28861,
+          "w": 0.0825,
+          "h": 0.06722,
           "selector": "#w-sky > use:nth-of-type(1)"
         }
       ]
@@ -253,10 +253,10 @@
       "audioZh": "assets/audio-l1/butterfly-zh.mp3",
       "instances": [
         {
-          "x": 0.28958,
-          "y": 0.21611,
-          "w": 0.0875,
-          "h": 0.10111,
+          "x": 0.39583,
+          "y": 0.30111,
+          "w": 0.075,
+          "h": 0.08667,
           "selector": "#w-butterfly > use:nth-of-type(1)"
         }
       ]
