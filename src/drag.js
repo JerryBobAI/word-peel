@@ -1,4 +1,5 @@
 import { unlock, playPeel, playSnap, playError } from './sfx.js';
+import { unlockAudio } from './audio.js';
 import { onPlaybackEnd } from './audio.js';
 
 export function attachDrag({ ui, onCollect, onWrong }) {
@@ -44,6 +45,7 @@ export function attachDrag({ ui, onCollect, onWrong }) {
     const index = Number(hotspot.dataset.index);
     event.preventDefault();
     unlock();
+    unlockAudio();
     playPeel();
 
     const grabRect = hotspot.getBoundingClientRect();
