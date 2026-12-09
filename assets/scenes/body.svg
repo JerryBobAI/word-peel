@@ -2,51 +2,61 @@
   <title>身体 · 单词贴贴</title>
   <defs>
     <clipPath id="frame"><rect x="2" y="2" width="1196" height="896" rx="32"/></clipPath>
-    <g id="sym-head"><circle cx="45" cy="45" r="30" fill="#f6c9a8" stroke="#3f4a52" stroke-width="3.4"/>
-      <path d="M15 42 Q14 10 45 10 Q76 10 75 42 Q66 26 45 26 Q24 26 15 42 Z" fill="#4a3b32" stroke="#3f4a52" stroke-width="2.8" stroke-linejoin="round"/>
-      <circle cx="35" cy="44" r="3.2" fill="#3f4a52"/>
-      <circle cx="55" cy="44" r="3.2" fill="#3f4a52"/>
-      <path d="M37 56 Q45 63 53 56" fill="none" stroke="#3f4a52" stroke-width="2.8" stroke-linecap="round"/>
-      <path d="M33 87 Q45 96 57 87" fill="#f6c9a8" stroke="#3f4a52" stroke-width="3"/></g>
-    <g id="sym-body"><rect x="42" y="4" width="16" height="16" rx="6" fill="#f6c9a8" stroke="#3f4a52" stroke-width="3"/>
-      <path d="M22 30 Q22 14 40 14 L60 14 Q78 14 78 30 L71 106 Q70 116 60 116 L40 116 Q30 116 29 106 Z" fill="#f6c9a8" stroke="#3f4a52" stroke-width="3.4" stroke-linejoin="round"/>
-      <circle cx="50" cy="88" r="2.4" fill="#e0a97f"/></g>
-    <g id="sym-arm"><path d="M14 27 L82 27" stroke="#3f4a52" stroke-width="24" stroke-linecap="round"/>
-      <path d="M14 27 L82 27" stroke="#f6c9a8" stroke-width="17" stroke-linecap="round"/>
-      <path d="M8 27 L26 27" stroke="#5f9fd6" stroke-width="22" stroke-linecap="round"/>
-      <circle cx="97" cy="27" r="14" fill="#f6c9a8" stroke="#3f4a52" stroke-width="3.2"/>
-      <path d="M92 20 Q96 14 104 17" fill="none" stroke="#3f4a52" stroke-width="2.4" stroke-linecap="round"/></g>
-    <g id="sym-leg"><path d="M34 10 L34 96" stroke="#3f4a52" stroke-width="21" stroke-linecap="round"/>
-      <path d="M34 10 L34 96" stroke="#f6c9a8" stroke-width="14" stroke-linecap="round"/>
-      <path d="M24 50 Q34 58 44 50" fill="none" stroke="#e0a97f" stroke-width="2.4"/>
-      <rect x="23" y="92" width="22" height="12" rx="3" fill="#ffffff" stroke="#3f4a52" stroke-width="2.6"/>
-      <path d="M20 104 L48 104 Q60 104 60 114 Q60 122 50 122 L20 122 Z" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3" stroke-linejoin="round"/>
-      <path d="M20 118 L54 118" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
-  </g>
-    <g id="sym-hand">
-      <rect x="30" y="42" width="56" height="54" rx="14" fill="#f6c9a8" stroke="#3f4a52" stroke-width="3.6"/>
-      <rect x="32" y="14" width="11" height="36" rx="5.5" fill="#f6c9a8" stroke="#3f4a52" stroke-width="3"/>
-      <rect x="47" y="8" width="11" height="42" rx="5.5" fill="#f6c9a8" stroke="#3f4a52" stroke-width="3"/>
-      <rect x="62" y="10" width="11" height="40" rx="5.5" fill="#f6c9a8" stroke="#3f4a52" stroke-width="3"/>
-      <rect x="77" y="18" width="11" height="32" rx="5.5" fill="#f6c9a8" stroke="#3f4a52" stroke-width="3"/>
-      <rect x="18" y="58" width="12" height="30" rx="6" fill="#f6c9a8" stroke="#3f4a52" stroke-width="3" transform="rotate(-35 24 73)"/>
-      <rect x="42" y="96" width="34" height="18" rx="7" fill="#f6c9a8" stroke="#3f4a52" stroke-width="3.4"/>
-      <path d="M44 84 Q58 90 72 84" fill="none" stroke="#e0a97f" stroke-width="2.8" stroke-linecap="round"/></g>
-    <g id="sym-foot">
-      <rect x="22" y="4" width="30" height="26" rx="9" fill="#f6c9a8" stroke="#3f4a52" stroke-width="3.2"/>
-      <path d="M14 42 Q14 26 34 26 Q48 26 56 36 L116 36 Q134 36 134 46 Q134 56 118 56 L30 56 Q14 56 14 44 Z" fill="#f6c9a8" stroke="#3f4a52" stroke-width="3.6" stroke-linejoin="round"/>
-      <path d="M96 40 L96 54 M108 40 L108 54 M120 40 L120 54" stroke="#e0a97f" stroke-width="2.6" stroke-linecap="round"/>
-      <path d="M20 30 Q24 36 30 38" fill="none" stroke="#e0a97f" stroke-width="2.4" stroke-linecap="round"/></g>
-    <g id="sym-eye">
-      <path d="M8 40 Q60 2 112 40 Q60 78 8 40 Z" fill="#ffffff" stroke="#3f4a52" stroke-width="4" stroke-linejoin="round"/>
-      <circle cx="60" cy="40" r="20" fill="#5f9fd6" stroke="#3f4a52" stroke-width="3"/>
-      <circle cx="60" cy="40" r="10" fill="#3f4a52"/>
-      <circle cx="54" cy="33" r="4" fill="#ffffff"/>
-      <path d="M22 24 Q38 12 56 10 M98 24 Q82 12 64 10" fill="none" stroke="#3f4a52" stroke-width="3" stroke-linecap="round"/></g>
-    <g id="sym-ear">
-      <path d="M34 114 Q20 98 20 64 Q20 12 52 12 Q82 12 82 50 Q82 76 64 86 Q52 92 50 104 Q48 116 38 116 Q32 116 34 106 Z" fill="#f6c9a8" stroke="#3f4a52" stroke-width="3.6" stroke-linejoin="round"/>
-      <path d="M50 26 Q34 30 34 52 Q34 70 48 76" fill="none" stroke="#e0a97f" stroke-width="4" stroke-linecap="round"/>
-      <path d="M58 40 Q52 46 52 56 Q52 64 60 66" fill="none" stroke="#e0a97f" stroke-width="3.4" stroke-linecap="round"/></g>
+    <g id="sym-head"><circle cx="60" cy="58" r="42" fill="#e9c9a2" stroke="#3f4a52" stroke-width="3.6"/>
+      <circle cx="60" cy="58" r="34" fill="none" stroke="#c99e72" stroke-width="2.4" stroke-dasharray="6 6"/>
+      <ellipse cx="60" cy="76" rx="21" ry="15" fill="#f7e3c6" stroke="#3f4a52" stroke-width="3"/>
+      <path d="M53 68 Q60 63 67 68 Q63 73 60 73 Q57 73 53 68 Z" fill="#3f4a52"/>
+      <path d="M60 73 L60 79 M60 79 Q54 84 49 79 M60 79 Q66 84 71 79" fill="none" stroke="#3f4a52" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="45" cy="47" r="6" fill="#3f4a52"/>
+      <circle cx="75" cy="47" r="6" fill="#3f4a52"/>
+      <circle cx="43" cy="45" r="1.9" fill="#ffffff"/>
+      <circle cx="73" cy="45" r="1.9" fill="#ffffff"/>
+      <circle cx="33" cy="61" r="4.4" fill="#f2b7b0" opacity="0.6"/>
+      <circle cx="87" cy="61" r="4.4" fill="#f2b7b0" opacity="0.6"/></g>
+    <g id="sym-body"><path d="M30 22 Q60 8 90 22 Q104 60 96 106 Q60 128 24 106 Q16 60 30 22 Z" fill="#e9c9a2" stroke="#3f4a52" stroke-width="3.6" stroke-linejoin="round"/>
+      <ellipse cx="60" cy="84" rx="24" ry="28" fill="#f7e3c6" stroke="#c99e72" stroke-width="2.4" stroke-dasharray="6 6"/>
+      <path d="M46 40 Q60 34 74 40" fill="none" stroke="#c99e72" stroke-width="2.4" stroke-dasharray="5 5"/></g>
+    <g id="sym-arm"><rect x="10" y="15" width="80" height="30" rx="15" fill="#e9c9a2" stroke="#3f4a52" stroke-width="3.4"/>
+      <path d="M20 30 L82 30" stroke="#c99e72" stroke-width="2.2" stroke-dasharray="5 5"/>
+      <circle cx="92" cy="30" r="17" fill="#e9c9a2" stroke="#3f4a52" stroke-width="3.4"/>
+      <ellipse cx="94" cy="31" rx="8.5" ry="7" fill="#f2b7b0"/>
+      <circle cx="88" cy="21" r="3" fill="#f2b7b0"/>
+      <circle cx="97" cy="20" r="3" fill="#f2b7b0"/>
+      <circle cx="104" cy="26" r="3" fill="#f2b7b0"/></g>
+    <g id="sym-leg"><rect x="24" y="10" width="32" height="86" rx="16" fill="#e9c9a2" stroke="#3f4a52" stroke-width="3.4"/>
+      <path d="M40 22 L40 88" stroke="#c99e72" stroke-width="2.2" stroke-dasharray="5 5"/>
+      <ellipse cx="40" cy="104" rx="26" ry="18" fill="#e9c9a2" stroke="#3f4a52" stroke-width="3.4"/>
+      <ellipse cx="40" cy="107" rx="12" ry="9" fill="#f2b7b0"/>
+      <circle cx="27" cy="95" r="3.4" fill="#f2b7b0"/>
+      <circle cx="40" cy="92" r="3.6" fill="#f2b7b0"/>
+      <circle cx="53" cy="95" r="3.4" fill="#f2b7b0"/></g>
+    <g id="sym-hand"><circle cx="33" cy="40" r="13" fill="#e9c9a2" stroke="#3f4a52" stroke-width="3.2"/>
+      <circle cx="55" cy="31" r="14" fill="#e9c9a2" stroke="#3f4a52" stroke-width="3.2"/>
+      <circle cx="77" cy="40" r="13" fill="#e9c9a2" stroke="#3f4a52" stroke-width="3.2"/>
+      <ellipse cx="55" cy="66" rx="30" ry="26" fill="#e9c9a2" stroke="#3f4a52" stroke-width="3.4"/>
+      <ellipse cx="55" cy="76" rx="15" ry="12" fill="#f2b7b0"/>
+      <circle cx="33" cy="42" r="4" fill="#f2b7b0"/>
+      <circle cx="55" cy="33" r="4.4" fill="#f2b7b0"/>
+      <circle cx="77" cy="42" r="4" fill="#f2b7b0"/></g>
+    <g id="sym-foot"><ellipse cx="55" cy="46" rx="24" ry="20" fill="#e9c9a2" stroke="#3f4a52" stroke-width="3.4"/>
+      <circle cx="28" cy="20" r="9" fill="#e9c9a2" stroke="#3f4a52" stroke-width="3"/>
+      <circle cx="45" cy="14" r="10" fill="#e9c9a2" stroke="#3f4a52" stroke-width="3"/>
+      <circle cx="64" cy="14" r="10" fill="#e9c9a2" stroke="#3f4a52" stroke-width="3"/>
+      <circle cx="81" cy="20" r="9" fill="#e9c9a2" stroke="#3f4a52" stroke-width="3"/>
+      <ellipse cx="55" cy="48" rx="14" ry="11" fill="#f2b7b0" stroke="#3f4a52" stroke-width="2.4"/>
+      <circle cx="29" cy="21" r="3.4" fill="#f2b7b0"/>
+      <circle cx="45" cy="15" r="3.6" fill="#f2b7b0"/>
+      <circle cx="64" cy="15" r="3.6" fill="#f2b7b0"/>
+      <circle cx="80" cy="21" r="3.4" fill="#f2b7b0"/></g>
+    <g id="sym-eye"><circle cx="36" cy="36" r="16" fill="#2f3a45" stroke="#3f4a52" stroke-width="3"/>
+      <circle cx="31" cy="31" r="2.2" fill="#ffffff"/>
+      <circle cx="84" cy="36" r="16" fill="#2f3a45" stroke="#3f4a52" stroke-width="3"/>
+      <circle cx="79" cy="31" r="2.2" fill="#ffffff"/>
+      <circle cx="36" cy="36" r="3.4" fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.7"/>
+      <circle cx="84" cy="36" r="3.4" fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.7"/>
+      <path d="M30 50 Q38 44 46 50 M78 50 Q86 44 94 50" fill="none" stroke="#c99e72" stroke-width="2" stroke-dasharray="3 4"/></g>
+    <g id="sym-ear"><path d="M18 24 Q46 6 72 20 Q80 52 62 80 Q40 96 26 70 Q12 46 18 24 Z" fill="#e9c9a2" stroke="#3f4a52" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M32 34 Q46 24 60 32 Q66 54 54 68 Q38 76 30 56 Q24 42 32 34 Z" fill="#f2b7b0" opacity="0.75" stroke="#c99e72" stroke-width="2.4" stroke-dasharray="5 5"/></g>
     <g id="sym-glasses"><circle cx="30" cy="22" r="18" fill="#dff1fa" fill-opacity="0.7" stroke="#3f4a52" stroke-width="4"/>
       <circle cx="70" cy="22" r="18" fill="#dff1fa" fill-opacity="0.7" stroke="#3f4a52" stroke-width="4"/>
       <path d="M48 22 L52 22" stroke="#3f4a52" stroke-width="4"/></g>
@@ -58,44 +68,79 @@
   </defs>
   <g clip-path="url(#frame)">
     
-    <rect width="1200" height="620" fill="#eef7f2"/>
-    <rect y="620" width="1200" height="280" fill="#d8e6df"/>
-    <rect y="604" width="1200" height="16" fill="#bfd6cb"/>
+    <rect width="1200" height="620" fill="#f6edda"/>
+    <rect y="620" width="1200" height="280" fill="#e3c9a4"/>
+    <rect y="604" width="1200" height="16" fill="#cfae82"/>
     
-    <path d="M0 650 Q600 610 1200 650" fill="none" stroke="#bfd6cb" stroke-width="4" opacity="0.5"/><g>
-           <rect x="300" y="100" width="600" height="460" rx="10" fill="#e2c9a2" stroke="#3f4a52" stroke-width="4"/>
-           <rect x="316" y="116" width="568" height="428" rx="6" fill="#dcece3"/>
-           <path d="M316 520 L884 520" stroke="#8a9aa0" stroke-width="3" opacity="0.3"/>
-         </g><g>
-           <rect x="962" y="140" width="176" height="292" rx="24" fill="#eef7f3" stroke="#8a9aa0" stroke-width="6"/>
-           <path d="M992 176 L1042 366" stroke="#ffffff" stroke-width="14" opacity="0.55" stroke-linecap="round"/>
-           <path d="M1024 178 L1062 322" stroke="#ffffff" stroke-width="7" opacity="0.45" stroke-linecap="round"/>
-           <path d="M1050 432 L1050 466" stroke="#8a9aa0" stroke-width="9" opacity="0.4"/>
-         </g><g>
-           <rect x="930" y="520" width="232" height="14" rx="6" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.2"/>
-           <rect x="946" y="534" width="14" height="74" fill="#8a6b4f"/>
-           <rect x="1132" y="534" width="14" height="74" fill="#8a6b4f"/>
-           <rect x="946" y="568" width="200" height="10" rx="4" fill="#c47a4e" opacity="0.9"/>
-         </g><g>
-           <rect x="60" y="520" width="210" height="14" rx="6" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.2"/>
-           <rect x="72" y="534" width="186" height="74" rx="6" fill="#e7c9a1" stroke="#3f4a52" stroke-width="3.2"/>
-           <path d="M165 538 L165 604" stroke="#8a6b4f" stroke-width="2.6"/>
-           <rect x="84" y="556" width="64" height="34" rx="5" fill="#a9dcf2" opacity="0.8"/>
-           <rect x="180" y="556" width="64" height="34" rx="5" fill="#f19a94" opacity="0.8"/>
-         </g><ellipse cx="600" cy="790" rx="460" ry="100" fill="#dcebe3" opacity="0.9"/>
-         <ellipse cx="600" cy="790" rx="400" ry="78" fill="none" stroke="#ffffff" stroke-width="6" stroke-dasharray="26 18" opacity="0.8"/>
+    <path d="M0 650 Q600 610 1200 650" fill="none" stroke="#cfae82" stroke-width="4" opacity="0.5"/><g>
+             <rect x="300" y="100" width="600" height="460" rx="10" fill="#e2c9a2" stroke="#3f4a52" stroke-width="4"/>
+             <rect x="316" y="116" width="568" height="428" rx="6" fill="#faf3e1"/>
+             <rect x="330" y="130" width="540" height="400" rx="5" fill="none" stroke="#8a9aa0" stroke-width="2.4" stroke-dasharray="10 8" opacity="0.28"/>
+           </g><g stroke="#8a9aa0" stroke-width="2.6" stroke-dasharray="7 7" opacity="0.4" fill="none">
+             <path d="M536 208 L558 216"/>
+             <path d="M664 208 L642 216"/>
+             <path d="M544 336 L558 336"/>
+             <path d="M656 336 L642 336"/>
+             <path d="M540 424 L572 398"/>
+             <path d="M660 424 L628 398"/>
+           </g><g fill="none" stroke="#8a9aa0" stroke-width="2.6" stroke-dasharray="8 7" opacity="0.35">
+             <rect x="332" y="428" width="160" height="112" rx="14"/>
+             <rect x="712" y="466" width="92" height="58" rx="12"/>
+           </g><g>
+             <rect x="508" y="518" width="34" height="20" rx="5" fill="#f19a94" stroke="#3f4a52" stroke-width="2.6"/>
+             <path d="M508 524 L542 524 M508 532 L542 532" stroke="#ffffff" stroke-width="2.6" opacity="0.7"/>
+             <path d="M552 536 Q600 510 646 534" fill="none" stroke="#8a9aa0" stroke-width="2.2" stroke-dasharray="4 4"/>
+           </g><g>
+             <rect x="962" y="140" width="176" height="292" rx="24" fill="#eef7f3" stroke="#8a9aa0" stroke-width="6"/>
+             <path d="M992 176 L1042 366" stroke="#ffffff" stroke-width="14" opacity="0.55" stroke-linecap="round"/>
+             <path d="M1024 178 L1062 322" stroke="#ffffff" stroke-width="7" opacity="0.45" stroke-linecap="round"/>
+             <path d="M1050 432 L1050 466" stroke="#8a9aa0" stroke-width="9" opacity="0.4"/>
+           </g><g>
+             <rect x="930" y="520" width="232" height="14" rx="6" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.2"/>
+             <rect x="946" y="534" width="14" height="74" fill="#8a6b4f"/>
+             <rect x="1132" y="534" width="14" height="74" fill="#8a6b4f"/>
+             <rect x="946" y="568" width="200" height="10" rx="4" fill="#c47a4e" opacity="0.9"/>
+           </g><g>
+             <rect x="60" y="520" width="210" height="14" rx="6" fill="#c47a4e" stroke="#3f4a52" stroke-width="3.2"/>
+             <rect x="72" y="534" width="186" height="74" rx="6" fill="#e7c9a1" stroke="#3f4a52" stroke-width="3.2"/>
+             <path d="M165 538 L165 604" stroke="#8a6b4f" stroke-width="2.6"/>
+             <rect x="84" y="556" width="64" height="34" rx="5" fill="#a9dcf2" opacity="0.8"/>
+             <rect x="180" y="556" width="64" height="34" rx="5" fill="#f19a94" opacity="0.8"/>
+           </g><ellipse cx="600" cy="790" rx="460" ry="100" fill="#e2ede6" opacity="0.9"/>
+           <g transform="translate(420 782) scale(0.9)" fill="#c3d8cd">
+        <ellipse cx="0" cy="8" rx="15" ry="12"/>
+        <circle cx="-16" cy="-7" r="6"/><circle cx="-5" cy="-14" r="6.5"/>
+        <circle cx="7" cy="-14" r="6.5"/><circle cx="17" cy="-6" r="6"/>
+      </g><g transform="translate(600 768) scale(1.05)" fill="#c3d8cd">
+        <ellipse cx="0" cy="8" rx="15" ry="12"/>
+        <circle cx="-16" cy="-7" r="6"/><circle cx="-5" cy="-14" r="6.5"/>
+        <circle cx="7" cy="-14" r="6.5"/><circle cx="17" cy="-6" r="6"/>
+      </g><g transform="translate(770 792) scale(0.85)" fill="#c3d8cd">
+        <ellipse cx="0" cy="8" rx="15" ry="12"/>
+        <circle cx="-16" cy="-7" r="6"/><circle cx="-5" cy="-14" r="6.5"/>
+        <circle cx="7" cy="-14" r="6.5"/><circle cx="17" cy="-6" r="6"/>
+      </g><g transform="translate(520 832) scale(0.7)" fill="#c3d8cd">
+        <ellipse cx="0" cy="8" rx="15" ry="12"/>
+        <circle cx="-16" cy="-7" r="6"/><circle cx="-5" cy="-14" r="6.5"/>
+        <circle cx="7" cy="-14" r="6.5"/><circle cx="17" cy="-6" r="6"/>
+      </g><g transform="translate(688 836) scale(0.75)" fill="#c3d8cd">
+        <ellipse cx="0" cy="8" rx="15" ry="12"/>
+        <circle cx="-16" cy="-7" r="6"/><circle cx="-5" cy="-14" r="6.5"/>
+        <circle cx="7" cy="-14" r="6.5"/><circle cx="17" cy="-6" r="6"/>
+      </g>
     
-    <g id="w-head"><use href="#sym-head" transform="translate(600 200) rotate(0) scale(1.1) translate(-45 -48)"/>
-      <use href="#sym-head" transform="translate(230 500) rotate(0) scale(0.45) translate(-45 -48)"/></g>
-    <g id="w-body"><use href="#sym-body" transform="translate(600 350) rotate(0) scale(1.1) translate(-50 -64)"/></g>
-    <g id="w-arm"><use href="#sym-arm" transform="translate(470 340) rotate(-10) scale(0.9) translate(-59 -27)"/>
-      <use href="#sym-arm" transform="translate(730 340) rotate(10) scale(0.9) translate(-59 -27)"/></g>
-    <g id="w-leg"><use href="#sym-leg" transform="translate(600 490) rotate(0) scale(0.9) translate(-37 -66)"/></g>
-    <g id="w-hand"><use href="#sym-hand" transform="translate(760 505) rotate(0) scale(0.5) translate(-60 -60)"/></g>
-    <g id="w-foot"><use href="#sym-foot" transform="translate(840 510) rotate(0) scale(0.5) translate(-70 -40)"/></g>
-    <g id="w-eye"><use href="#sym-eye" transform="translate(360 500) rotate(0) scale(0.55) translate(-60 -40)"/></g>
-    <g id="w-ear"><use href="#sym-ear" transform="translate(440 505) rotate(0) scale(0.5) translate(-45 -60)"/></g>
-    <g id="w-glasses"><use href="#sym-glasses" transform="translate(690 455) rotate(0) scale(0.45) translate(-50 -22)"/>
+    <g id="w-head"><use href="#sym-head" transform="translate(600 220) rotate(0) scale(1) translate(-60 -55)"/></g>
+    <g id="w-body"><use href="#sym-body" transform="translate(600 355) rotate(0) scale(1) translate(-60 -70)"/></g>
+    <g id="w-arm"><use href="#sym-arm" transform="translate(480 340) rotate(12) scale(0.85) translate(-60 -30)"/>
+      <use href="#sym-arm" transform="translate(720 340) rotate(-12) scale(0.85) translate(-60 -30)"/></g>
+    <g id="w-leg"><use href="#sym-leg" transform="translate(535 482) rotate(0) scale(0.8) translate(-40 -65)"/>
+      <use href="#sym-leg" transform="translate(665 482) rotate(0) scale(0.8) translate(-40 -65)"/></g>
+    <g id="w-hand"><use href="#sym-hand" transform="translate(450 510) rotate(0) scale(0.65) translate(-55 -50)"/></g>
+    <g id="w-foot"><use href="#sym-foot" transform="translate(372 462) rotate(0) scale(0.7) translate(-55 -40)"/></g>
+    <g id="w-eye"><use href="#sym-eye" transform="translate(755 495) rotate(0) scale(0.6) translate(-60 -35)"/></g>
+    <g id="w-ear"><use href="#sym-ear" transform="translate(490 210) rotate(-10) scale(0.9) translate(-45 -48)"/>
+      <use href="#sym-ear" transform="translate(710 210) rotate(10) scale(0.9) translate(-45 -48)"/></g>
+    <g id="w-glasses"><use href="#sym-glasses" transform="translate(830 290) rotate(0) scale(0.5) translate(-50 -22)"/>
       <use href="#sym-glasses" transform="translate(1000 509) rotate(0) scale(0.5) translate(-50 -22)"/></g>
     <g id="w-cap"><use href="#sym-cap" transform="translate(1095 500) rotate(0) scale(0.5) translate(-60 -38)"/>
       <use href="#sym-cap" transform="translate(150 501) rotate(0) scale(0.5) translate(-60 -38)"/></g>

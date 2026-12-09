@@ -2,7 +2,7 @@ import { C } from './palette.mjs';
 
 const ink = C.ink;
 
-// 统一骨架：90 × 170，站立正面，手脚圆润，表情温和
+// 骨架：成人 90×170（头身比约 1:5），儿童 80×140（头更大、四肢更短）
 function person({
   shirt = C.blue,
   pants = '#4a5560',
@@ -13,115 +13,166 @@ function person({
   coat = null,
   extra = '',
   back = '',
+  child: isChild = false,
 } = {}) {
-  const face = `
-    <circle cx="45" cy="37" r="20" fill="${skin}" stroke="${ink}" stroke-width="3.4"/>
-    <circle cx="38" cy="36" r="2.4" fill="${ink}"/>
-    <circle cx="52" cy="36" r="2.4" fill="${ink}"/>
-    <path d="M39 45 Q45 50 51 45" fill="none" stroke="${ink}" stroke-width="2.6" stroke-linecap="round"/>
-    <circle cx="29" cy="40" r="2" fill="${C.redSoft}" opacity="0.7"/>
-    <circle cx="61" cy="40" r="2" fill="${C.redSoft}" opacity="0.7"/>`;
+  const g = isChild
+    ? { hx: 40, hy: 31, hr: 19, neckY: 47,
+        tx: 22, ty: 53, tw: 36, th: 38, rx: 12,
+        armFromY: 60, handX: 18, handY: 89, handR: 5.5,
+        legX1: 34, legX2: 46, legFromY: 93, legToY: 123,
+        skirtTop: 86, skirtBottom: 118, skirtOut: 16,
+        dressLegTop: 116, footY: 127, shoeRx: 9, shoeRy: 5,
+        coatBottom: 104 }
+    : { hx: 45, hy: 30, hr: 17, neckY: 45,
+        tx: 22, ty: 49, tw: 46, th: 56, rx: 14,
+        armFromY: 58, handX: 17, handY: 99, handR: 6,
+        legX1: 34, legX2: 56, legFromY: 104, legToY: 144,
+        skirtTop: 90, skirtBottom: 130, skirtOut: 14,
+        dressLegTop: 128, footY: 148, shoeRx: 10, shoeRy: 5.5,
+        coatBottom: 120 };
+  const { hx, hy, hr } = g;
 
+  const face = `
+    <circle cx="${hx}" cy="${hy}" r="${hr}" fill="${skin}" stroke="${ink}" stroke-width="3.2"/>
+    <circle cx="${hx - 7}" cy="${hy - 1}" r="2.1" fill="${ink}"/>
+    <circle cx="${hx + 7}" cy="${hy - 1}" r="2.1" fill="${ink}"/>
+    <path d="M${hx - 5.5} ${hy + 8} Q${hx} ${hy + 12.5} ${hx + 5.5} ${hy + 8}" fill="none" stroke="${ink}" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="${hx - 14}" cy="${hy + 3}" r="1.9" fill="${C.redSoft}" opacity="0.7"/>
+    <circle cx="${hx + 14}" cy="${hy + 3}" r="1.9" fill="${C.redSoft}" opacity="0.7"/>`;
+
+  const hairColor = style.startsWith('grey') ? C.hairGrey : hair;
+  const kind = style.startsWith('grey') ? (style === 'grey' ? 'short' : style.slice(4)) : style;
+  const shortHair = `M${hx - hr} ${hy} Q${hx - hr - 1} ${hy - hr - 4} ${hx} ${hy - hr - 4} Q${hx + hr + 1} ${hy - hr - 4} ${hx + hr} ${hy} Q${hx + hr * 0.62} ${hy - hr * 0.62} ${hx} ${hy - hr * 0.62} Q${hx - hr * 0.62} ${hy - hr * 0.62} ${hx - hr} ${hy} Z`;
   const hairArt = {
-    short: `<path d="M25 36 Q24 13 45 13 Q66 13 65 36 Q58 24 45 24 Q32 24 25 36 Z" fill="${hair}" stroke="${ink}" stroke-width="2.6" stroke-linejoin="round"/>`,
-    bob: `<path d="M23 48 Q19 12 45 12 Q71 12 67 48 L62 30 Q55 21 45 21 Q35 21 28 30 Z" fill="${hair}" stroke="${ink}" stroke-width="2.6" stroke-linejoin="round"/>`,
-    pony: `<path d="M25 36 Q24 13 45 13 Q66 13 65 36 Q58 24 45 24 Q32 24 25 36 Z" fill="${hair}" stroke="${ink}" stroke-width="2.6" stroke-linejoin="round"/>
-      <path d="M63 26 Q76 34 72 52 Q70 60 66 56" fill="none" stroke="${hair}" stroke-width="8" stroke-linecap="round"/>`,
-    bun: `<path d="M25 36 Q24 13 45 13 Q66 13 65 36 Q58 24 45 24 Q32 24 25 36 Z" fill="${hair}" stroke="${ink}" stroke-width="2.6" stroke-linejoin="round"/>
-      <circle cx="45" cy="9" r="8" fill="${hair}" stroke="${ink}" stroke-width="2.4"/>`,
-    grey: `<path d="M25 36 Q24 14 45 14 Q66 14 65 36 Q58 25 45 25 Q32 25 25 36 Z" fill="${C.hairGrey}" stroke="${ink}" stroke-width="2.6" stroke-linejoin="round"/>`,
+    short: `<path d="${shortHair}" fill="${hairColor}" stroke="${ink}" stroke-width="2.4" stroke-linejoin="round"/>`,
+    bob: `<path d="M${hx - hr - 1} ${hy + hr * 0.55} Q${hx - hr - 3} ${hy - hr - 6} ${hx} ${hy - hr - 6} Q${hx + hr + 3} ${hy - hr - 6} ${hx + hr + 1} ${hy + hr * 0.55} L${hx + hr * 0.82} ${hy} Q${hx + hr * 0.45} ${hy - hr * 0.65} ${hx} ${hy - hr * 0.65} Q${hx - hr * 0.45} ${hy - hr * 0.65} ${hx - hr * 0.82} ${hy} Z" fill="${hairColor}" stroke="${ink}" stroke-width="2.4" stroke-linejoin="round"/>`,
+    pony: `<path d="${shortHair}" fill="${hairColor}" stroke="${ink}" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M${hx + hr - 1} ${hy - 4} Q${hx + hr + 8} ${hy + 5} ${hx + hr + 4} ${hy + 17} Q${hx + hr + 2} ${hy + 23} ${hx + hr - 2} ${hy + 19}" fill="none" stroke="${hairColor}" stroke-width="7" stroke-linecap="round"/>`,
+    bun: `<path d="${shortHair}" fill="${hairColor}" stroke="${ink}" stroke-width="2.4" stroke-linejoin="round"/>
+      <circle cx="${hx}" cy="${hy - hr - 4}" r="6.5" fill="${hairColor}" stroke="${ink}" stroke-width="2.2"/>`,
     none: '',
-  }[style] ?? '';
+  }[kind] ?? '';
+
+  const neck = `<rect x="${hx - 4}" y="${g.neckY - 1}" width="8" height="7" rx="3" fill="${skin}" stroke="${ink}" stroke-width="2.4"/>`;
 
   const torso = dress
-    ? `<path d="M27 58 L63 58 L66 96 L24 96 Z" fill="${shirt}" stroke="${ink}" stroke-width="3.4" stroke-linejoin="round"/>
-       <path d="M26 95 L64 95 L72 136 L18 136 Z" fill="${shirt}" stroke="${ink}" stroke-width="3.4" stroke-linejoin="round"/>`
-    : `<rect x="27" y="58" width="36" height="52" rx="13" fill="${shirt}" stroke="${ink}" stroke-width="3.4"/>`;
+    ? `<path d="M${g.tx + 4} ${g.ty} L${g.tx + g.tw - 4} ${g.ty} L${g.tx + g.tw + 1} ${g.skirtTop} L${g.tx - 1} ${g.skirtTop} Z" fill="${shirt}" stroke="${ink}" stroke-width="3.2" stroke-linejoin="round"/>
+       <path d="M${g.tx - 1} ${g.skirtTop - 1} L${g.tx + g.tw + 1} ${g.skirtTop - 1} L${(isChild ? 80 : 90) - g.skirtOut} ${g.skirtBottom} L${g.skirtOut} ${g.skirtBottom} Z" fill="${shirt}" stroke="${ink}" stroke-width="3.2" stroke-linejoin="round"/>`
+    : `<rect x="${g.tx}" y="${g.ty}" width="${g.tw}" height="${g.th}" rx="${g.rx}" fill="${shirt}" stroke="${ink}" stroke-width="3.2"/>`;
 
   const legs = dress
-    ? `<rect x="31" y="134" width="10" height="24" rx="5" fill="${skin}" stroke="${ink}" stroke-width="2.6"/>
-       <rect x="49" y="134" width="10" height="24" rx="5" fill="${skin}" stroke="${ink}" stroke-width="2.6"/>
-       <ellipse cx="34" cy="160" rx="10" ry="6" fill="${ink}"/>
-       <ellipse cx="56" cy="160" rx="10" ry="6" fill="${ink}"/>`
-    : `<path d="M32 105 L31 154" stroke="${ink}" stroke-width="13" stroke-linecap="round"/>
-       <path d="M58 105 L59 154" stroke="${ink}" stroke-width="13" stroke-linecap="round"/>
-       <path d="M32 105 L31 151" stroke="${pants}" stroke-width="8.5" stroke-linecap="round"/>
-       <path d="M58 105 L59 151" stroke="${pants}" stroke-width="8.5" stroke-linecap="round"/>
-       <ellipse cx="31" cy="156" rx="11" ry="6" fill="${ink}"/>
-       <ellipse cx="59" cy="156" rx="11" ry="6" fill="${ink}"/>`;
+    ? `<rect x="${g.legX1 - 4.5}" y="${g.dressLegTop}" width="9" height="${g.footY - g.dressLegTop - 2}" rx="4.5" fill="${skin}" stroke="${ink}" stroke-width="2.4"/>
+       <rect x="${g.legX2 - 4.5}" y="${g.dressLegTop}" width="9" height="${g.footY - g.dressLegTop - 2}" rx="4.5" fill="${skin}" stroke="${ink}" stroke-width="2.4"/>
+       <ellipse cx="${g.legX1 - 1}" cy="${g.footY}" rx="${g.shoeRx}" ry="${g.shoeRy}" fill="${ink}"/>
+       <ellipse cx="${g.legX2 + 1}" cy="${g.footY}" rx="${g.shoeRx}" ry="${g.shoeRy}" fill="${ink}"/>`
+    : `<path d="M${g.legX1} ${g.legFromY} L${g.legX1 - 1} ${g.legToY}" stroke="${ink}" stroke-width="13" stroke-linecap="round"/>
+       <path d="M${g.legX2} ${g.legFromY} L${g.legX2 + 1} ${g.legToY}" stroke="${ink}" stroke-width="13" stroke-linecap="round"/>
+       <path d="M${g.legX1} ${g.legFromY} L${g.legX1 - 1} ${g.legToY - 2}" stroke="${pants}" stroke-width="8.5" stroke-linecap="round"/>
+       <path d="M${g.legX2} ${g.legFromY} L${g.legX2 + 1} ${g.legToY - 2}" stroke="${pants}" stroke-width="8.5" stroke-linecap="round"/>
+       <ellipse cx="${g.legX1 - 1}" cy="${g.footY}" rx="${g.shoeRx}" ry="${g.shoeRy}" fill="${ink}"/>
+       <ellipse cx="${g.legX2 + 1}" cy="${g.footY}" rx="${g.shoeRx}" ry="${g.shoeRy}" fill="${ink}"/>`;
 
-  const arms = `
-    <path d="M30 66 Q16 84 18 105" fill="none" stroke="${ink}" stroke-width="13" stroke-linecap="round"/>
-    <path d="M60 66 Q74 84 72 105" fill="none" stroke="${ink}" stroke-width="13" stroke-linecap="round"/>
-    <path d="M30 66 Q16 84 18 103" fill="none" stroke="${shirt}" stroke-width="8.5" stroke-linecap="round"/>
-    <path d="M60 66 Q74 84 72 103" fill="none" stroke="${shirt}" stroke-width="8.5" stroke-linecap="round"/>
-    <circle cx="18" cy="107" r="6.5" fill="${skin}" stroke="${ink}" stroke-width="2.6"/>
-    <circle cx="72" cy="107" r="6.5" fill="${skin}" stroke="${ink}" stroke-width="2.6"/>`;
+  const armStroke = side => {
+    const x1 = g.hx + side * (g.tw / 2 - 4);
+    const x2 = g.hx + side * (g.hx - g.handX);
+    const cx = x2 + side * 3;
+    return `<path d="M${x1} ${g.armFromY} Q${cx} ${g.armFromY + 21} ${x2} ${g.handY - 3}" fill="none" stroke="${ink}" stroke-width="12" stroke-linecap="round"/>
+      <path d="M${x1} ${g.armFromY} Q${cx} ${g.armFromY + 21} ${x2} ${g.handY - 5}" fill="none" stroke="${shirt}" stroke-width="7.5" stroke-linecap="round"/>
+      <circle cx="${x2}" cy="${g.handY}" r="${g.handR}" fill="${skin}" stroke="${ink}" stroke-width="2.4"/>`;
+  };
+  const arms = armStroke(-1) + armStroke(1);
 
   const coatArt = coat
-    ? `<path d="M27 58 L30 122 L45 130 L60 122 L63 58 L52 64 L45 74 L38 64 Z" fill="${coat}" stroke="${ink}" stroke-width="3" stroke-linejoin="round"/>`
+    ? `<path d="M${g.tx + 4} ${g.ty} L${g.tx + 7} ${g.coatBottom - 6} L${g.hx} ${g.coatBottom} L${g.tx + g.tw - 7} ${g.coatBottom - 6} L${g.tx + g.tw - 4} ${g.ty} L${g.hx + 8} ${g.ty + 8} L${g.hx} ${g.ty + 19} L${g.hx - 8} ${g.ty + 8} Z" fill="${coat}" stroke="${ink}" stroke-width="3" stroke-linejoin="round"/>`
     : '';
 
-  return `${back}${legs}${torso}${coatArt}${arms}${face}${hairArt}${extra}`;
+  return `${back}${neck}${legs}${torso}${coatArt}${arms}${face}${hairArt}${extra}`;
 }
 
-// 单人：通用参数 → 90 × 170 画布
+// 成人：90 × 170
 const man = opt => ({ w: 90, h: 170, art: person(opt) });
+// 儿童：80 × 140
+const child = opt => ({ w: 80, h: 140, art: person({ ...opt, child: true }) });
 
-// 老人：灰发 + 拐杖 / 眼镜
+// 老人：灰发 + 拐杖 + 眼镜
 const elder = (opt = {}) => man({
   hair: C.hairGrey,
   style: 'grey',
-  extra: `<path d="M79 96 L79 150 Q79 158 71 158" fill="none" stroke="${C.brownDark}" stroke-width="5" stroke-linecap="round"/>
-    <circle cx="38" cy="36" r="7" fill="none" stroke="${ink}" stroke-width="2"/>
-    <circle cx="52" cy="36" r="7" fill="none" stroke="${ink}" stroke-width="2"/>
-    <path d="M45 36 L45 36" stroke="${ink}" stroke-width="2"/>`,
+  extra: `<path d="M78 92 L78 146 Q78 154 70 154" fill="none" stroke="${C.brownDark}" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="38" cy="29" r="6.5" fill="none" stroke="${ink}" stroke-width="2"/>
+    <circle cx="52" cy="29" r="6.5" fill="none" stroke="${ink}" stroke-width="2"/>
+    <path d="M44 29 L46 29" stroke="${ink}" stroke-width="1.8"/>`,
   ...opt,
 });
 
 export const PEOPLE = {
   // —— 校园人物 ——
-  boy: man({ shirt: C.blue, pants: '#4a5560', style: 'short' }),
-  girl: man({ shirt: C.redSoft, pants: C.blue, style: 'pony', dress: true }),
-  student: man({
+  boy: child({ shirt: C.blue, pants: '#4a5560', style: 'short' }),
+  girl: child({ shirt: C.redSoft, pants: C.blue, style: 'pony', dress: true }),
+  student: child({
     shirt: C.greenDark,
     pants: '#4a5560',
     style: 'short',
-    back: `<rect x="16" y="60" width="12" height="40" rx="6" fill="${C.orange}" stroke="${ink}" stroke-width="2.8"/>`,
-    extra: `<rect x="52" y="86" width="24" height="16" rx="2.5" fill="${C.bluePale}" stroke="${ink}" stroke-width="2.4" transform="rotate(-8 64 94)"/>`,
+    back: `<rect x="13" y="58" width="11" height="34" rx="5.5" fill="${C.orange}" stroke="${ink}" stroke-width="2.6"/>`,
+    extra: `<rect x="50" y="84" width="23" height="15" rx="2.5" fill="${C.bluePale}" stroke="${ink}" stroke-width="2.4" transform="rotate(-8 61 91)"/>`,
   }),
-  pupil: man({ shirt: C.yellow, pants: C.teal, style: 'bob' }),
-  kid: man({
+  pupil: child({ shirt: C.yellow, pants: C.teal, style: 'bob' }),
+  kid: child({
     shirt: C.orange,
     pants: C.greenDark,
     style: 'short',
-    extra: `<path d="M26 18 Q45 4 64 18 L66 23 L24 23 Z" fill="${C.red}" stroke="${ink}" stroke-width="2.6" stroke-linejoin="round"/>
-      <path d="M24 22 Q12 23 9 29 Q17 33 26 28 Z" fill="${C.red}" stroke="${ink}" stroke-width="2.4" stroke-linejoin="round"/>
-      <circle cx="45" cy="10" r="3.4" fill="${C.yellow}" stroke="${ink}" stroke-width="1.8"/>`,
+    extra: `<path d="M20 19 Q40 5 60 19 L62 24 L18 24 Z" fill="${C.red}" stroke="${ink}" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M18 23 Q6 24 3 30 Q11 34 20 29 Z" fill="${C.red}" stroke="${ink}" stroke-width="2.4" stroke-linejoin="round"/>
+      <circle cx="40" cy="10" r="3.2" fill="${C.yellow}" stroke="${ink}" stroke-width="1.8"/>`,
   }),
-  cousin: man({ shirt: C.orange, pants: C.greenDark, style: 'short', dress: true }),
+  cousin: child({ shirt: C.yellow, pants: C.greenDark, style: 'short' }),
   children: {
     w: 250,
-    h: 160,
+    h: 156,
     art: [
-      [10, person({ shirt: C.blue, style: 'short', pants: '#4a5560' })].join(''),
-      `<g transform="translate(86 14) scale(0.92)">${person({ shirt: C.redSoft, style: 'pony', dress: true })}</g>`,
-      `<g transform="translate(160 22) scale(0.82)">${person({ shirt: C.yellow, style: 'bob', pants: C.teal })}</g>`,
+      `<g transform="translate(0 16)">${person({ shirt: C.blue, style: 'short', pants: '#4a5560', child: true })}</g>`,
+      `<g transform="translate(85 8)">${person({ shirt: C.redSoft, style: 'pony', dress: true, child: true })}</g>`,
+      `<g transform="translate(170 0)">${person({ shirt: C.yellow, style: 'bob', pants: C.teal, child: true })}</g>`,
     ].join(''),
   },
 
   // —— 家庭 ——
-  father: man({ shirt: C.blue, pants: '#3f4a55', style: 'short' }),
+  father: man({
+    shirt: C.blue,
+    pants: '#3f4a55',
+    style: 'short',
+    extra: `<path d="M38 33.5 Q45 37.5 52 33.5" fill="none" stroke="${C.brownDark}" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M44 52 L40 60 L45 88 L50 60 Z" fill="${C.red}" stroke="${ink}" stroke-width="2" stroke-linejoin="round"/>`,
+  }),
   mother: man({ shirt: C.redSoft, pants: C.lilac, style: 'bob', dress: true }),
-  grandmother: elder({ shirt: C.lilac, dress: true }),
+  grandmother: elder({ shirt: C.lilac, dress: true, style: 'greyBun' }),
   grandfather: elder({ shirt: C.teal, pants: '#56606a' }),
-  uncle: man({ shirt: C.green, pants: C.brown, style: 'short' }),
-  aunt: man({ shirt: C.orange, pants: C.teal, style: 'bun', dress: true }),
+  uncle: man({
+    shirt: C.green,
+    pants: C.brown,
+    style: 'short',
+    extra: `<path d="M29 16 Q31 6 45 6 Q59 6 61 16 L61 19 L29 19 Z" fill="${C.brown}" stroke="${ink}" stroke-width="2.4"/>
+      <path d="M61 17 L73 19 Q73 23 65 23 L61 21 Z" fill="${C.brown}" stroke="${ink}" stroke-width="2.2"/>`,
+  }),
+  aunt: man({
+    shirt: C.orange,
+    pants: C.teal,
+    style: 'bun',
+    dress: true,
+    extra: `<circle cx="26" cy="37" r="2.2" fill="${C.yellow}" stroke="${ink}" stroke-width="1.4"/>
+      <circle cx="64" cy="37" r="2.2" fill="${C.yellow}" stroke="${ink}" stroke-width="1.4"/>`,
+  }),
   parents: {
     w: 190,
     h: 170,
-    art: `<g transform="translate(0 0)">${person({ shirt: C.blue, pants: '#3f4a55', style: 'short' })}</g>
-      <g transform="translate(100 8)">${person({ shirt: C.redSoft, pants: C.lilac, style: 'bob', dress: true })}</g>`,
+    art: `<g transform="translate(0 0)">${person({
+      shirt: C.blue,
+      pants: '#3f4a55',
+      style: 'short',
+      extra: `<path d="M38 33.5 Q45 37.5 52 33.5" fill="none" stroke="${C.brownDark}" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M44 52 L40 60 L45 88 L50 60 Z" fill="${C.red}" stroke="${ink}" stroke-width="2" stroke-linejoin="round"/>`,
+    })}</g>
+      <g transform="translate(100 0)">${person({ shirt: C.redSoft, pants: C.lilac, style: 'bob', dress: true })}</g>`,
   },
 
   // —— 职业 ——
@@ -137,8 +188,8 @@ export const PEOPLE = {
     shirt: C.bluePale,
     dress: true,
     style: 'bun',
-    extra: `<rect x="34" y="8" width="22" height="8" rx="3" fill="${C.white}" stroke="${ink}" stroke-width="2.2"/>
-      <path d="M45 10 L45 14 M43 12 L47 12" stroke="${C.red}" stroke-width="1.8"/>`,
+    extra: `<rect x="33" y="10" width="24" height="8" rx="3" fill="${C.white}" stroke="${ink}" stroke-width="2.2"/>
+      <path d="M45 12 L45 16 M43 14 L47 14" stroke="${C.red}" stroke-width="1.8"/>`,
   }),
   cook: man({
     shirt: C.white,
@@ -192,44 +243,99 @@ export const PEOPLE = {
   }),
 };
 
-// —— 身体部件 ——
+// —— 身体部件（毛绒宠物玩偶的拼装零件）——
+const plush = '#e9c9a2';
+const plushLight = '#f7e3c6';
+const plushPink = '#f2b7b0';
+const stitch = '#c99e72';
+
 export const BODY = {
   head: {
+    w: 120,
+    h: 110,
+    art: `<circle cx="60" cy="58" r="42" fill="${plush}" stroke="${ink}" stroke-width="3.6"/>
+      <circle cx="60" cy="58" r="34" fill="none" stroke="${stitch}" stroke-width="2.4" stroke-dasharray="6 6"/>
+      <ellipse cx="60" cy="76" rx="21" ry="15" fill="${plushLight}" stroke="${ink}" stroke-width="3"/>
+      <path d="M53 68 Q60 63 67 68 Q63 73 60 73 Q57 73 53 68 Z" fill="${ink}"/>
+      <path d="M60 73 L60 79 M60 79 Q54 84 49 79 M60 79 Q66 84 71 79" fill="none" stroke="${ink}" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="45" cy="47" r="6" fill="${ink}"/>
+      <circle cx="75" cy="47" r="6" fill="${ink}"/>
+      <circle cx="43" cy="45" r="1.9" fill="${C.white}"/>
+      <circle cx="73" cy="45" r="1.9" fill="${C.white}"/>
+      <circle cx="33" cy="61" r="4.4" fill="${plushPink}" opacity="0.6"/>
+      <circle cx="87" cy="61" r="4.4" fill="${plushPink}" opacity="0.6"/>`,
+  },
+  ear: {
     w: 90,
     h: 96,
-    art: `<circle cx="45" cy="45" r="30" fill="${C.skin}" stroke="${ink}" stroke-width="3.4"/>
-      <path d="M15 42 Q14 10 45 10 Q76 10 75 42 Q66 26 45 26 Q24 26 15 42 Z" fill="${C.hair}" stroke="${ink}" stroke-width="2.8" stroke-linejoin="round"/>
-      <circle cx="35" cy="44" r="3.2" fill="${ink}"/>
-      <circle cx="55" cy="44" r="3.2" fill="${ink}"/>
-      <path d="M37 56 Q45 63 53 56" fill="none" stroke="${ink}" stroke-width="2.8" stroke-linecap="round"/>
-      <path d="M33 87 Q45 96 57 87" fill="${C.skin}" stroke="${ink}" stroke-width="3"/>`,
-  },
-  arm: {
-    w: 118,
-    h: 54,
-    art: `<path d="M14 27 L82 27" stroke="${ink}" stroke-width="24" stroke-linecap="round"/>
-      <path d="M14 27 L82 27" stroke="${C.skin}" stroke-width="17" stroke-linecap="round"/>
-      <path d="M8 27 L26 27" stroke="${C.blue}" stroke-width="22" stroke-linecap="round"/>
-      <circle cx="97" cy="27" r="14" fill="${C.skin}" stroke="${ink}" stroke-width="3.2"/>
-      <path d="M92 20 Q96 14 104 17" fill="none" stroke="${ink}" stroke-width="2.4" stroke-linecap="round"/>`,
-  },
-  leg: {
-    w: 74,
-    h: 132,
-    art: `<path d="M34 10 L34 96" stroke="${ink}" stroke-width="21" stroke-linecap="round"/>
-      <path d="M34 10 L34 96" stroke="${C.skin}" stroke-width="14" stroke-linecap="round"/>
-      <path d="M24 50 Q34 58 44 50" fill="none" stroke="${C.skinDark}" stroke-width="2.4"/>
-      <rect x="23" y="92" width="22" height="12" rx="3" fill="${C.white}" stroke="${ink}" stroke-width="2.6"/>
-      <path d="M20 104 L48 104 Q60 104 60 114 Q60 122 50 122 L20 122 Z" fill="${C.blue}" stroke="${ink}" stroke-width="3" stroke-linejoin="round"/>
-      <path d="M20 118 L54 118" stroke="${C.white}" stroke-width="4" stroke-linecap="round"/>
-  `,
+    art: `<path d="M18 24 Q46 6 72 20 Q80 52 62 80 Q40 96 26 70 Q12 46 18 24 Z" fill="${plush}" stroke="${ink}" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M32 34 Q46 24 60 32 Q66 54 54 68 Q38 76 30 56 Q24 42 32 34 Z" fill="${plushPink}" opacity="0.75" stroke="${stitch}" stroke-width="2.4" stroke-dasharray="5 5"/>`,
   },
   body: {
-    w: 100,
-    h: 128,
-    art: `<rect x="42" y="4" width="16" height="16" rx="6" fill="${C.skin}" stroke="${ink}" stroke-width="3"/>
-      <path d="M22 30 Q22 14 40 14 L60 14 Q78 14 78 30 L71 106 Q70 116 60 116 L40 116 Q30 116 29 106 Z" fill="${C.skin}" stroke="${ink}" stroke-width="3.4" stroke-linejoin="round"/>
-      <circle cx="50" cy="88" r="2.4" fill="${C.skinDark}"/>`,
+    w: 120,
+    h: 140,
+    art: `<path d="M30 22 Q60 8 90 22 Q104 60 96 106 Q60 128 24 106 Q16 60 30 22 Z" fill="${plush}" stroke="${ink}" stroke-width="3.6" stroke-linejoin="round"/>
+      <ellipse cx="60" cy="84" rx="24" ry="28" fill="${plushLight}" stroke="${stitch}" stroke-width="2.4" stroke-dasharray="6 6"/>
+      <path d="M46 40 Q60 34 74 40" fill="none" stroke="${stitch}" stroke-width="2.4" stroke-dasharray="5 5"/>`,
+  },
+  arm: {
+    w: 120,
+    h: 60,
+    art: `<rect x="10" y="15" width="80" height="30" rx="15" fill="${plush}" stroke="${ink}" stroke-width="3.4"/>
+      <path d="M20 30 L82 30" stroke="${stitch}" stroke-width="2.2" stroke-dasharray="5 5"/>
+      <circle cx="92" cy="30" r="17" fill="${plush}" stroke="${ink}" stroke-width="3.4"/>
+      <ellipse cx="94" cy="31" rx="8.5" ry="7" fill="${plushPink}"/>
+      <circle cx="88" cy="21" r="3" fill="${plushPink}"/>
+      <circle cx="97" cy="20" r="3" fill="${plushPink}"/>
+      <circle cx="104" cy="26" r="3" fill="${plushPink}"/>`,
+  },
+  leg: {
+    w: 80,
+    h: 130,
+    art: `<rect x="24" y="10" width="32" height="86" rx="16" fill="${plush}" stroke="${ink}" stroke-width="3.4"/>
+      <path d="M40 22 L40 88" stroke="${stitch}" stroke-width="2.2" stroke-dasharray="5 5"/>
+      <ellipse cx="40" cy="104" rx="26" ry="18" fill="${plush}" stroke="${ink}" stroke-width="3.4"/>
+      <ellipse cx="40" cy="107" rx="12" ry="9" fill="${plushPink}"/>
+      <circle cx="27" cy="95" r="3.4" fill="${plushPink}"/>
+      <circle cx="40" cy="92" r="3.6" fill="${plushPink}"/>
+      <circle cx="53" cy="95" r="3.4" fill="${plushPink}"/>`,
+  },
+  hand: {
+    w: 110,
+    h: 100,
+    art: `<circle cx="33" cy="40" r="13" fill="${plush}" stroke="${ink}" stroke-width="3.2"/>
+      <circle cx="55" cy="31" r="14" fill="${plush}" stroke="${ink}" stroke-width="3.2"/>
+      <circle cx="77" cy="40" r="13" fill="${plush}" stroke="${ink}" stroke-width="3.2"/>
+      <ellipse cx="55" cy="66" rx="30" ry="26" fill="${plush}" stroke="${ink}" stroke-width="3.4"/>
+      <ellipse cx="55" cy="76" rx="15" ry="12" fill="${plushPink}"/>
+      <circle cx="33" cy="42" r="4" fill="${plushPink}"/>
+      <circle cx="55" cy="33" r="4.4" fill="${plushPink}"/>
+      <circle cx="77" cy="42" r="4" fill="${plushPink}"/>`,
+  },
+  foot: {
+    w: 110,
+    h: 80,
+    art: `<ellipse cx="55" cy="46" rx="24" ry="20" fill="${plush}" stroke="${ink}" stroke-width="3.4"/>
+      <circle cx="28" cy="20" r="9" fill="${plush}" stroke="${ink}" stroke-width="3"/>
+      <circle cx="45" cy="14" r="10" fill="${plush}" stroke="${ink}" stroke-width="3"/>
+      <circle cx="64" cy="14" r="10" fill="${plush}" stroke="${ink}" stroke-width="3"/>
+      <circle cx="81" cy="20" r="9" fill="${plush}" stroke="${ink}" stroke-width="3"/>
+      <ellipse cx="55" cy="48" rx="14" ry="11" fill="${plushPink}" stroke="${ink}" stroke-width="2.4"/>
+      <circle cx="29" cy="21" r="3.4" fill="${plushPink}"/>
+      <circle cx="45" cy="15" r="3.6" fill="${plushPink}"/>
+      <circle cx="64" cy="15" r="3.6" fill="${plushPink}"/>
+      <circle cx="80" cy="21" r="3.4" fill="${plushPink}"/>`,
+  },
+  eye: {
+    w: 120,
+    h: 70,
+    art: `<circle cx="36" cy="36" r="16" fill="#2f3a45" stroke="${ink}" stroke-width="3"/>
+      <circle cx="31" cy="31" r="2.2" fill="${C.white}"/>
+      <circle cx="84" cy="36" r="16" fill="#2f3a45" stroke="${ink}" stroke-width="3"/>
+      <circle cx="79" cy="31" r="2.2" fill="${C.white}"/>
+      <circle cx="36" cy="36" r="3.4" fill="none" stroke="${C.white}" stroke-width="1.4" opacity="0.7"/>
+      <circle cx="84" cy="36" r="3.4" fill="none" stroke="${C.white}" stroke-width="1.4" opacity="0.7"/>
+      <path d="M30 50 Q38 44 46 50 M78 50 Q86 44 94 50" fill="none" stroke="${stitch}" stroke-width="2" stroke-dasharray="3 4"/>`,
   },
   glasses: {
     w: 100,
@@ -237,45 +343,5 @@ export const BODY = {
     art: `<circle cx="30" cy="22" r="18" fill="#dff1fa" fill-opacity="0.7" stroke="${ink}" stroke-width="4"/>
       <circle cx="70" cy="22" r="18" fill="#dff1fa" fill-opacity="0.7" stroke="${ink}" stroke-width="4"/>
       <path d="M48 22 L52 22" stroke="${ink}" stroke-width="4"/>`,
-  },
-  eye: {
-    w: 120,
-    h: 80,
-    art: `
-      <path d="M8 40 Q60 2 112 40 Q60 78 8 40 Z" fill="${C.white}" stroke="${ink}" stroke-width="4" stroke-linejoin="round"/>
-      <circle cx="60" cy="40" r="20" fill="${C.blue}" stroke="${ink}" stroke-width="3"/>
-      <circle cx="60" cy="40" r="10" fill="${ink}"/>
-      <circle cx="54" cy="33" r="4" fill="${C.white}"/>
-      <path d="M22 24 Q38 12 56 10 M98 24 Q82 12 64 10" fill="none" stroke="${ink}" stroke-width="3" stroke-linecap="round"/>`,
-  },
-  ear: {
-    w: 90,
-    h: 120,
-    art: `
-      <path d="M34 114 Q20 98 20 64 Q20 12 52 12 Q82 12 82 50 Q82 76 64 86 Q52 92 50 104 Q48 116 38 116 Q32 116 34 106 Z" fill="${C.skin}" stroke="${ink}" stroke-width="3.6" stroke-linejoin="round"/>
-      <path d="M50 26 Q34 30 34 52 Q34 70 48 76" fill="none" stroke="${C.skinDark}" stroke-width="4" stroke-linecap="round"/>
-      <path d="M58 40 Q52 46 52 56 Q52 64 60 66" fill="none" stroke="${C.skinDark}" stroke-width="3.4" stroke-linecap="round"/>`,
-  },
-  hand: {
-    w: 120,
-    h: 120,
-    art: `
-      <rect x="30" y="42" width="56" height="54" rx="14" fill="${C.skin}" stroke="${ink}" stroke-width="3.6"/>
-      <rect x="32" y="14" width="11" height="36" rx="5.5" fill="${C.skin}" stroke="${ink}" stroke-width="3"/>
-      <rect x="47" y="8" width="11" height="42" rx="5.5" fill="${C.skin}" stroke="${ink}" stroke-width="3"/>
-      <rect x="62" y="10" width="11" height="40" rx="5.5" fill="${C.skin}" stroke="${ink}" stroke-width="3"/>
-      <rect x="77" y="18" width="11" height="32" rx="5.5" fill="${C.skin}" stroke="${ink}" stroke-width="3"/>
-      <rect x="18" y="58" width="12" height="30" rx="6" fill="${C.skin}" stroke="${ink}" stroke-width="3" transform="rotate(-35 24 73)"/>
-      <rect x="42" y="96" width="34" height="18" rx="7" fill="${C.skin}" stroke="${ink}" stroke-width="3.4"/>
-      <path d="M44 84 Q58 90 72 84" fill="none" stroke="${C.skinDark}" stroke-width="2.8" stroke-linecap="round"/>`,
-  },
-  foot: {
-    w: 140,
-    h: 80,
-    art: `
-      <rect x="22" y="4" width="30" height="26" rx="9" fill="${C.skin}" stroke="${ink}" stroke-width="3.2"/>
-      <path d="M14 42 Q14 26 34 26 Q48 26 56 36 L116 36 Q134 36 134 46 Q134 56 118 56 L30 56 Q14 56 14 44 Z" fill="${C.skin}" stroke="${ink}" stroke-width="3.6" stroke-linejoin="round"/>
-      <path d="M96 40 L96 54 M108 40 L108 54 M120 40 L120 54" stroke="${C.skinDark}" stroke-width="2.6" stroke-linecap="round"/>
-      <path d="M20 30 Q24 36 30 38" fill="none" stroke="${C.skinDark}" stroke-width="2.4" stroke-linecap="round"/>`,
   },
 };

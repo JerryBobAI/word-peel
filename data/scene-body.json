@@ -17,18 +17,11 @@
       "audioZh": "assets/audio-l1/head-zh.mp3",
       "instances": [
         {
-          "x": 0.45875,
-          "y": 0.16356,
-          "w": 0.0825,
-          "h": 0.11733,
+          "x": 0.45,
+          "y": 0.18333,
+          "w": 0.1,
+          "h": 0.12222,
           "selector": "#w-head > use:nth-of-type(1)"
-        },
-        {
-          "x": 0.17479,
-          "y": 0.53156,
-          "w": 0.03375,
-          "h": 0.048,
-          "selector": "#w-head > use:nth-of-type(2)"
         }
       ]
     },
@@ -41,10 +34,10 @@
       "audioZh": "assets/audio-l1/body-zh.mp3",
       "instances": [
         {
-          "x": 0.45417,
-          "y": 0.31067,
-          "w": 0.09167,
-          "h": 0.15644,
+          "x": 0.45,
+          "y": 0.31667,
+          "w": 0.1,
+          "h": 0.15556,
           "selector": "#w-body > use:nth-of-type(1)"
         }
       ]
@@ -58,17 +51,17 @@
       "audioZh": "assets/audio-l1/arm-zh.mp3",
       "instances": [
         {
-          "x": 0.34457,
-          "y": 0.34094,
-          "w": 0.09419,
-          "h": 0.07367,
+          "x": 0.35401,
+          "y": 0.33828,
+          "w": 0.09198,
+          "h": 0.07899,
           "selector": "#w-arm > use:nth-of-type(1)"
         },
         {
-          "x": 0.56124,
-          "y": 0.34094,
-          "w": 0.09419,
-          "h": 0.07367,
+          "x": 0.55401,
+          "y": 0.33828,
+          "w": 0.09198,
+          "h": 0.07899,
           "selector": "#w-arm > use:nth-of-type(2)"
         }
       ]
@@ -82,11 +75,18 @@
       "audioZh": "assets/audio-l1/leg-zh.mp3",
       "instances": [
         {
-          "x": 0.47225,
-          "y": 0.47844,
-          "w": 0.0555,
-          "h": 0.132,
+          "x": 0.41917,
+          "y": 0.47778,
+          "w": 0.05333,
+          "h": 0.11556,
           "selector": "#w-leg > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.5275,
+          "y": 0.47778,
+          "w": 0.05333,
+          "h": 0.11556,
+          "selector": "#w-leg > use:nth-of-type(2)"
         }
       ]
     },
@@ -99,10 +99,10 @@
       "audioZh": "assets/audio-l1/hand-zh.mp3",
       "instances": [
         {
-          "x": 0.60833,
-          "y": 0.52778,
-          "w": 0.05,
-          "h": 0.06667,
+          "x": 0.34521,
+          "y": 0.53056,
+          "w": 0.05958,
+          "h": 0.07222,
           "selector": "#w-hand > use:nth-of-type(1)"
         }
       ]
@@ -116,10 +116,10 @@
       "audioZh": "assets/audio-l1/foot-zh.mp3",
       "instances": [
         {
-          "x": 0.67083,
-          "y": 0.54444,
-          "w": 0.05833,
-          "h": 0.04444,
+          "x": 0.27792,
+          "y": 0.48222,
+          "w": 0.06417,
+          "h": 0.06222,
           "selector": "#w-foot > use:nth-of-type(1)"
         }
       ]
@@ -133,10 +133,10 @@
       "audioZh": "assets/audio-l1/eye-zh.mp3",
       "instances": [
         {
-          "x": 0.2725,
-          "y": 0.53111,
-          "w": 0.055,
-          "h": 0.04889,
+          "x": 0.59917,
+          "y": 0.52667,
+          "w": 0.06,
+          "h": 0.04667,
           "selector": "#w-eye > use:nth-of-type(1)"
         }
       ]
@@ -150,11 +150,18 @@
       "audioZh": "assets/audio-l1/ear-zh.mp3",
       "instances": [
         {
-          "x": 0.34792,
-          "y": 0.52778,
-          "w": 0.0375,
-          "h": 0.06667,
+          "x": 0.36884,
+          "y": 0.17825,
+          "w": 0.07898,
+          "h": 0.11017,
           "selector": "#w-ear > use:nth-of-type(1)"
+        },
+        {
+          "x": 0.55218,
+          "y": 0.17825,
+          "w": 0.07898,
+          "h": 0.11017,
+          "selector": "#w-ear > use:nth-of-type(2)"
         }
       ]
     },
@@ -167,10 +174,10 @@
       "audioZh": "assets/audio-l1/glasses-zh.mp3",
       "instances": [
         {
-          "x": 0.55625,
-          "y": 0.49456,
-          "w": 0.0375,
-          "h": 0.022,
+          "x": 0.67083,
+          "y": 0.31,
+          "w": 0.04167,
+          "h": 0.02444,
           "selector": "#w-glasses > use:nth-of-type(1)"
         },
         {
