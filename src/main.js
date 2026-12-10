@@ -19,7 +19,12 @@ const sceneId = sceneParam || registry.default;
 const dataFile = sceneId.startsWith('scene-') ? sceneId : `scene-${sceneId}`;
 const data = await fetch(`./data/${dataFile}.json`).then(response => response.json());
 const KEY = data.id === 'airport' ? 'word_peel_v1' : `word_peel_v1:${data.id}`;
-document.title = `${data.title} · 单词贴贴`;
+// 界面语言跟随 ?lang=en（与 ui.js 同口径）；英文时标题用场景英文名，并把 <html lang> 切到 en
+const LANG = params.get('lang') === 'en' ? 'en' : 'zh';
+if (LANG === 'en') document.documentElement.lang = 'en';
+document.title = LANG === 'en'
+  ? `${data.en || data.title} · Word Peel`
+  : `${data.title} · 单词贴贴`;
 const saved = loadSaved();
 const game = createGame(data.words, saved);
 const peels = new Map();

@@ -3,21 +3,44 @@ import { playTap } from './sfx.js';
 
 const $ = (selector, root = document) => root.querySelector(selector);
 
+// 界面语言：?lang=en 切英文（one-mac 英文档案页 Play now 带 ?lang=en 进来），默认中文。
+// 词义小字 word.zh 是玩法内容（孩子的中文释义）不随界面语言切换。
+const LANG = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'zh';
+const I18N = {
+  zh: {
+    brand: '单词贴贴', tagline: '撕下 · 贴上 · 记住',
+    album: '单词册', reset: '重来', scenes: '选择场景',
+    peeled: (n) => `已撕下 ${n.peeled} / ${n.total} 个单词`,
+    resetOk: '重来', albumFull: '单词册集齐啦！', albumTitle: '我的单词册', albumClose: '关闭单词册',
+    resetTitle: '重新开始？', resetNote: '已经贴进框里的单词会清空', resetCancel: '再玩一会',
+    replay: '再听一次', readDone: '我读好了', reviewTitle: '听一听，找一找', playAgain: '再玩一次',
+  },
+  en: {
+    brand: 'Word Peel', tagline: 'Peel · Stick · Remember',
+    album: 'Word book', reset: 'Restart', scenes: 'Pick a scene',
+    peeled: (n) => `Peeled ${n.peeled} / ${n.total} words`,
+    resetOk: 'Restart', albumFull: 'Word book complete!', albumTitle: 'My word book', albumClose: 'Close word book',
+    resetTitle: 'Start over?', resetNote: 'Words already stuck will be cleared', resetCancel: 'Keep playing',
+    replay: 'Play it again', readDone: "I've read it", reviewTitle: 'Listen and find', playAgain: 'Play again',
+  },
+};
+const t = (k) => I18N[LANG][k];
+
 export async function createUI(root, data, game, handlers, registry) {
   const wordById = new Map(data.words.map(word => [word.id, word]));
 
   root.innerHTML = `
     <section class="game">
       <div class="topbar">
-        <p class="brand"><b>Word Peel</b> 单词贴贴 <span class="tagline">撕下 · 贴上 · 记住</span></p>
+        <p class="brand"><b>Word Peel</b> ${LANG === 'en' ? '' : '单词贴贴'} <span class="tagline">${t('tagline')}</span></p>
         <div class="stage-tools">
-          <button class="tool album-open" type="button" aria-label="单词册" title="单词册" hidden>
+          <button class="tool album-open" type="button" aria-label="${t('album')}" title="${t('album')}" hidden>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
               <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
             </svg>
           </button>
-          <button class="tool reset-tool" type="button" aria-label="重来" title="重来">
+          <button class="tool reset-tool" type="button" aria-label="${t('reset')}" title="${t('reset')}">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <polyline points="1 4 1 10 7 10"/>
               <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/>
@@ -25,7 +48,7 @@ export async function createUI(root, data, game, handlers, registry) {
           </button>
         </div>
       </div>
-      <nav class="scene-bar" aria-label="选择场景"></nav>
+      <nav class="scene-bar" aria-label="${t('scenes')}"></nav>
       <div class="stage" style="--w:${data.imageSize[0]};--h:${data.imageSize[1]}">
         ${data.svgScene ? '' : `<img class="scene" src="${data.image}" alt="${data.title}" draggable="false">`}
         <div class="hotspots"></div>
@@ -53,9 +76,11 @@ export async function createUI(root, data, game, handlers, registry) {
   const albumOpen = $('.album-open', root);
   const sceneBar = $('.scene-bar', root);
 
-  // 标题下的横滑场景栏：点击换场景（整页重载，进度按场景存在 localStorage）
+  // 标题下的横滑场景栏：点击换场景（整页重载，进度按场景存在 localStorage）；
+  // 英文界面时 chip 用 en 场景名，且把 lang 参数带进链接——换场景不丢英文界面
   if (registry?.scenes?.length) {
     const shared = new URLSearchParams();
+    if (LANG === 'en') shared.set('lang', 'en');
     if (new URLSearchParams(location.search).has('debug')) shared.set('debug', '1');
     for (const item of registry.scenes) {
       const query = new URLSearchParams(shared);
@@ -63,7 +88,7 @@ export async function createUI(root, data, game, handlers, registry) {
       const chip = document.createElement('a');
       chip.className = item.id === data.id ? 'scene-chip active' : 'scene-chip';
       chip.href = `?${query}`;
-      chip.textContent = `${item.emoji} ${item.title}`;
+      chip.textContent = `${item.emoji} ${LANG === 'en' && item.en ? item.en : item.title}`;
       if (item.id === data.id) chip.setAttribute('aria-current', 'page');
       sceneBar.append(chip);
     }
@@ -267,7 +292,7 @@ export async function createUI(root, data, game, handlers, registry) {
 
   // 进度条与计数行已去掉：只在隐形的 aria-live 里保留进度文本，供读屏与测试读取
   function updateHud() {
-    counter.textContent = `已撕下 ${game.peeledCount} / ${game.totalInstances} 个单词`;
+    counter.textContent = t('peeled')({ peeled: game.peeledCount, total: game.totalInstances });
     albumOpen.hidden = game.phase !== 'album';
   }
 
@@ -399,11 +424,11 @@ export async function createUI(root, data, game, handlers, registry) {
     overlay.hidden = false;
     overlay.innerHTML = `
       <div class="confirm" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
-        <p class="confirm-title" id="confirm-title">重新开始？</p>
-        <p class="confirm-note">已经贴进框里的单词会清空</p>
+        <p class="confirm-title" id="confirm-title">${t('resetTitle')}</p>
+        <p class="confirm-note">${t('resetNote')}</p>
         <div class="confirm-actions">
-          <button class="cancel" type="button">再玩一会</button>
-          <button class="ok" type="button">重来</button>
+          <button class="cancel" type="button">${t('resetCancel')}</button>
+          <button class="ok" type="button">${t('resetOk')}</button>
         </div>
       </div>`;
     $('.cancel', overlay).addEventListener('click', () => {
@@ -432,8 +457,8 @@ export async function createUI(root, data, game, handlers, registry) {
         <p class="word-en">${word.en}</p>
         <p class="word-zh">${word.zh}</p>
         <div class="word-actions">
-          <button class="replay" type="button">再听一次</button>
-          <button class="done" type="button">我读好了</button>
+          <button class="replay" type="button">${t('replay')}</button>
+          <button class="done" type="button">${t('readDone')}</button>
         </div>
       </div>`;
     $('.replay', overlay).addEventListener('click', () => {
@@ -460,9 +485,9 @@ export async function createUI(root, data, game, handlers, registry) {
     overlay.hidden = false;
     overlay.innerHTML = `
       <div class="review" role="dialog" aria-modal="true">
-        <p class="review-title">听一听，找一找</p>
+        <p class="review-title">${t('reviewTitle')}</p>
         <p class="review-progress">${index + 1} / ${queue.length}</p>
-        <button class="replay" type="button">再听一次</button>
+        <button class="replay" type="button">${t('replay')}</button>
         <div class="choices">
           ${current.choices.map(id => `
             <button class="choice" type="button" data-word="${id}">
@@ -508,9 +533,9 @@ export async function createUI(root, data, game, handlers, registry) {
     overlay.innerHTML = `
       <div class="confetti" aria-hidden="true">${confetti}</div>
       <div class="album" role="dialog" aria-modal="true">
-        <button class="album-close" type="button" aria-label="关闭单词册">×</button>
-        <div class="cheer" aria-hidden="true">单词册集齐啦！</div>
-        <h2>我的单词册</h2>
+        <button class="album-close" type="button" aria-label="${t('albumClose')}">×</button>
+        <div class="cheer" aria-hidden="true">${t('albumFull')}</div>
+        <h2>${t('albumTitle')}</h2>
         <div class="album-grid">
           ${state.words.map(word => `
             <button class="album-card" type="button" data-word="${word.id}">
@@ -519,7 +544,7 @@ export async function createUI(root, data, game, handlers, registry) {
               <small>${word.zh}</small>
             </button>`).join('')}
         </div>
-        <button class="again" type="button">再玩一次</button>
+        <button class="again" type="button">${t('playAgain')}</button>
       </div>`;
     for (const button of overlay.querySelectorAll('.album-card')) {
       button.addEventListener('click', () => {
