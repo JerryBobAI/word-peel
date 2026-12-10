@@ -8,13 +8,8 @@ export async function createUI(root, data, game, handlers, registry) {
 
   root.innerHTML = `
     <section class="game">
-      <p class="brand"><b>Word Peel</b> 单词贴贴 <span class="tagline">撕下 · 贴上 · 记住</span></p>
-      <nav class="scene-bar" aria-label="选择场景"></nav>
-      <div class="stage" style="--w:${data.imageSize[0]};--h:${data.imageSize[1]}">
-        ${data.svgScene ? '' : `<img class="scene" src="${data.image}" alt="${data.title}" draggable="false">`}
-        <div class="hotspots"></div>
-        <div class="holes"></div>
-        <div class="sticker-layer"></div>
+      <div class="topbar">
+        <p class="brand"><b>Word Peel</b> 单词贴贴 <span class="tagline">撕下 · 贴上 · 记住</span></p>
         <div class="stage-tools">
           <button class="tool album-open" type="button" aria-label="单词册" title="单词册" hidden>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -29,6 +24,13 @@ export async function createUI(root, data, game, handlers, registry) {
             </svg>
           </button>
         </div>
+      </div>
+      <nav class="scene-bar" aria-label="选择场景"></nav>
+      <div class="stage" style="--w:${data.imageSize[0]};--h:${data.imageSize[1]}">
+        ${data.svgScene ? '' : `<img class="scene" src="${data.image}" alt="${data.title}" draggable="false">`}
+        <div class="hotspots"></div>
+        <div class="holes"></div>
+        <div class="sticker-layer"></div>
       </div>
       <span class="counter sr-only" aria-live="polite"></span>
       <div class="slots"></div>

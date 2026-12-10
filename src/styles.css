@@ -129,13 +129,18 @@ body {
   -webkit-user-drag: none;
 }
 
-/* 场景图右上角的浮动工具：重来 / 单词册 */
-.stage-tools {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  z-index: 10;
+/* 标题行右侧的工具：重来 / 单词册。
+   不放场景上：42px 按钮在手机上会盖住右上角的物件，热点按不动 */
+.topbar {
   display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.stage-tools {
+  display: flex;
+  flex: 0 0 auto;
   gap: 8px;
 }
 
