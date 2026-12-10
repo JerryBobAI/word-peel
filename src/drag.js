@@ -37,9 +37,31 @@ export function attachDrag({ ui, onCollect, onWrong }) {
     if (nearSlot) nearSlot.classList.add('near');
   }
 
+  // 触屏手指比小物件粗：没点中任何热点时，就近吸附到 24px 内的热点。
+  // 场景里 30px 的杯子在手机上只有约 10px 宽，不吸附要试好几次才抠得下来。
+  const TOUCH_SLOP = 24;
+  function nearestHotspot(x, y) {
+    let best = null;
+    let bestDist = TOUCH_SLOP;
+    for (const node of ui.hotspots) {
+      if (node.disabled) continue;
+      const rect = node.getBoundingClientRect();
+      const dx = Math.max(rect.left - x, 0, x - rect.right);
+      const dy = Math.max(rect.top - y, 0, y - rect.bottom);
+      const dist = Math.hypot(dx, dy);
+      if (dist < bestDist) {
+        bestDist = dist;
+        best = node;
+      }
+    }
+    return best;
+  }
+
   ui.stage.addEventListener('pointerdown', event => {
     if (drag) return;
-    const hotspot = event.target.closest('.hotspot');
+    const direct = event.target.closest('.hotspot');
+    // 手指点偏时按最近距离吸附，而不是按 DOM 顺序抢占（相邻小物件不会互相挡）
+    const hotspot = direct || (event.pointerType === 'touch' ? nearestHotspot(event.clientX, event.clientY) : null);
     if (!hotspot || hotspot.disabled) return;
     const wordId = hotspot.dataset.word;
     const index = Number(hotspot.dataset.index);
