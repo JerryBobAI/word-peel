@@ -507,9 +507,9 @@ export async function createUI(root, data, game, handlers, registry) {
     }).join('');
     overlay.innerHTML = `
       <div class="confetti" aria-hidden="true">${confetti}</div>
-      <div class="cheer" aria-hidden="true">单词册集齐啦！</div>
       <div class="album" role="dialog" aria-modal="true">
         <button class="album-close" type="button" aria-label="关闭单词册">×</button>
+        <div class="cheer" aria-hidden="true">单词册集齐啦！</div>
         <h2>我的单词册</h2>
         <div class="album-grid">
           ${state.words.map(word => `

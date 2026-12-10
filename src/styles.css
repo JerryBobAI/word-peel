@@ -520,13 +520,9 @@ body {
   to { transform: translateY(118vh) rotate(var(--spin)); opacity: 0.85; }
 }
 
+/* 庆祝语放在卡片流内：手机单词册几乎满屏，浮在 12% 处会和标题叠在一起 */
 .cheer {
-  position: absolute;
-  left: 50%;
-  top: 12%;
-  z-index: 2;
-  transform: translate(-50%, -50%);
-  font-size: clamp(24px, 5vw, 40px);
+  font-size: clamp(20px, 5vw, 32px);
   font-weight: 900;
   color: var(--accent);
   white-space: nowrap;
@@ -535,12 +531,13 @@ body {
   animation: cheer-pop 2.8s ease both;
 }
 
+.album h2 { margin: 4px 0 0; }
+
 @keyframes cheer-pop {
-  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.4); }
-  15% { opacity: 1; transform: translate(-50%, -50%) scale(1.16); }
-  30% { transform: translate(-50%, -50%) scale(1); }
-  80% { opacity: 1; }
-  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.04); }
+  0% { opacity: 0; transform: scale(0.4); }
+  15% { opacity: 1; transform: scale(1.16); }
+  30% { transform: scale(1); }
+  100% { opacity: 1; transform: scale(1); }
 }
 
 .word-card,
@@ -695,7 +692,19 @@ body {
 
 .album {
   position: relative;
+  /* 单词多的场景（17 个词）在 iPhone 上会超过一屏：
+     卡片限高，标题/庆祝语/按钮固定，只有单词列表内部滚动 */
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 40px);
+  max-height: calc(100dvh - 40px);
 }
+
+.album > .cheer,
+.album > h2,
+.album > .again { flex: 0 0 auto; }
+
+.album > .again { align-self: center; }
 
 .album-close {
   position: absolute;
@@ -727,7 +736,16 @@ body {
   grid-template-columns: repeat(3, 1fr);
   gap: 12px;
   margin: 18px 0;
+  /* 列表区：撑满剩余高度并可内部滚动，卡片本身永远不超出屏幕 */
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
 }
+
+.album-grid::-webkit-scrollbar { display: none; }
 
 .album-card {
   display: grid;
@@ -788,6 +806,10 @@ body {
 }
 
 @media (max-width: 560px) {
+  .brand .tagline { display: none; }
+  .album { padding: 18px; }
+  .album-grid { gap: 10px; margin: 12px 0; }
+  .album-card img { width: 56px; height: 56px; }
   .slots { gap: 5px; }
   .slot { flex-basis: calc((100% - 25px) / 6); }
   .scene-chip { padding: 6px 12px; font-size: 13px; }
