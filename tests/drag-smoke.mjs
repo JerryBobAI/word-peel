@@ -8,6 +8,34 @@ const scaleOf = value => {
 
 await withApp(async page => {
   const total = await page.evaluate(() => window.__sceneWords.game.totalInstances);
+
+  // 触屏吸附：手指点在小物件热点外侧 12px 也应就近吸附并开始拖动
+  const smallBox = await page.evaluate(() => {
+    let best = null;
+    for (const node of document.querySelectorAll('.hotspot')) {
+      const r = node.getBoundingClientRect();
+      if (!best || r.width * r.height < best.width * best.height) {
+        best = { x: r.left, y: r.top, width: r.width, height: r.height };
+      }
+    }
+    return best;
+  });
+  await page.evaluate(({ x, y }) => {
+    document.querySelector('.stage').dispatchEvent(new PointerEvent('pointerdown', {
+      pointerId: 9,
+      pointerType: 'touch',
+      bubbles: true,
+      cancelable: true,
+      clientX: x,
+      clientY: y,
+    }));
+  }, { x: Math.round(smallBox.x - 12), y: Math.round(smallBox.y + smallBox.height / 2) });
+  assert.equal(await page.locator('.drag-sticker').count(), 1, '触屏点偏 12px 应吸附并开始拖动');
+  await page.evaluate(() => {
+    document.dispatchEvent(new PointerEvent('pointercancel', { pointerId: 9, bubbles: true }));
+  });
+  assert.equal(await page.locator('.drag-sticker').count(), 0, '取消后应清理吸附出的贴纸');
+
   // 跟手验证：按下后分两段移动，贴纸 transform 必须跟随第二段坐标
   const hotspot = page.locator('.hotspot[data-word="schoolbag"]').first();
   const box = await hotspot.boundingBox();
