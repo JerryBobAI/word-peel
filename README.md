@@ -2,11 +2,18 @@
 
 > Peel. Stick. Remember. 撕下 · 贴上 · 记住
 
-![单词贴贴 · 水果店场景：底栏是待撕的贴纸，词卡显示刚贴上的单词](docs/screenshot.jpg)
-
 在场景里把物件撕成贴纸、贴回底部剪影框；放对后出现英文单词与读音，最后用 3 题听音找物收束。面向 7-8 岁孩子，家长旁看，电脑和手机都能玩。
 
 在线玩：[onemac.fun/study/word-peel/](https://onemac.fun/study/word-peel/) ｜ 档案页：[onemac.fun/works/word-peel/](https://onemac.fun/works/word-peel/) ｜ 作者：[Jerry 的一人公司](https://jerrybob.com)
+
+![单词贴贴 · 水果店场景：底栏是待撕的贴纸，词卡显示刚贴上的单词](docs/screenshot.jpg)
+
+<details>
+<summary>查看教室场景</summary>
+
+![单词贴贴首页，教室里的物品与下方的贴纸轮廓](docs/screenshots/home.jpg)
+
+</details>
 
 Word Peel is a free browser word game for 7–8 year olds. Peel everyday objects off an illustrated scene, stick them into the matching cut-out, and the English word plus its pronunciation appear. 41 scenes and 476 words covering classroom, home, food, animals and space; works with mouse or touch, no signup, progress saved locally.
 
